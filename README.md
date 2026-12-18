@@ -52,6 +52,20 @@ If it fails:
 - Errors about OpenGL / EGL / `libGL` / display when the game starts: try `module load mesa` (or the
   cluster's equivalent) and rerun; otherwise report the error.
 - No internet on the node: run `setup.sh` on the login node; the compute job does not need internet.
+- pip downloads `pysupertuxkart2-*.tar.gz` and tries to **compile** it (CMake error about `shaderc`): the
+  machine's glibc is too old. The `pysupertuxkart2` Linux wheels need **glibc >= 2.34** (check with
+  `ldd --version`; Ubuntu 20.04 has 2.31). Fix: run everything inside a container with a newer system, e.g.
+  with Singularity/Apptainer:
+  ```bash
+  singularity pull py311.sif docker://python:3.11-bookworm
+  rm -rf .venv
+  singularity exec --cleanenv py311.sif bash -c 'PYTHON=python3 bash setup.sh'
+  ```
+  and then prefix every `.venv/bin/python ...` command (also in `job.slurm`) with
+  `singularity exec --cleanenv /full/path/py311.sif`.
+- The smoke test fails with `FileNotFoundError: ...SuperTuxKart-1.5-src.tar.gz.tmp -> ...tar.gz`: both
+  smoke-test workers downloaded the game data at the same time. Delete `~/.cache/PySuperTuxKart2` and run the
+  one-race debug command from Step 3 (it uses 1 worker) once to download the data, then rerun the smoke test.
 
 ## Step 2: start the search
 
@@ -73,6 +87,14 @@ bash run.sh 8            # 8 hours budget, runs in the background, pid in out/pi
 ```
 
 The number of parallel races is set automatically to (CPUs available − 1).
+
+**If the home directory is on a network drive (NFS), check the speed.** The game writes its config and log
+files to `~/.config/supertuxkart` and reads the game data from `~/.cache/PySuperTuxKart2`. With dozens of
+workers this can stall everything: the CPUs sit idle (check with `top`: processes in state `D`, mostly idle
+CPU) and a stage of round 0 takes many minutes instead of 1-3. Fix (no code change): copy the game data, the
+venv (and the container) to the node's local disk or `/dev/shm` at the start of the job and set
+`XDG_CACHE_HOME`, `XDG_CONFIG_HOME` and `XDG_DATA_HOME` to folders there. `split/job_split_fast.slurm` does
+exactly this.
 
 ## Step 3: watch it
 
@@ -124,7 +146,42 @@ git commit -m "Traffic search results"
 git push
 ```
 
-(Only `results/` is committed; `out/` stays ignored.)
+(Only `results/` is committed; `out/`, `.venv/` and the other run folders are ignored by `.gitignore`.)
+
+## Running on several nodes (track split)
+
+`traffic_search.py` uses one node. To use more, run one copy per node, each on its own subset of the tracks
+(`--tracks`) and its own `--out` folder, then merge. Each track is searched and final-checked on its own, so
+the result is the same kind of result as one run, with more search per track.
+
+```bash
+# one job per node (arguments: HOURS OUT TRACKS); edit the container path and partition in the script first
+sbatch -w NODE1 -c 80 split/job_split_fast.slurm 12 out_A abyss,cornfield_crossing,lighthouse,sandtrack,zengarden
+sbatch -w NODE2 -c 80 split/job_split_fast.slurm 12 out_B black_forest,fortmagma,olivermath,scotland
+sbatch -w NODE3 -c 80 split/job_split_fast.slurm 12 out_C candela_city,gran_paradiso_island,ravenbridge_mansion,snowmountain
+sbatch -w NODE4 -c 80 split/job_split_fast.slurm 12 out_D cocoa_temple,hacienda,snowtuxpeak,volcano_island
+# when all four logs end with DONE: one final.json + v4t.pt for all 17 tracks
+.venv/bin/python split/merge.py out_A out_B out_C out_D --dest results     # (inside the container if you use one)
+```
+
+Pass the track lists as script arguments, not with `sbatch --export=TRACKS=a,b,c` (SLURM splits that on
+the commas). Resuming works as usual: resubmit the same line.
+
+## Run of 17-18 December 2026 (ISIR cluster)
+
+Done with the track split above on 4 nodes (Xeon Gold 5218R, 75-79 workers each), inside a Python 3.11
+container (the cluster has glibc 2.31) and with the game files on `/dev/shm`, `--hours 12.3`, all other
+options at their defaults. 109-142 rounds per node, about 5-9 cpu-s per race, 0 errors.
+
+Result (`results/final.json`, `results/v4t.pt`; the logs of each node are in `results/out_*/`):
+**14 of 17 tracks switched**, ahead of v4m in the final check (800 races each) by:
+ravenbridge_mansion 0.782, abyss 0.748, gran_paradiso_island 0.746, snowtuxpeak 0.672, olivermath 0.671,
+candela_city 0.666, scotland 0.639, zengarden 0.611, black_forest 0.601, cornfield_crossing 0.600,
+sandtrack 0.584, cocoa_temple 0.570, volcano_island 0.564, fortmagma 0.559.
+Kept v4m: lighthouse (0.519), snowmountain (0.501), hacienda (0.436).
+
+Not yet checked: these numbers are "ahead of v4m in the same race", not ML-Arena points, and the per-track
+settings only apply if the agent recognises the track from the platform's observations at the first step.
 
 ## Step 5: report back (short)
 
@@ -144,3 +201,6 @@ Please report:
 | `setup.sh` | one-time install + smoke test |
 | `run.sh` | start in the background without SLURM: `bash run.sh HOURS` |
 | `job.slurm` | SLURM job (edit the header for your cluster) |
+| `split/job_split_fast.slurm` | SLURM job for one node of a track-split run (container + game files on `/dev/shm`) |
+| `split/merge.py` | merges the `final.json` of a track-split run into one `final.json` + `v4t.pt` |
+| `results/` | results of the 17-18 Dec 2026 run (see above) |

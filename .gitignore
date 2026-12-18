@@ -1,0 +1,17 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# search output folders (the results that matter are copied to results/)
+out/
+out_*/
+out_smoke/
+out_debug/
+
+# SLURM job output
+slurm-*.out
+split/slurm-*.out
+
+# container images (large, rebuilt with `singularity pull`)
+*.sif
