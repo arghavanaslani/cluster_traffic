@@ -1,0 +1,883 @@
+2026-12-17 20:58:09 START tracks=['black_forest', 'fortmagma', 'olivermath', 'scotland'] k=8 r1=40 m=2 r2=300 rf=800 accept>=0.55 keep>=0.535 workers=79 hours=12.6
+2026-12-17 20:58:10 ROUND 0 stage 1
+2026-12-17 21:13:12 RESUME round 0 stage 1
+2026-12-17 21:13:12 ROUND 0 stage 1
+2026-12-17 21:15:55   1280 races in 2.7 min (10.06 cpu-s per race, 0 errors)
+2026-12-17 21:15:55 ROUND 0 stage 2
+2026-12-17 21:20:23   2400 races in 4.5 min (8.83 cpu-s per race, 0 errors)
+2026-12-17 21:20:23   black_forest           stage1 0.47 -> stage2 0.440 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:20:23   fortmagma              stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:20:23   olivermath             stage1 0.57 -> stage2 0.560 over 300: ACCEPT  (sigma 0.100, accepted so far 1)
+2026-12-17 21:20:23   scotland               stage1 0.60 -> stage2 0.570 over 300: ACCEPT  (sigma 0.100, accepted so far 1)
+2026-12-17 21:20:23 ROUND 1 stage 1
+2026-12-17 21:22:48   1280 races in 2.4 min (8.92 cpu-s per race, 0 errors)
+2026-12-17 21:22:48 ROUND 1 stage 2
+2026-12-17 21:27:14   2400 races in 4.4 min (8.75 cpu-s per race, 0 errors)
+2026-12-17 21:27:14   black_forest           stage1 0.62 -> stage2 0.487 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:27:14   fortmagma              stage1 0.65 -> stage2 0.550 over 300: ACCEPT  (sigma 0.100, accepted so far 1)
+2026-12-17 21:27:14   olivermath             stage1 0.60 -> stage2 0.570 over 300: ACCEPT  (sigma 0.100, accepted so far 2)
+2026-12-17 21:27:14   scotland               stage1 0.53 -> stage2 0.493 over 300: keep  (sigma 0.100, accepted so far 1)
+2026-12-17 21:27:14 ROUND 2 stage 1
+2026-12-17 21:29:38   1280 races in 2.4 min (8.89 cpu-s per race, 0 errors)
+2026-12-17 21:29:38 ROUND 2 stage 2
+2026-12-17 21:34:03   2400 races in 4.4 min (8.72 cpu-s per race, 0 errors)
+2026-12-17 21:34:03   black_forest           stage1 0.68 -> stage2 0.560 over 300: ACCEPT  (sigma 0.070, accepted so far 1)
+2026-12-17 21:34:03   fortmagma              stage1 0.50 -> stage2 0.553 over 300: ACCEPT  (sigma 0.100, accepted so far 2)
+2026-12-17 21:34:03   olivermath             stage1 0.53 -> stage2 0.580 over 300: ACCEPT  (sigma 0.100, accepted so far 3)
+2026-12-17 21:34:03   scotland               stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.070, accepted so far 1)
+2026-12-17 21:34:03 ROUND 3 stage 1
+2026-12-17 21:36:25   1280 races in 2.4 min (8.79 cpu-s per race, 0 errors)
+2026-12-17 21:36:25 ROUND 3 stage 2
+2026-12-17 21:40:47   2400 races in 4.4 min (8.63 cpu-s per race, 0 errors)
+2026-12-17 21:40:47   black_forest           stage1 0.50 -> stage2 0.470 over 300: keep  (sigma 0.070, accepted so far 1)
+2026-12-17 21:40:47   fortmagma              stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.100, accepted so far 2)
+2026-12-17 21:40:47   olivermath             stage1 0.62 -> stage2 0.587 over 300: ACCEPT  (sigma 0.100, accepted so far 4)
+2026-12-17 21:40:47   scotland               stage1 0.60 -> stage2 0.567 over 300: ACCEPT  (sigma 0.070, accepted so far 2)
+2026-12-17 21:40:47 ROUND 4 stage 1
+2026-12-17 21:43:10   1280 races in 2.4 min (8.78 cpu-s per race, 0 errors)
+2026-12-17 21:43:10 ROUND 4 stage 2
+2026-12-17 21:47:31   2400 races in 4.4 min (8.59 cpu-s per race, 0 errors)
+2026-12-17 21:47:31   black_forest           stage1 0.55 -> stage2 0.530 over 300: keep  (sigma 0.049, accepted so far 1)
+2026-12-17 21:47:31   fortmagma              stage1 0.53 -> stage2 0.527 over 300: keep  (sigma 0.070, accepted so far 2)
+2026-12-17 21:47:31   olivermath             stage1 0.47 -> stage2 0.430 over 300: keep  (sigma 0.100, accepted so far 4)
+2026-12-17 21:47:31   scotland               stage1 0.55 -> stage2 0.530 over 300: keep  (sigma 0.070, accepted so far 2)
+2026-12-17 21:47:31 ROUND 5 stage 1
+2026-12-17 21:49:52   1280 races in 2.4 min (8.72 cpu-s per race, 0 errors)
+2026-12-17 21:49:52 ROUND 5 stage 2
+2026-12-17 21:54:14   2400 races in 4.4 min (8.63 cpu-s per race, 0 errors)
+2026-12-17 21:54:14   black_forest           stage1 0.62 -> stage2 0.547 over 300: keep  (sigma 0.049, accepted so far 1)
+2026-12-17 21:54:14   fortmagma              stage1 0.62 -> stage2 0.467 over 300: keep  (sigma 0.070, accepted so far 2)
+2026-12-17 21:54:14   olivermath             stage1 0.53 -> stage2 0.457 over 300: keep  (sigma 0.070, accepted so far 4)
+2026-12-17 21:54:14   scotland               stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.049, accepted so far 2)
+2026-12-17 21:54:14 ROUND 6 stage 1
+2026-12-17 21:56:35   1280 races in 2.3 min (8.68 cpu-s per race, 0 errors)
+2026-12-17 21:56:35 ROUND 6 stage 2
+2026-12-17 22:00:56   2400 races in 4.4 min (8.60 cpu-s per race, 0 errors)
+2026-12-17 22:00:56   black_forest           stage1 0.60 -> stage2 0.603 over 300: ACCEPT  (sigma 0.049, accepted so far 2)
+2026-12-17 22:00:56   fortmagma              stage1 0.55 -> stage2 0.457 over 300: keep  (sigma 0.049, accepted so far 2)
+2026-12-17 22:00:56   olivermath             stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.070, accepted so far 4)
+2026-12-17 22:00:56   scotland               stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.049, accepted so far 2)
+2026-12-17 22:00:56 ROUND 7 stage 1
+2026-12-17 22:03:16   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-17 22:03:16 ROUND 7 stage 2
+2026-12-17 22:07:34   2400 races in 4.3 min (8.51 cpu-s per race, 0 errors)
+2026-12-17 22:07:34   black_forest           stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.049, accepted so far 2)
+2026-12-17 22:07:34   fortmagma              stage1 0.55 -> stage2 0.537 over 300: keep  (sigma 0.049, accepted so far 2)
+2026-12-17 22:07:35   olivermath             stage1 0.60 -> stage2 0.500 over 300: keep  (sigma 0.049, accepted so far 4)
+2026-12-17 22:07:35   scotland               stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.034, accepted so far 2)
+2026-12-17 22:07:35 ROUND 8 stage 1
+2026-12-17 22:09:53   1280 races in 2.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-17 22:09:53 ROUND 8 stage 2
+2026-12-17 22:14:12   2400 races in 4.3 min (8.52 cpu-s per race, 0 errors)
+2026-12-17 22:14:12   black_forest           stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.034, accepted so far 2)
+2026-12-17 22:14:12   fortmagma              stage1 0.57 -> stage2 0.473 over 300: keep  (sigma 0.034, accepted so far 2)
+2026-12-17 22:14:12   olivermath             stage1 0.53 -> stage2 0.507 over 300: keep  (sigma 0.049, accepted so far 4)
+2026-12-17 22:14:12   scotland               stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.034, accepted so far 2)
+2026-12-17 22:14:12 ROUND 9 stage 1
+2026-12-17 22:16:31   1280 races in 2.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-17 22:16:31 ROUND 9 stage 2
+2026-12-17 22:20:49   2400 races in 4.3 min (8.48 cpu-s per race, 0 errors)
+2026-12-17 22:20:49   black_forest           stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.034, accepted so far 2)
+2026-12-17 22:20:49   fortmagma              stage1 0.62 -> stage2 0.510 over 300: keep  (sigma 0.034, accepted so far 2)
+2026-12-17 22:20:49   olivermath             stage1 0.50 -> stage2 0.447 over 300: keep  (sigma 0.034, accepted so far 4)
+2026-12-17 22:20:49   scotland               stage1 0.62 -> stage2 0.580 over 300: ACCEPT  (sigma 0.034, accepted so far 3)
+2026-12-17 22:20:49 ROUND 10 stage 1
+2026-12-17 22:23:08   1280 races in 2.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-17 22:23:08 ROUND 10 stage 2
+2026-12-17 22:27:26   2400 races in 4.3 min (8.51 cpu-s per race, 0 errors)
+2026-12-17 22:27:26   black_forest           stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:27:26   fortmagma              stage1 0.65 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:27:26   olivermath             stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.034, accepted so far 4)
+2026-12-17 22:27:26   scotland               stage1 0.60 -> stage2 0.547 over 300: keep  (sigma 0.034, accepted so far 3)
+2026-12-17 22:27:26 ROUND 11 stage 1
+2026-12-17 22:29:45   1280 races in 2.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-17 22:29:45 ROUND 11 stage 2
+2026-12-17 22:34:04   2400 races in 4.3 min (8.52 cpu-s per race, 0 errors)
+2026-12-17 22:34:04   black_forest           stage1 0.53 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:34:04   fortmagma              stage1 0.65 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:34:04   olivermath             stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 22:34:04   scotland               stage1 0.60 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 22:34:04 ROUND 12 stage 1
+2026-12-17 22:36:22   1280 races in 2.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-17 22:36:22 ROUND 12 stage 2
+2026-12-17 22:40:41   2400 races in 4.3 min (8.53 cpu-s per race, 0 errors)
+2026-12-17 22:40:41   black_forest           stage1 0.62 -> stage2 0.577 over 300: ACCEPT  (sigma 0.030, accepted so far 3)
+2026-12-17 22:40:41   fortmagma              stage1 0.65 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:40:41   olivermath             stage1 0.60 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 22:40:41   scotland               stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 22:40:41 ROUND 13 stage 1
+2026-12-17 22:43:01   1280 races in 2.3 min (8.59 cpu-s per race, 0 errors)
+2026-12-17 22:43:01 ROUND 13 stage 2
+2026-12-17 22:47:19   2400 races in 4.3 min (8.50 cpu-s per race, 0 errors)
+2026-12-17 22:47:19   black_forest           stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 22:47:19   fortmagma              stage1 0.60 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:47:19   olivermath             stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 22:47:19   scotland               stage1 0.57 -> stage2 0.427 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 22:47:19 ROUND 14 stage 1
+2026-12-17 22:49:39   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-17 22:49:39 ROUND 14 stage 2
+2026-12-17 22:53:58   2400 races in 4.3 min (8.53 cpu-s per race, 0 errors)
+2026-12-17 22:53:58   black_forest           stage1 0.72 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 22:53:58   fortmagma              stage1 0.60 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:53:58   olivermath             stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 22:53:58   scotland               stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 22:53:58 ROUND 15 stage 1
+2026-12-17 22:56:17   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-17 22:56:17 ROUND 15 stage 2
+2026-12-17 23:00:38   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-17 23:00:38   black_forest           stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:00:38   fortmagma              stage1 0.60 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:00:38   olivermath             stage1 0.50 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:00:38   scotland               stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:00:38 ROUND 16 stage 1
+2026-12-17 23:02:56   1280 races in 2.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-17 23:02:56 ROUND 16 stage 2
+2026-12-17 23:07:15   2400 races in 4.3 min (8.52 cpu-s per race, 0 errors)
+2026-12-17 23:07:15   black_forest           stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:07:15   fortmagma              stage1 0.55 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 3)
+2026-12-17 23:07:15   olivermath             stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:07:15   scotland               stage1 0.57 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-17 23:07:15 ROUND 17 stage 1
+2026-12-17 23:09:35   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-17 23:09:35 ROUND 17 stage 2
+2026-12-17 23:13:54   2400 races in 4.3 min (8.54 cpu-s per race, 0 errors)
+2026-12-17 23:13:54   black_forest           stage1 0.62 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:13:54   fortmagma              stage1 0.62 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:13:54   olivermath             stage1 0.53 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:13:54   scotland               stage1 0.55 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:13:54 ROUND 18 stage 1
+2026-12-17 23:16:14   1280 races in 2.3 min (8.64 cpu-s per race, 0 errors)
+2026-12-17 23:16:14 ROUND 18 stage 2
+2026-12-17 23:20:33   2400 races in 4.3 min (8.52 cpu-s per race, 0 errors)
+2026-12-17 23:20:33   black_forest           stage1 0.57 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:20:33   fortmagma              stage1 0.62 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:20:33   olivermath             stage1 0.62 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:20:33   scotland               stage1 0.60 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-17 23:20:33 ROUND 19 stage 1
+2026-12-17 23:22:51   1280 races in 2.3 min (8.49 cpu-s per race, 0 errors)
+2026-12-17 23:22:51 ROUND 19 stage 2
+2026-12-17 23:27:10   2400 races in 4.3 min (8.53 cpu-s per race, 0 errors)
+2026-12-17 23:27:10   black_forest           stage1 0.62 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-17 23:27:10   fortmagma              stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:27:10   olivermath             stage1 0.47 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:27:10   scotland               stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:27:10 ROUND 20 stage 1
+2026-12-17 23:29:30   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-17 23:29:30 ROUND 20 stage 2
+2026-12-17 23:33:50   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-17 23:33:50   black_forest           stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:33:50   fortmagma              stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:33:50   olivermath             stage1 0.53 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:33:50   scotland               stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:33:50 ROUND 21 stage 1
+2026-12-17 23:36:09   1280 races in 2.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-17 23:36:09 ROUND 21 stage 2
+2026-12-17 23:40:28   2400 races in 4.3 min (8.53 cpu-s per race, 0 errors)
+2026-12-17 23:40:28   black_forest           stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:40:28   fortmagma              stage1 0.62 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:40:28   olivermath             stage1 0.65 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:40:28   scotland               stage1 0.62 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:40:28 ROUND 22 stage 1
+2026-12-17 23:42:48   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-17 23:42:48 ROUND 22 stage 2
+2026-12-17 23:47:08   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-17 23:47:08   black_forest           stage1 0.50 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-17 23:47:08   fortmagma              stage1 0.62 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:47:08   olivermath             stage1 0.65 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:47:08   scotland               stage1 0.62 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:47:08 ROUND 23 stage 1
+2026-12-17 23:49:27   1280 races in 2.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-17 23:49:27 ROUND 23 stage 2
+2026-12-17 23:53:47   2400 races in 4.3 min (8.53 cpu-s per race, 0 errors)
+2026-12-17 23:53:47   black_forest           stage1 0.53 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:53:47   fortmagma              stage1 0.57 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:53:47   olivermath             stage1 0.55 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:53:47   scotland               stage1 0.53 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:53:47 ROUND 24 stage 1
+2026-12-17 23:56:07   1280 races in 2.3 min (8.65 cpu-s per race, 0 errors)
+2026-12-17 23:56:07 ROUND 24 stage 2
+2026-12-18 00:00:27   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 00:00:27   black_forest           stage1 0.55 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:00:27   fortmagma              stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:00:27   olivermath             stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 00:00:27   scotland               stage1 0.57 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:00:27 ROUND 25 stage 1
+2026-12-18 00:02:46   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 00:02:46 ROUND 25 stage 2
+2026-12-18 00:07:06   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 00:07:06   black_forest           stage1 0.53 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:07:06   fortmagma              stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:07:06   olivermath             stage1 0.60 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-18 00:07:06   scotland               stage1 0.47 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:07:06 ROUND 26 stage 1
+2026-12-18 00:09:25   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 00:09:25 ROUND 26 stage 2
+2026-12-18 00:13:46   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 00:13:46   black_forest           stage1 0.65 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:13:46   fortmagma              stage1 0.55 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:13:46   olivermath             stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:13:46   scotland               stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:13:46 ROUND 27 stage 1
+2026-12-18 00:16:05   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 00:16:05 ROUND 27 stage 2
+2026-12-18 00:20:25   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 00:20:25   black_forest           stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:20:25   fortmagma              stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:20:25   olivermath             stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:20:25   scotland               stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:20:25 ROUND 28 stage 1
+2026-12-18 00:22:45   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 00:22:45 ROUND 28 stage 2
+2026-12-18 00:27:05   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 00:27:05   black_forest           stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:27:05   fortmagma              stage1 0.65 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:27:05   olivermath             stage1 0.57 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 00:27:05   scotland               stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:27:05 ROUND 29 stage 1
+2026-12-18 00:29:25   1280 races in 2.3 min (8.64 cpu-s per race, 0 errors)
+2026-12-18 00:29:25 ROUND 29 stage 2
+2026-12-18 00:33:45   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 00:33:45   black_forest           stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:33:45   fortmagma              stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:33:45   olivermath             stage1 0.57 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:33:45   scotland               stage1 0.68 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:33:45 ROUND 30 stage 1
+2026-12-18 00:36:06   1280 races in 2.3 min (8.67 cpu-s per race, 0 errors)
+2026-12-18 00:36:06 ROUND 30 stage 2
+2026-12-18 00:40:27   2400 races in 4.4 min (8.61 cpu-s per race, 0 errors)
+2026-12-18 00:40:27   black_forest           stage1 0.62 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:40:27   fortmagma              stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:40:27   olivermath             stage1 0.70 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:40:27   scotland               stage1 0.62 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 00:40:27 ROUND 31 stage 1
+2026-12-18 00:42:46   1280 races in 2.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 00:42:46 ROUND 31 stage 2
+2026-12-18 00:47:05   2400 races in 4.3 min (8.53 cpu-s per race, 0 errors)
+2026-12-18 00:47:05   black_forest           stage1 0.65 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 00:47:05   fortmagma              stage1 0.53 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:47:05   olivermath             stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:47:05   scotland               stage1 0.68 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:47:05 ROUND 32 stage 1
+2026-12-18 00:49:25   1280 races in 2.3 min (8.59 cpu-s per race, 0 errors)
+2026-12-18 00:49:25 ROUND 32 stage 2
+2026-12-18 00:53:43   2400 races in 4.3 min (8.52 cpu-s per race, 0 errors)
+2026-12-18 00:53:43   black_forest           stage1 0.53 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:53:43   fortmagma              stage1 0.57 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:53:43   olivermath             stage1 0.65 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:53:43   scotland               stage1 0.55 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:53:43 ROUND 33 stage 1
+2026-12-18 00:56:04   1280 races in 2.3 min (8.67 cpu-s per race, 0 errors)
+2026-12-18 00:56:04 ROUND 33 stage 2
+2026-12-18 01:00:24   2400 races in 4.3 min (8.54 cpu-s per race, 0 errors)
+2026-12-18 01:00:24   black_forest           stage1 0.53 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:00:24   fortmagma              stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:00:24   olivermath             stage1 0.55 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:00:24   scotland               stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:00:24 ROUND 34 stage 1
+2026-12-18 01:02:44   1280 races in 2.3 min (8.68 cpu-s per race, 0 errors)
+2026-12-18 01:02:44 ROUND 34 stage 2
+2026-12-18 01:07:05   2400 races in 4.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 01:07:05   black_forest           stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:07:05   fortmagma              stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:07:05   olivermath             stage1 0.55 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:07:05   scotland               stage1 0.50 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:07:05 ROUND 35 stage 1
+2026-12-18 01:09:24   1280 races in 2.3 min (8.61 cpu-s per race, 0 errors)
+2026-12-18 01:09:24 ROUND 35 stage 2
+2026-12-18 01:13:44   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 01:13:44   black_forest           stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:13:44   fortmagma              stage1 0.70 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:13:44   olivermath             stage1 0.55 -> stage2 0.577 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 01:13:44   scotland               stage1 0.53 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:13:45 ROUND 36 stage 1
+2026-12-18 01:16:04   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 01:16:04 ROUND 36 stage 2
+2026-12-18 01:20:24   2400 races in 4.3 min (8.54 cpu-s per race, 0 errors)
+2026-12-18 01:20:24   black_forest           stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:20:24   fortmagma              stage1 0.72 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:20:24   olivermath             stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:20:24   scotland               stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:20:24 ROUND 37 stage 1
+2026-12-18 01:22:43   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 01:22:43 ROUND 37 stage 2
+2026-12-18 01:27:03   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 01:27:03   black_forest           stage1 0.50 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:27:03   fortmagma              stage1 0.55 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:27:03   olivermath             stage1 0.50 -> stage2 0.443 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:27:03   scotland               stage1 0.65 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 01:27:03 ROUND 38 stage 1
+2026-12-18 01:29:24   1280 races in 2.3 min (8.66 cpu-s per race, 0 errors)
+2026-12-18 01:29:24 ROUND 38 stage 2
+2026-12-18 01:33:43   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 01:33:43   black_forest           stage1 0.62 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:33:43   fortmagma              stage1 0.57 -> stage2 0.583 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-18 01:33:43   olivermath             stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:33:43   scotland               stage1 0.53 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:33:43 ROUND 39 stage 1
+2026-12-18 01:36:04   1280 races in 2.3 min (8.65 cpu-s per race, 0 errors)
+2026-12-18 01:36:04 ROUND 39 stage 2
+2026-12-18 01:40:23   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 01:40:23   black_forest           stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:40:23   fortmagma              stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 01:40:23   olivermath             stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:40:23   scotland               stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:40:23 ROUND 40 stage 1
+2026-12-18 01:42:44   1280 races in 2.3 min (8.67 cpu-s per race, 0 errors)
+2026-12-18 01:42:44 ROUND 40 stage 2
+2026-12-18 01:47:04   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 01:47:04   black_forest           stage1 0.57 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:47:04   fortmagma              stage1 0.68 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 01:47:04   olivermath             stage1 0.53 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:47:04   scotland               stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:47:04 ROUND 41 stage 1
+2026-12-18 01:49:23   1280 races in 2.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 01:49:23 ROUND 41 stage 2
+2026-12-18 01:53:44   2400 races in 4.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 01:53:44   black_forest           stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:53:44   fortmagma              stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 01:53:44   olivermath             stage1 0.53 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:53:44   scotland               stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:53:44 ROUND 42 stage 1
+2026-12-18 01:56:04   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-18 01:56:04 ROUND 42 stage 2
+2026-12-18 02:00:24   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 02:00:24   black_forest           stage1 0.62 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:00:24   fortmagma              stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 02:00:24   olivermath             stage1 0.50 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:00:24   scotland               stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:00:24 ROUND 43 stage 1
+2026-12-18 02:02:45   1280 races in 2.3 min (8.67 cpu-s per race, 0 errors)
+2026-12-18 02:02:45 ROUND 43 stage 2
+2026-12-18 02:07:05   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 02:07:05   black_forest           stage1 0.53 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:07:05   fortmagma              stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 02:07:05   olivermath             stage1 0.57 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:07:05   scotland               stage1 0.60 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:07:05 ROUND 44 stage 1
+2026-12-18 02:09:24   1280 races in 2.3 min (8.59 cpu-s per race, 0 errors)
+2026-12-18 02:09:24 ROUND 44 stage 2
+2026-12-18 02:13:45   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 02:13:45   black_forest           stage1 0.62 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:13:45   fortmagma              stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 02:13:45   olivermath             stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:13:45   scotland               stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:13:45 ROUND 45 stage 1
+2026-12-18 02:16:04   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 02:16:04 ROUND 45 stage 2
+2026-12-18 02:20:24   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 02:20:24   black_forest           stage1 0.60 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:20:24   fortmagma              stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 02:20:24   olivermath             stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:20:24   scotland               stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:20:24 ROUND 46 stage 1
+2026-12-18 02:22:45   1280 races in 2.3 min (8.67 cpu-s per race, 0 errors)
+2026-12-18 02:22:45 ROUND 46 stage 2
+2026-12-18 02:27:04   2400 races in 4.3 min (8.54 cpu-s per race, 0 errors)
+2026-12-18 02:27:04   black_forest           stage1 0.53 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:27:04   fortmagma              stage1 0.62 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 02:27:04   olivermath             stage1 0.53 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:27:04   scotland               stage1 0.62 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:27:04 ROUND 47 stage 1
+2026-12-18 02:29:23   1280 races in 2.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 02:29:23 ROUND 47 stage 2
+2026-12-18 02:33:44   2400 races in 4.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 02:33:44   black_forest           stage1 0.65 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:33:44   fortmagma              stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 02:33:44   olivermath             stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:33:44   scotland               stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:33:44 ROUND 48 stage 1
+2026-12-18 02:36:03   1280 races in 2.3 min (8.61 cpu-s per race, 0 errors)
+2026-12-18 02:36:03 ROUND 48 stage 2
+2026-12-18 02:40:24   2400 races in 4.3 min (8.59 cpu-s per race, 0 errors)
+2026-12-18 02:40:24   black_forest           stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:40:24   fortmagma              stage1 0.72 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 02:40:24   olivermath             stage1 0.65 -> stage2 0.433 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:40:24   scotland               stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:40:24 ROUND 49 stage 1
+2026-12-18 02:42:43   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 02:42:44 ROUND 49 stage 2
+2026-12-18 02:47:03   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 02:47:03   black_forest           stage1 0.53 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:47:03   fortmagma              stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 02:47:03   olivermath             stage1 0.50 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:47:03   scotland               stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:47:03 ROUND 50 stage 1
+2026-12-18 02:49:23   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-18 02:49:23 ROUND 50 stage 2
+2026-12-18 02:53:43   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 02:53:43   black_forest           stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:53:43   fortmagma              stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 02:53:43   olivermath             stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:53:43   scotland               stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:53:43 ROUND 51 stage 1
+2026-12-18 02:56:02   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 02:56:02 ROUND 51 stage 2
+2026-12-18 03:00:24   2400 races in 4.4 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 03:00:24   black_forest           stage1 0.55 -> stage2 0.450 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:00:24   fortmagma              stage1 0.65 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:00:24   olivermath             stage1 0.47 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:00:24   scotland               stage1 0.60 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:00:24 ROUND 52 stage 1
+2026-12-18 03:02:44   1280 races in 2.3 min (8.65 cpu-s per race, 0 errors)
+2026-12-18 03:02:44 ROUND 52 stage 2
+2026-12-18 03:07:04   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 03:07:04   black_forest           stage1 0.57 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 03:07:04   fortmagma              stage1 0.62 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:07:04   olivermath             stage1 0.62 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:07:04   scotland               stage1 0.62 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:07:04 ROUND 53 stage 1
+2026-12-18 03:09:24   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 03:09:24 ROUND 53 stage 2
+2026-12-18 03:13:43   2400 races in 4.3 min (8.54 cpu-s per race, 0 errors)
+2026-12-18 03:13:43   black_forest           stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:13:43   fortmagma              stage1 0.53 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:13:43   olivermath             stage1 0.57 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:13:43   scotland               stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:13:43 ROUND 54 stage 1
+2026-12-18 03:16:03   1280 races in 2.3 min (8.64 cpu-s per race, 0 errors)
+2026-12-18 03:16:03 ROUND 54 stage 2
+2026-12-18 03:20:22   2400 races in 4.3 min (8.52 cpu-s per race, 0 errors)
+2026-12-18 03:20:22   black_forest           stage1 0.60 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:20:22   fortmagma              stage1 0.62 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:20:22   olivermath             stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:20:22   scotland               stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:20:22 ROUND 55 stage 1
+2026-12-18 03:22:43   1280 races in 2.3 min (8.67 cpu-s per race, 0 errors)
+2026-12-18 03:22:43 ROUND 55 stage 2
+2026-12-18 03:27:03   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 03:27:03   black_forest           stage1 0.55 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:27:03   fortmagma              stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:27:03   olivermath             stage1 0.53 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:27:03   scotland               stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:27:03 ROUND 56 stage 1
+2026-12-18 03:29:23   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 03:29:23 ROUND 56 stage 2
+2026-12-18 03:33:42   2400 races in 4.3 min (8.54 cpu-s per race, 0 errors)
+2026-12-18 03:33:42   black_forest           stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:33:42   fortmagma              stage1 0.60 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-18 03:33:42   olivermath             stage1 0.55 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:33:42   scotland               stage1 0.70 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:33:42 ROUND 57 stage 1
+2026-12-18 03:36:02   1280 races in 2.3 min (8.64 cpu-s per race, 0 errors)
+2026-12-18 03:36:02 ROUND 57 stage 2
+2026-12-18 03:40:22   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 03:40:22   black_forest           stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:40:22   fortmagma              stage1 0.53 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 03:40:22   olivermath             stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:40:22   scotland               stage1 0.65 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:40:22 ROUND 58 stage 1
+2026-12-18 03:42:43   1280 races in 2.3 min (8.67 cpu-s per race, 0 errors)
+2026-12-18 03:42:43 ROUND 58 stage 2
+2026-12-18 03:47:03   2400 races in 4.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 03:47:03   black_forest           stage1 0.53 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:47:03   fortmagma              stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 03:47:03   olivermath             stage1 0.53 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:47:03   scotland               stage1 0.75 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:47:03 ROUND 59 stage 1
+2026-12-18 03:49:23   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 03:49:23 ROUND 59 stage 2
+2026-12-18 03:53:43   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 03:53:43   black_forest           stage1 0.62 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:53:43   fortmagma              stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 03:53:43   olivermath             stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:53:43   scotland               stage1 0.55 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:53:43 ROUND 60 stage 1
+2026-12-18 03:56:03   1280 races in 2.3 min (8.65 cpu-s per race, 0 errors)
+2026-12-18 03:56:03 ROUND 60 stage 2
+2026-12-18 04:00:24   2400 races in 4.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 04:00:24   black_forest           stage1 0.53 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:00:24   fortmagma              stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:00:24   olivermath             stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:00:24   scotland               stage1 0.68 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:00:24 ROUND 61 stage 1
+2026-12-18 04:02:43   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 04:02:43 ROUND 61 stage 2
+2026-12-18 04:07:04   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 04:07:04   black_forest           stage1 0.50 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:07:04   fortmagma              stage1 0.60 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:07:04   olivermath             stage1 0.57 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:07:04   scotland               stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:07:04 ROUND 62 stage 1
+2026-12-18 04:09:24   1280 races in 2.3 min (8.65 cpu-s per race, 0 errors)
+2026-12-18 04:09:24 ROUND 62 stage 2
+2026-12-18 04:13:45   2400 races in 4.3 min (8.59 cpu-s per race, 0 errors)
+2026-12-18 04:13:45   black_forest           stage1 0.68 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:13:45   fortmagma              stage1 0.62 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:13:45   olivermath             stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:13:45   scotland               stage1 0.47 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:13:45 ROUND 63 stage 1
+2026-12-18 04:16:05   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 04:16:05 ROUND 63 stage 2
+2026-12-18 04:20:24   2400 races in 4.3 min (8.54 cpu-s per race, 0 errors)
+2026-12-18 04:20:24   black_forest           stage1 0.53 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:20:24   fortmagma              stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:20:24   olivermath             stage1 0.62 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:20:24   scotland               stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:20:24 ROUND 64 stage 1
+2026-12-18 04:22:44   1280 races in 2.3 min (8.65 cpu-s per race, 0 errors)
+2026-12-18 04:22:44 ROUND 64 stage 2
+2026-12-18 04:27:04   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 04:27:04   black_forest           stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:27:04   fortmagma              stage1 0.60 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:27:04   olivermath             stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:27:04   scotland               stage1 0.53 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:27:05 ROUND 65 stage 1
+2026-12-18 04:29:25   1280 races in 2.3 min (8.64 cpu-s per race, 0 errors)
+2026-12-18 04:29:25 ROUND 65 stage 2
+2026-12-18 04:33:46   2400 races in 4.4 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 04:33:46   black_forest           stage1 0.68 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:33:46   fortmagma              stage1 0.62 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:33:46   olivermath             stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:33:46   scotland               stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:33:46 ROUND 66 stage 1
+2026-12-18 04:36:05   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 04:36:05 ROUND 66 stage 2
+2026-12-18 04:40:25   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 04:40:25   black_forest           stage1 0.62 -> stage2 0.580 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 04:40:25   fortmagma              stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:40:25   olivermath             stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:40:25   scotland               stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:40:25 ROUND 67 stage 1
+2026-12-18 04:42:45   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-18 04:42:45 ROUND 67 stage 2
+2026-12-18 04:47:06   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 04:47:06   black_forest           stage1 0.53 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 04:47:06   fortmagma              stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:47:06   olivermath             stage1 0.53 -> stage2 0.577 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 04:47:06   scotland               stage1 0.62 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:47:06 ROUND 68 stage 1
+2026-12-18 04:49:25   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 04:49:25 ROUND 68 stage 2
+2026-12-18 04:53:45   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 04:53:45   black_forest           stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 04:53:45   fortmagma              stage1 0.80 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:53:45   olivermath             stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:53:45   scotland               stage1 0.65 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:53:45 ROUND 69 stage 1
+2026-12-18 04:56:05   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-18 04:56:05 ROUND 69 stage 2
+2026-12-18 05:00:25   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 05:00:25   black_forest           stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 05:00:25   fortmagma              stage1 0.50 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 05:00:25   olivermath             stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:00:25   scotland               stage1 0.70 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:00:25 ROUND 70 stage 1
+2026-12-18 05:02:47   1280 races in 2.4 min (8.73 cpu-s per race, 0 errors)
+2026-12-18 05:02:47 ROUND 70 stage 2
+2026-12-18 05:07:07   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 05:07:07   black_forest           stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 05:07:07   fortmagma              stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:07:07   olivermath             stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:07:07   scotland               stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:07:07 ROUND 71 stage 1
+2026-12-18 05:09:27   1280 races in 2.3 min (8.64 cpu-s per race, 0 errors)
+2026-12-18 05:09:27 ROUND 71 stage 2
+2026-12-18 05:13:48   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 05:13:48   black_forest           stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 05:13:48   fortmagma              stage1 0.70 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:13:48   olivermath             stage1 0.45 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:13:48   scotland               stage1 0.72 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:13:48 ROUND 72 stage 1
+2026-12-18 05:16:08   1280 races in 2.3 min (8.66 cpu-s per race, 0 errors)
+2026-12-18 05:16:08 ROUND 72 stage 2
+2026-12-18 05:20:28   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 05:20:28   black_forest           stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 05:20:28   fortmagma              stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:20:28   olivermath             stage1 0.68 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:20:28   scotland               stage1 0.57 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:20:28 ROUND 73 stage 1
+2026-12-18 05:22:48   1280 races in 2.3 min (8.61 cpu-s per race, 0 errors)
+2026-12-18 05:22:48 ROUND 73 stage 2
+2026-12-18 05:27:09   2400 races in 4.4 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 05:27:09   black_forest           stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 05:27:09   fortmagma              stage1 0.68 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:27:09   olivermath             stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:27:09   scotland               stage1 0.62 -> stage2 0.590 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 05:27:09 ROUND 74 stage 1
+2026-12-18 05:29:29   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 05:29:29 ROUND 74 stage 2
+2026-12-18 05:33:50   2400 races in 4.3 min (8.59 cpu-s per race, 0 errors)
+2026-12-18 05:33:50   black_forest           stage1 0.62 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 05:33:50   fortmagma              stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:33:50   olivermath             stage1 0.53 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:33:50   scotland               stage1 0.68 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:33:50 ROUND 75 stage 1
+2026-12-18 05:36:11   1280 races in 2.4 min (8.71 cpu-s per race, 0 errors)
+2026-12-18 05:36:11 ROUND 75 stage 2
+2026-12-18 05:40:31   2400 races in 4.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 05:40:31   black_forest           stage1 0.62 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 05:40:31   fortmagma              stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:40:31   olivermath             stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:40:31   scotland               stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:40:31 ROUND 76 stage 1
+2026-12-18 05:42:51   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-18 05:42:51 ROUND 76 stage 2
+2026-12-18 05:47:11   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 05:47:11   black_forest           stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 05:47:11   fortmagma              stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:47:11   olivermath             stage1 0.65 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:47:11   scotland               stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:47:11 ROUND 77 stage 1
+2026-12-18 05:49:31   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-18 05:49:31 ROUND 77 stage 2
+2026-12-18 05:53:52   2400 races in 4.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 05:53:52   black_forest           stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 05:53:52   fortmagma              stage1 0.62 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:53:52   olivermath             stage1 0.65 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:53:52   scotland               stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:53:52 ROUND 78 stage 1
+2026-12-18 05:56:12   1280 races in 2.3 min (8.66 cpu-s per race, 0 errors)
+2026-12-18 05:56:12 ROUND 78 stage 2
+2026-12-18 06:00:32   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 06:00:32   black_forest           stage1 0.68 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:00:32   fortmagma              stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:00:32   olivermath             stage1 0.50 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:00:32   scotland               stage1 0.53 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:00:32 ROUND 79 stage 1
+2026-12-18 06:02:53   1280 races in 2.3 min (8.66 cpu-s per race, 0 errors)
+2026-12-18 06:02:53 ROUND 79 stage 2
+2026-12-18 06:07:13   2400 races in 4.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 06:07:13   black_forest           stage1 0.53 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:07:13   fortmagma              stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:07:13   olivermath             stage1 0.55 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:07:13   scotland               stage1 0.53 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:07:13 ROUND 80 stage 1
+2026-12-18 06:09:33   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 06:09:33 ROUND 80 stage 2
+2026-12-18 06:13:53   2400 races in 4.3 min (8.54 cpu-s per race, 0 errors)
+2026-12-18 06:13:53   black_forest           stage1 0.65 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:13:53   fortmagma              stage1 0.50 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 06:13:53   olivermath             stage1 0.60 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:13:53   scotland               stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:13:53 ROUND 81 stage 1
+2026-12-18 06:16:13   1280 races in 2.3 min (8.67 cpu-s per race, 0 errors)
+2026-12-18 06:16:13 ROUND 81 stage 2
+2026-12-18 06:20:34   2400 races in 4.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 06:20:34   black_forest           stage1 0.50 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:20:34   fortmagma              stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 06:20:34   olivermath             stage1 0.55 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:20:34   scotland               stage1 0.53 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:20:34 ROUND 82 stage 1
+2026-12-18 06:22:54   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-18 06:22:54 ROUND 82 stage 2
+2026-12-18 06:27:14   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 06:27:14   black_forest           stage1 0.62 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:27:14   fortmagma              stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 06:27:14   olivermath             stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:27:14   scotland               stage1 0.65 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:27:14 ROUND 83 stage 1
+2026-12-18 06:29:34   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 06:29:34 ROUND 83 stage 2
+2026-12-18 06:33:54   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 06:33:54   black_forest           stage1 0.57 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:33:54   fortmagma              stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 06:33:54   olivermath             stage1 0.62 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:33:54   scotland               stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:33:54 ROUND 84 stage 1
+2026-12-18 06:36:14   1280 races in 2.3 min (8.61 cpu-s per race, 0 errors)
+2026-12-18 06:36:14 ROUND 84 stage 2
+2026-12-18 06:40:34   2400 races in 4.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 06:40:34   black_forest           stage1 0.50 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:40:34   fortmagma              stage1 0.60 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 06:40:34   olivermath             stage1 0.53 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:40:34   scotland               stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:40:34 ROUND 85 stage 1
+2026-12-18 06:42:55   1280 races in 2.3 min (8.69 cpu-s per race, 0 errors)
+2026-12-18 06:42:55 ROUND 85 stage 2
+2026-12-18 06:47:15   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 06:47:15   black_forest           stage1 0.68 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:47:15   fortmagma              stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 06:47:15   olivermath             stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:47:15   scotland               stage1 0.68 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 06:47:15 ROUND 86 stage 1
+2026-12-18 06:49:36   1280 races in 2.3 min (8.69 cpu-s per race, 0 errors)
+2026-12-18 06:49:36 ROUND 86 stage 2
+2026-12-18 06:53:56   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 06:53:56   black_forest           stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:53:56   fortmagma              stage1 0.68 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 06:53:56   olivermath             stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:53:56   scotland               stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:53:56 ROUND 87 stage 1
+2026-12-18 06:56:15   1280 races in 2.3 min (8.59 cpu-s per race, 0 errors)
+2026-12-18 06:56:15 ROUND 87 stage 2
+2026-12-18 07:00:35   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 07:00:35   black_forest           stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:00:35   fortmagma              stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:00:35   olivermath             stage1 0.50 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:00:35   scotland               stage1 0.57 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 07:00:35 ROUND 88 stage 1
+2026-12-18 07:02:54   1280 races in 2.3 min (8.59 cpu-s per race, 0 errors)
+2026-12-18 07:02:54 ROUND 88 stage 2
+2026-12-18 07:07:13   2400 races in 4.3 min (8.53 cpu-s per race, 0 errors)
+2026-12-18 07:07:13   black_forest           stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:07:13   fortmagma              stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:07:13   olivermath             stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:07:13   scotland               stage1 0.70 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 07:07:13 ROUND 89 stage 1
+2026-12-18 07:09:33   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-18 07:09:33 ROUND 89 stage 2
+2026-12-18 07:13:53   2400 races in 4.3 min (8.54 cpu-s per race, 0 errors)
+2026-12-18 07:13:53   black_forest           stage1 0.70 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:13:53   fortmagma              stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:13:53   olivermath             stage1 0.62 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 07:13:53   scotland               stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 07:13:53 ROUND 90 stage 1
+2026-12-18 07:16:13   1280 races in 2.3 min (8.65 cpu-s per race, 0 errors)
+2026-12-18 07:16:13 ROUND 90 stage 2
+2026-12-18 07:20:33   2400 races in 4.3 min (8.54 cpu-s per race, 0 errors)
+2026-12-18 07:20:33   black_forest           stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:20:33   fortmagma              stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:20:33   olivermath             stage1 0.65 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:20:33   scotland               stage1 0.62 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 07:20:33 ROUND 91 stage 1
+2026-12-18 07:22:52   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 07:22:52 ROUND 91 stage 2
+2026-12-18 07:27:12   2400 races in 4.3 min (8.54 cpu-s per race, 0 errors)
+2026-12-18 07:27:12   black_forest           stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:27:12   fortmagma              stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:27:12   olivermath             stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:27:12   scotland               stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 07:27:12 ROUND 92 stage 1
+2026-12-18 07:29:31   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 07:29:31 ROUND 92 stage 2
+2026-12-18 07:33:52   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 07:33:52   black_forest           stage1 0.50 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:33:52   fortmagma              stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:33:52   olivermath             stage1 0.60 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:33:52   scotland               stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 07:33:52 ROUND 93 stage 1
+2026-12-18 07:36:11   1280 races in 2.3 min (8.63 cpu-s per race, 0 errors)
+2026-12-18 07:36:11 ROUND 93 stage 2
+2026-12-18 07:40:32   2400 races in 4.4 min (8.59 cpu-s per race, 0 errors)
+2026-12-18 07:40:32   black_forest           stage1 0.62 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:40:33   fortmagma              stage1 0.53 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 07:40:33   olivermath             stage1 0.62 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:40:33   scotland               stage1 0.62 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 07:40:33 ROUND 94 stage 1
+2026-12-18 07:42:52   1280 races in 2.3 min (8.59 cpu-s per race, 0 errors)
+2026-12-18 07:42:52 ROUND 94 stage 2
+2026-12-18 07:47:12   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 07:47:12   black_forest           stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:47:12   fortmagma              stage1 0.60 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:47:12   olivermath             stage1 0.70 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:47:12   scotland               stage1 0.65 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 07:47:12 ROUND 95 stage 1
+2026-12-18 07:49:32   1280 races in 2.3 min (8.64 cpu-s per race, 0 errors)
+2026-12-18 07:49:32 ROUND 95 stage 2
+2026-12-18 07:53:51   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 07:53:51   black_forest           stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:53:51   fortmagma              stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:53:51   olivermath             stage1 0.65 -> stage2 0.587 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 07:53:51   scotland               stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 07:53:51 ROUND 96 stage 1
+2026-12-18 07:56:11   1280 races in 2.3 min (8.65 cpu-s per race, 0 errors)
+2026-12-18 07:56:11 ROUND 96 stage 2
+2026-12-18 08:00:32   2400 races in 4.3 min (8.58 cpu-s per race, 0 errors)
+2026-12-18 08:00:32   black_forest           stage1 0.65 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:00:32   fortmagma              stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:00:32   olivermath             stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:00:32   scotland               stage1 0.62 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:00:32 ROUND 97 stage 1
+2026-12-18 08:02:52   1280 races in 2.3 min (8.66 cpu-s per race, 0 errors)
+2026-12-18 08:02:52 ROUND 97 stage 2
+2026-12-18 08:07:12   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 08:07:12   black_forest           stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:07:12   fortmagma              stage1 0.55 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:07:12   olivermath             stage1 0.62 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:07:12   scotland               stage1 0.60 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:07:12 ROUND 98 stage 1
+2026-12-18 08:09:33   1280 races in 2.3 min (8.69 cpu-s per race, 0 errors)
+2026-12-18 08:09:33 ROUND 98 stage 2
+2026-12-18 08:13:54   2400 races in 4.3 min (8.59 cpu-s per race, 0 errors)
+2026-12-18 08:13:54   black_forest           stage1 0.57 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:13:54   fortmagma              stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:13:54   olivermath             stage1 0.55 -> stage2 0.410 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:13:54   scotland               stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:13:54 ROUND 99 stage 1
+2026-12-18 08:16:13   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 08:16:13 ROUND 99 stage 2
+2026-12-18 08:20:33   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 08:20:33   black_forest           stage1 0.55 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 08:20:33   fortmagma              stage1 0.65 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:20:33   olivermath             stage1 0.55 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:20:33   scotland               stage1 0.55 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:20:33 ROUND 100 stage 1
+2026-12-18 08:22:54   1280 races in 2.3 min (8.67 cpu-s per race, 0 errors)
+2026-12-18 08:22:54 ROUND 100 stage 2
+2026-12-18 08:27:15   2400 races in 4.4 min (8.59 cpu-s per race, 0 errors)
+2026-12-18 08:27:15   black_forest           stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:27:15   fortmagma              stage1 0.62 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:27:15   olivermath             stage1 0.50 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 08:27:15   scotland               stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:27:15 ROUND 101 stage 1
+2026-12-18 08:29:35   1280 races in 2.3 min (8.65 cpu-s per race, 0 errors)
+2026-12-18 08:29:35 ROUND 101 stage 2
+2026-12-18 08:33:55   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 08:33:55   black_forest           stage1 0.57 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:33:55   fortmagma              stage1 0.57 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:33:55   olivermath             stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:33:55   scotland               stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:33:55 ROUND 102 stage 1
+2026-12-18 08:36:15   1280 races in 2.3 min (8.64 cpu-s per race, 0 errors)
+2026-12-18 08:36:15 ROUND 102 stage 2
+2026-12-18 08:40:36   2400 races in 4.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 08:40:36   black_forest           stage1 0.53 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 08:40:36   fortmagma              stage1 0.60 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 08:40:36   olivermath             stage1 0.62 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:40:36   scotland               stage1 0.60 -> stage2 0.450 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:40:36 ROUND 103 stage 1
+2026-12-18 08:42:55   1280 races in 2.3 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 08:42:55 ROUND 103 stage 2
+2026-12-18 08:47:15   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 08:47:15   black_forest           stage1 0.60 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:47:15   fortmagma              stage1 0.62 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:47:15   olivermath             stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:47:15   scotland               stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:47:15 ROUND 104 stage 1
+2026-12-18 08:49:35   1280 races in 2.3 min (8.66 cpu-s per race, 0 errors)
+2026-12-18 08:49:35 ROUND 104 stage 2
+2026-12-18 08:53:55   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 08:53:55   black_forest           stage1 0.62 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:53:55   fortmagma              stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:53:55   olivermath             stage1 0.62 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:53:55   scotland               stage1 0.55 -> stage2 0.440 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:53:55 ROUND 105 stage 1
+2026-12-18 08:56:14   1280 races in 2.3 min (8.62 cpu-s per race, 0 errors)
+2026-12-18 08:56:14 ROUND 105 stage 2
+2026-12-18 09:00:34   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 09:00:34   black_forest           stage1 0.55 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:00:34   fortmagma              stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:00:34   olivermath             stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:00:34   scotland               stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:00:34 ROUND 106 stage 1
+2026-12-18 09:02:54   1280 races in 2.3 min (8.65 cpu-s per race, 0 errors)
+2026-12-18 09:02:54 ROUND 106 stage 2
+2026-12-18 09:07:16   2400 races in 4.4 min (8.60 cpu-s per race, 0 errors)
+2026-12-18 09:07:16   black_forest           stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:07:16   fortmagma              stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:07:16   olivermath             stage1 0.57 -> stage2 0.440 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:07:16   scotland               stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:07:16 ROUND 107 stage 1
+2026-12-18 09:09:35   1280 races in 2.3 min (8.57 cpu-s per race, 0 errors)
+2026-12-18 09:09:35 ROUND 107 stage 2
+2026-12-18 09:13:55   2400 races in 4.3 min (8.55 cpu-s per race, 0 errors)
+2026-12-18 09:13:55   black_forest           stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:13:55   fortmagma              stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:13:55   olivermath             stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:13:55   scotland               stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:13:55 ROUND 108 stage 1
+2026-12-18 09:16:15   1280 races in 2.3 min (8.67 cpu-s per race, 0 errors)
+2026-12-18 09:16:15 ROUND 108 stage 2
+2026-12-18 09:20:35   2400 races in 4.3 min (8.56 cpu-s per race, 0 errors)
+2026-12-18 09:20:35   black_forest           stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:20:35   fortmagma              stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:20:35   olivermath             stage1 0.53 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:20:35   scotland               stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:20:35 stop searching: round 109, 0.18 h left, next round needs ~0.11 h + final ~0.10 h
+2026-12-18 09:20:35 FINAL CHECK vs original v4m on 800 fresh races: ['black_forest', 'fortmagma', 'olivermath', 'scotland']
+2026-12-18 09:26:27   3200 races in 5.9 min (8.69 cpu-s per race, 0 errors)
+2026-12-18 09:26:27   black_forest           final settings ahead of v4m in 0.601 of 800: SWITCH
+2026-12-18 09:26:27   fortmagma              final settings ahead of v4m in 0.559 of 800: SWITCH
+2026-12-18 09:26:27   olivermath             final settings ahead of v4m in 0.671 of 800: SWITCH
+2026-12-18 09:26:27   scotland               final settings ahead of v4m in 0.639 of 800: SWITCH
+2026-12-18 09:26:29 DONE: switched ['black_forest', 'fortmagma', 'olivermath', 'scotland'] -> out_B/v4t.pt, out_B/final.json

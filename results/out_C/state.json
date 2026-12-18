@@ -1,0 +1,722 @@
+{
+ "round": 134,
+ "stage": 1,
+ "next_seed": 996320,
+ "race_cpu_s": 6.680377006530762,
+ "orig": {
+  "candela_city": {
+   "pilot_start": 0.7312,
+   "pilot_release": 0.144,
+   "pilot_min_hold": 14,
+   "pilot_max_hold": 75,
+   "pilot_look": 11.0106,
+   "pilot_look_per_speed": 0.4021,
+   "pilot_min_speed": 11.6175,
+   "pilot_edge": 0.8765,
+   "pilot_far_scale": 1.5703,
+   "pilot_far_frac": 0.1942,
+   "pilot_off_start": 0.7846,
+   "pilot_residual": 0.4167,
+   "nitro_curv": 0.15,
+   "nitro_min_speed": 10.0,
+   "zipper_curv": 0.2,
+   "line_mix": 0.0,
+   "line_look": 10.0,
+   "line_inside": 0.0
+  },
+  "gran_paradiso_island": {
+   "pilot_start": 0.4745,
+   "pilot_release": 0.4677,
+   "pilot_min_hold": 13,
+   "pilot_max_hold": 92,
+   "pilot_look": 13.6213,
+   "pilot_look_per_speed": 0.437,
+   "pilot_min_speed": 11.2253,
+   "pilot_edge": 0.5156,
+   "pilot_far_scale": 3.1071,
+   "pilot_far_frac": 0.0,
+   "pilot_off_start": 0.8943,
+   "pilot_residual": 0.4602,
+   "nitro_curv": 0.15,
+   "nitro_min_speed": 10.0,
+   "zipper_curv": 0.2,
+   "line_mix": 0.0,
+   "line_look": 10.0,
+   "line_inside": 0.0
+  },
+  "ravenbridge_mansion": {
+   "pilot_start": 0.4922,
+   "pilot_release": 0.2954,
+   "pilot_min_hold": 12,
+   "pilot_max_hold": 100,
+   "pilot_look": 7.4253,
+   "pilot_look_per_speed": 0.486,
+   "pilot_min_speed": 13.3689,
+   "pilot_edge": 0.5117,
+   "pilot_far_scale": 3.2382,
+   "pilot_far_frac": 0.0415,
+   "pilot_off_start": 0.7874,
+   "pilot_residual": 0.5,
+   "nitro_curv": 0.15,
+   "nitro_min_speed": 10.0,
+   "zipper_curv": 0.2,
+   "line_mix": 0.0,
+   "line_look": 10.0,
+   "line_inside": 0.0
+  },
+  "snowmountain": {
+   "pilot_start": 0.4601,
+   "pilot_release": 0.4598,
+   "pilot_min_hold": 17,
+   "pilot_max_hold": 79,
+   "pilot_look": 9.144,
+   "pilot_look_per_speed": 0.465,
+   "pilot_min_speed": 14.5381,
+   "pilot_edge": 0.5432,
+   "pilot_far_scale": 3.5,
+   "pilot_far_frac": 0.3397,
+   "pilot_off_start": 0.9998,
+   "pilot_residual": 0.3936,
+   "nitro_curv": 0.15,
+   "nitro_min_speed": 10.0,
+   "zipper_curv": 0.2,
+   "line_mix": 0.0,
+   "line_look": 10.0,
+   "line_inside": 0.0
+  }
+ },
+ "tracks": {
+  "candela_city": {
+   "inc": {
+    "pilot_start": 0.6912,
+    "pilot_release": 0.0765,
+    "pilot_min_hold": 10,
+    "pilot_max_hold": 92,
+    "pilot_look": 10.7504,
+    "pilot_look_per_speed": 0.5262,
+    "pilot_min_speed": 12.6623,
+    "pilot_edge": 1.0,
+    "pilot_far_scale": 1.3502,
+    "pilot_far_frac": 0.3217,
+    "pilot_off_start": 0.9837,
+    "pilot_residual": 0.38,
+    "nitro_curv": 0.1073,
+    "nitro_min_speed": 17.9229,
+    "zipper_curv": 0.1397,
+    "line_mix": 0.282,
+    "line_look": 5.3056,
+    "line_inside": 0.4558
+   },
+   "sigma": 0.03,
+   "fails": 0,
+   "accepted": [
+    {
+     "round": 2,
+     "rate": 0.6533333333333333,
+     "n": 300
+    },
+    {
+     "round": 4,
+     "rate": 0.59,
+     "n": 300
+    },
+    {
+     "round": 5,
+     "rate": 0.6166666666666667,
+     "n": 300
+    },
+    {
+     "round": 10,
+     "rate": 0.56,
+     "n": 300
+    },
+    {
+     "round": 11,
+     "rate": 0.5566666666666666,
+     "n": 300
+    },
+    {
+     "round": 13,
+     "rate": 0.5833333333333334,
+     "n": 300
+    },
+    {
+     "round": 15,
+     "rate": 0.56,
+     "n": 300
+    },
+    {
+     "round": 16,
+     "rate": 0.5833333333333334,
+     "n": 300
+    },
+    {
+     "round": 19,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 38,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 39,
+     "rate": 0.5833333333333334,
+     "n": 300
+    },
+    {
+     "round": 40,
+     "rate": 0.5966666666666667,
+     "n": 300
+    },
+    {
+     "round": 55,
+     "rate": 0.5766666666666667,
+     "n": 300
+    },
+    {
+     "round": 56,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 57,
+     "rate": 0.58,
+     "n": 300
+    },
+    {
+     "round": 59,
+     "rate": 0.5633333333333334,
+     "n": 300
+    },
+    {
+     "round": 60,
+     "rate": 0.59,
+     "n": 300
+    },
+    {
+     "round": 61,
+     "rate": 0.61,
+     "n": 300
+    },
+    {
+     "round": 63,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 69,
+     "rate": 0.5566666666666666,
+     "n": 300
+    },
+    {
+     "round": 71,
+     "rate": 0.5666666666666667,
+     "n": 300
+    },
+    {
+     "round": 75,
+     "rate": 0.5766666666666667,
+     "n": 300
+    },
+    {
+     "round": 83,
+     "rate": 0.58,
+     "n": 300
+    },
+    {
+     "round": 90,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 91,
+     "rate": 0.5633333333333334,
+     "n": 300
+    },
+    {
+     "round": 106,
+     "rate": 0.5666666666666667,
+     "n": 300
+    },
+    {
+     "round": 108,
+     "rate": 0.59,
+     "n": 300
+    },
+    {
+     "round": 110,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 111,
+     "rate": 0.6266666666666667,
+     "n": 300
+    },
+    {
+     "round": 114,
+     "rate": 0.57,
+     "n": 300
+    },
+    {
+     "round": 120,
+     "rate": 0.6266666666666667,
+     "n": 300
+    },
+    {
+     "round": 123,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 132,
+     "rate": 0.56,
+     "n": 300
+    },
+    {
+     "round": 133,
+     "rate": 0.5833333333333334,
+     "n": 300
+    }
+   ]
+  },
+  "gran_paradiso_island": {
+   "inc": {
+    "pilot_start": 0.4552,
+    "pilot_release": 0.5559,
+    "pilot_min_hold": 13,
+    "pilot_max_hold": 99,
+    "pilot_look": 10.5253,
+    "pilot_look_per_speed": 0.2,
+    "pilot_min_speed": 11.1985,
+    "pilot_edge": 0.5453,
+    "pilot_far_scale": 3.1132,
+    "pilot_far_frac": 0.2503,
+    "pilot_off_start": 0.9907,
+    "pilot_residual": 0.4218,
+    "nitro_curv": 0.2105,
+    "nitro_min_speed": 8.7483,
+    "zipper_curv": 0.4201,
+    "line_mix": 0.2101,
+    "line_look": 14.547,
+    "line_inside": 0.0
+   },
+   "sigma": 0.03,
+   "fails": 0,
+   "accepted": [
+    {
+     "round": 0,
+     "rate": 0.5733333333333334,
+     "n": 300
+    },
+    {
+     "round": 1,
+     "rate": 0.5833333333333334,
+     "n": 300
+    },
+    {
+     "round": 3,
+     "rate": 0.5666666666666667,
+     "n": 300
+    },
+    {
+     "round": 4,
+     "rate": 0.6,
+     "n": 300
+    },
+    {
+     "round": 13,
+     "rate": 0.5566666666666666,
+     "n": 300
+    },
+    {
+     "round": 20,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 41,
+     "rate": 0.5633333333333334,
+     "n": 300
+    },
+    {
+     "round": 51,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 82,
+     "rate": 0.5766666666666667,
+     "n": 300
+    },
+    {
+     "round": 84,
+     "rate": 0.57,
+     "n": 300
+    },
+    {
+     "round": 90,
+     "rate": 0.5566666666666666,
+     "n": 300
+    },
+    {
+     "round": 92,
+     "rate": 0.5966666666666667,
+     "n": 300
+    },
+    {
+     "round": 99,
+     "rate": 0.5733333333333334,
+     "n": 300
+    },
+    {
+     "round": 133,
+     "rate": 0.5566666666666666,
+     "n": 300
+    }
+   ]
+  },
+  "ravenbridge_mansion": {
+   "inc": {
+    "pilot_start": 0.3973,
+    "pilot_release": 0.2816,
+    "pilot_min_hold": 15,
+    "pilot_max_hold": 79,
+    "pilot_look": 5.2258,
+    "pilot_look_per_speed": 0.6446,
+    "pilot_min_speed": 9.8355,
+    "pilot_edge": 0.422,
+    "pilot_far_scale": 2.8189,
+    "pilot_far_frac": 0.154,
+    "pilot_off_start": 0.5512,
+    "pilot_residual": 0.4834,
+    "nitro_curv": 0.2004,
+    "nitro_min_speed": 6.4206,
+    "zipper_curv": 0.1324,
+    "line_mix": 0.5459,
+    "line_look": 9.0246,
+    "line_inside": 0.0171
+   },
+   "sigma": 0.03,
+   "fails": 1,
+   "accepted": [
+    {
+     "round": 0,
+     "rate": 0.7333333333333333,
+     "n": 300
+    },
+    {
+     "round": 5,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 8,
+     "rate": 0.57,
+     "n": 300
+    },
+    {
+     "round": 11,
+     "rate": 0.6166666666666667,
+     "n": 300
+    },
+    {
+     "round": 12,
+     "rate": 0.58,
+     "n": 300
+    },
+    {
+     "round": 13,
+     "rate": 0.6233333333333333,
+     "n": 300
+    },
+    {
+     "round": 20,
+     "rate": 0.6033333333333334,
+     "n": 300
+    },
+    {
+     "round": 21,
+     "rate": 0.5733333333333334,
+     "n": 300
+    },
+    {
+     "round": 22,
+     "rate": 0.5833333333333334,
+     "n": 300
+    },
+    {
+     "round": 27,
+     "rate": 0.6266666666666667,
+     "n": 300
+    },
+    {
+     "round": 32,
+     "rate": 0.5766666666666667,
+     "n": 300
+    },
+    {
+     "round": 33,
+     "rate": 0.5966666666666667,
+     "n": 300
+    },
+    {
+     "round": 35,
+     "rate": 0.61,
+     "n": 300
+    },
+    {
+     "round": 36,
+     "rate": 0.5566666666666666,
+     "n": 300
+    },
+    {
+     "round": 40,
+     "rate": 0.59,
+     "n": 300
+    },
+    {
+     "round": 51,
+     "rate": 0.5966666666666667,
+     "n": 300
+    },
+    {
+     "round": 53,
+     "rate": 0.5566666666666666,
+     "n": 300
+    },
+    {
+     "round": 60,
+     "rate": 0.5633333333333334,
+     "n": 300
+    },
+    {
+     "round": 69,
+     "rate": 0.56,
+     "n": 300
+    },
+    {
+     "round": 70,
+     "rate": 0.5566666666666666,
+     "n": 300
+    },
+    {
+     "round": 80,
+     "rate": 0.5633333333333334,
+     "n": 300
+    },
+    {
+     "round": 89,
+     "rate": 0.57,
+     "n": 300
+    },
+    {
+     "round": 92,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 100,
+     "rate": 0.5866666666666667,
+     "n": 300
+    },
+    {
+     "round": 101,
+     "rate": 0.5566666666666666,
+     "n": 300
+    },
+    {
+     "round": 103,
+     "rate": 0.5633333333333334,
+     "n": 300
+    },
+    {
+     "round": 104,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 108,
+     "rate": 0.5733333333333334,
+     "n": 300
+    },
+    {
+     "round": 115,
+     "rate": 0.56,
+     "n": 300
+    },
+    {
+     "round": 125,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 126,
+     "rate": 0.5833333333333334,
+     "n": 300
+    }
+   ]
+  },
+  "snowmountain": {
+   "inc": {
+    "pilot_start": 0.4547,
+    "pilot_release": 0.4257,
+    "pilot_min_hold": 16,
+    "pilot_max_hold": 70,
+    "pilot_look": 9.9951,
+    "pilot_look_per_speed": 0.4258,
+    "pilot_min_speed": 14.8832,
+    "pilot_edge": 0.4992,
+    "pilot_far_scale": 3.5,
+    "pilot_far_frac": 0.3263,
+    "pilot_off_start": 1.0,
+    "pilot_residual": 0.4522,
+    "nitro_curv": 0.1348,
+    "nitro_min_speed": 9.7339,
+    "zipper_curv": 0.2047,
+    "line_mix": 0.0,
+    "line_look": 9.24,
+    "line_inside": 0.106
+   },
+   "sigma": 0.03,
+   "fails": 0,
+   "accepted": [
+    {
+     "round": 20,
+     "rate": 0.5633333333333334,
+     "n": 300
+    },
+    {
+     "round": 29,
+     "rate": 0.5733333333333334,
+     "n": 300
+    },
+    {
+     "round": 43,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 76,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 98,
+     "rate": 0.57,
+     "n": 300
+    },
+    {
+     "round": 99,
+     "rate": 0.57,
+     "n": 300
+    }
+   ]
+  }
+ },
+ "pending": null,
+ "final": {
+  "candela_city": {
+   "switch": true,
+   "rate_vs_v4m": 0.66625,
+   "n": 800,
+   "settings": {
+    "pilot_start": 0.6912,
+    "pilot_release": 0.0765,
+    "pilot_min_hold": 10,
+    "pilot_max_hold": 92,
+    "pilot_look": 10.7504,
+    "pilot_look_per_speed": 0.5262,
+    "pilot_min_speed": 12.6623,
+    "pilot_edge": 1.0,
+    "pilot_far_scale": 1.3502,
+    "pilot_far_frac": 0.3217,
+    "pilot_off_start": 0.9837,
+    "pilot_residual": 0.38,
+    "nitro_curv": 0.1073,
+    "nitro_min_speed": 17.9229,
+    "zipper_curv": 0.1397,
+    "line_mix": 0.282,
+    "line_look": 5.3056,
+    "line_inside": 0.4558
+   }
+  },
+  "gran_paradiso_island": {
+   "switch": true,
+   "rate_vs_v4m": 0.74625,
+   "n": 800,
+   "settings": {
+    "pilot_start": 0.4552,
+    "pilot_release": 0.5559,
+    "pilot_min_hold": 13,
+    "pilot_max_hold": 99,
+    "pilot_look": 10.5253,
+    "pilot_look_per_speed": 0.2,
+    "pilot_min_speed": 11.1985,
+    "pilot_edge": 0.5453,
+    "pilot_far_scale": 3.1132,
+    "pilot_far_frac": 0.2503,
+    "pilot_off_start": 0.9907,
+    "pilot_residual": 0.4218,
+    "nitro_curv": 0.2105,
+    "nitro_min_speed": 8.7483,
+    "zipper_curv": 0.4201,
+    "line_mix": 0.2101,
+    "line_look": 14.547,
+    "line_inside": 0.0
+   }
+  },
+  "ravenbridge_mansion": {
+   "switch": true,
+   "rate_vs_v4m": 0.7825,
+   "n": 800,
+   "settings": {
+    "pilot_start": 0.3973,
+    "pilot_release": 0.2816,
+    "pilot_min_hold": 15,
+    "pilot_max_hold": 79,
+    "pilot_look": 5.2258,
+    "pilot_look_per_speed": 0.6446,
+    "pilot_min_speed": 9.8355,
+    "pilot_edge": 0.422,
+    "pilot_far_scale": 2.8189,
+    "pilot_far_frac": 0.154,
+    "pilot_off_start": 0.5512,
+    "pilot_residual": 0.4834,
+    "nitro_curv": 0.2004,
+    "nitro_min_speed": 6.4206,
+    "zipper_curv": 0.1324,
+    "line_mix": 0.5459,
+    "line_look": 9.0246,
+    "line_inside": 0.0171
+   }
+  },
+  "snowmountain": {
+   "switch": false,
+   "rate_vs_v4m": 0.50125,
+   "n": 800,
+   "settings": {
+    "pilot_start": 0.4601,
+    "pilot_release": 0.4598,
+    "pilot_min_hold": 17,
+    "pilot_max_hold": 79,
+    "pilot_look": 9.144,
+    "pilot_look_per_speed": 0.465,
+    "pilot_min_speed": 14.5381,
+    "pilot_edge": 0.5432,
+    "pilot_far_scale": 3.5,
+    "pilot_far_frac": 0.3397,
+    "pilot_off_start": 0.9998,
+    "pilot_residual": 0.3936,
+    "nitro_curv": 0.15,
+    "nitro_min_speed": 10.0,
+    "zipper_curv": 0.2,
+    "line_mix": 0.0,
+    "line_look": 10.0,
+    "line_inside": 0.0
+   }
+  }
+ }
+}

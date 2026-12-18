@@ -1,0 +1,1003 @@
+2026-12-17 20:58:07 START tracks=['cocoa_temple', 'hacienda', 'snowtuxpeak', 'volcano_island'] k=8 r1=40 m=2 r2=300 rf=800 accept>=0.55 keep>=0.535 workers=75 hours=12.6
+2026-12-17 20:58:08 ROUND 0 stage 1
+2026-12-17 21:13:06 RESUME round 0 stage 1
+2026-12-17 21:13:06 ROUND 0 stage 1
+2026-12-17 21:15:33   1280 races in 2.4 min (8.60 cpu-s per race, 0 errors)
+2026-12-17 21:15:33 ROUND 0 stage 2
+2026-12-17 21:19:27   2400 races in 3.9 min (7.33 cpu-s per race, 0 errors)
+2026-12-17 21:19:27   cocoa_temple           stage1 0.55 -> stage2 0.463 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:19:27   hacienda               stage1 0.62 -> stage2 0.527 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:19:27   snowtuxpeak            stage1 0.62 -> stage2 0.547 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:19:27   volcano_island         stage1 0.65 -> stage2 0.480 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:19:27 ROUND 1 stage 1
+2026-12-17 21:21:33   1280 races in 2.1 min (7.38 cpu-s per race, 0 errors)
+2026-12-17 21:21:33 ROUND 1 stage 2
+2026-12-17 21:25:27   2400 races in 3.9 min (7.29 cpu-s per race, 0 errors)
+2026-12-17 21:25:27   cocoa_temple           stage1 0.47 -> stage2 0.437 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:25:27   hacienda               stage1 0.60 -> stage2 0.473 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:25:27   snowtuxpeak            stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:25:27   volcano_island         stage1 0.53 -> stage2 0.467 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:25:27 ROUND 2 stage 1
+2026-12-17 21:27:34   1280 races in 2.1 min (7.45 cpu-s per race, 0 errors)
+2026-12-17 21:27:34 ROUND 2 stage 2
+2026-12-17 21:31:29   2400 races in 3.9 min (7.36 cpu-s per race, 0 errors)
+2026-12-17 21:31:29   cocoa_temple           stage1 0.65 -> stage2 0.500 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:31:29   hacienda               stage1 0.60 -> stage2 0.583 over 300: ACCEPT  (sigma 0.070, accepted so far 1)
+2026-12-17 21:31:29   snowtuxpeak            stage1 0.53 -> stage2 0.570 over 300: ACCEPT  (sigma 0.070, accepted so far 1)
+2026-12-17 21:31:29   volcano_island         stage1 0.60 -> stage2 0.547 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:31:29 ROUND 3 stage 1
+2026-12-17 21:33:35   1280 races in 2.1 min (7.38 cpu-s per race, 0 errors)
+2026-12-17 21:33:35 ROUND 3 stage 2
+2026-12-17 21:37:29   2400 races in 3.9 min (7.31 cpu-s per race, 0 errors)
+2026-12-17 21:37:29   cocoa_temple           stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:37:29   hacienda               stage1 0.57 -> stage2 0.617 over 300: ACCEPT  (sigma 0.070, accepted so far 2)
+2026-12-17 21:37:29   snowtuxpeak            stage1 0.65 -> stage2 0.573 over 300: ACCEPT  (sigma 0.070, accepted so far 2)
+2026-12-17 21:37:29   volcano_island         stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:37:29 ROUND 4 stage 1
+2026-12-17 21:39:36   1280 races in 2.1 min (7.42 cpu-s per race, 0 errors)
+2026-12-17 21:39:36 ROUND 4 stage 2
+2026-12-17 21:43:28   2400 races in 3.9 min (7.27 cpu-s per race, 0 errors)
+2026-12-17 21:43:28   cocoa_temple           stage1 0.60 -> stage2 0.533 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:43:28   hacienda               stage1 0.47 -> stage2 0.483 over 300: keep  (sigma 0.070, accepted so far 2)
+2026-12-17 21:43:28   snowtuxpeak            stage1 0.65 -> stage2 0.550 over 300: ACCEPT  (sigma 0.070, accepted so far 3)
+2026-12-17 21:43:28   volcano_island         stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:43:28 ROUND 5 stage 1
+2026-12-17 21:45:33   1280 races in 2.1 min (7.34 cpu-s per race, 0 errors)
+2026-12-17 21:45:33 ROUND 5 stage 2
+2026-12-17 21:49:26   2400 races in 3.9 min (7.27 cpu-s per race, 0 errors)
+2026-12-17 21:49:26   cocoa_temple           stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.034, accepted so far 0)
+2026-12-17 21:49:26   hacienda               stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.049, accepted so far 2)
+2026-12-17 21:49:26   snowtuxpeak            stage1 0.50 -> stage2 0.537 over 300: keep  (sigma 0.070, accepted so far 3)
+2026-12-17 21:49:26   volcano_island         stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.034, accepted so far 0)
+2026-12-17 21:49:26 ROUND 6 stage 1
+2026-12-17 21:51:32   1280 races in 2.1 min (7.37 cpu-s per race, 0 errors)
+2026-12-17 21:51:32 ROUND 6 stage 2
+2026-12-17 21:55:25   2400 races in 3.9 min (7.28 cpu-s per race, 0 errors)
+2026-12-17 21:55:25   cocoa_temple           stage1 0.55 -> stage2 0.557 over 300: ACCEPT  (sigma 0.034, accepted so far 1)
+2026-12-17 21:55:25   hacienda               stage1 0.62 -> stage2 0.530 over 300: keep  (sigma 0.049, accepted so far 2)
+2026-12-17 21:55:25   snowtuxpeak            stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.049, accepted so far 3)
+2026-12-17 21:55:25   volcano_island         stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.034, accepted so far 0)
+2026-12-17 21:55:25 ROUND 7 stage 1
+2026-12-17 21:57:31   1280 races in 2.1 min (7.37 cpu-s per race, 0 errors)
+2026-12-17 21:57:31 ROUND 7 stage 2
+2026-12-17 22:01:22   2400 races in 3.9 min (7.22 cpu-s per race, 0 errors)
+2026-12-17 22:01:22   cocoa_temple           stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.034, accepted so far 1)
+2026-12-17 22:01:22   hacienda               stage1 0.53 -> stage2 0.450 over 300: keep  (sigma 0.034, accepted so far 2)
+2026-12-17 22:01:22   snowtuxpeak            stage1 0.50 -> stage2 0.493 over 300: keep  (sigma 0.049, accepted so far 3)
+2026-12-17 22:01:22   volcano_island         stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:01:22 ROUND 8 stage 1
+2026-12-17 22:03:26   1280 races in 2.1 min (7.25 cpu-s per race, 0 errors)
+2026-12-17 22:03:26 ROUND 8 stage 2
+2026-12-17 22:07:16   2400 races in 3.8 min (7.19 cpu-s per race, 0 errors)
+2026-12-17 22:07:16   cocoa_temple           stage1 0.68 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:07:16   hacienda               stage1 0.68 -> stage2 0.513 over 300: keep  (sigma 0.034, accepted so far 2)
+2026-12-17 22:07:16   snowtuxpeak            stage1 0.62 -> stage2 0.617 over 300: ACCEPT  (sigma 0.049, accepted so far 4)
+2026-12-17 22:07:16   volcano_island         stage1 0.50 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:07:16 ROUND 9 stage 1
+2026-12-17 22:09:19   1280 races in 2.1 min (7.22 cpu-s per race, 0 errors)
+2026-12-17 22:09:19 ROUND 9 stage 2
+2026-12-17 22:13:10   2400 races in 3.8 min (7.21 cpu-s per race, 0 errors)
+2026-12-17 22:13:10   cocoa_temple           stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:13:10   hacienda               stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:13:10   snowtuxpeak            stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.049, accepted so far 4)
+2026-12-17 22:13:10   volcano_island         stage1 0.62 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:13:10 ROUND 10 stage 1
+2026-12-17 22:15:14   1280 races in 2.1 min (7.26 cpu-s per race, 0 errors)
+2026-12-17 22:15:14 ROUND 10 stage 2
+2026-12-17 22:19:05   2400 races in 3.9 min (7.24 cpu-s per race, 0 errors)
+2026-12-17 22:19:05   cocoa_temple           stage1 0.53 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:19:05   hacienda               stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:19:05   snowtuxpeak            stage1 0.55 -> stage2 0.510 over 300: keep  (sigma 0.034, accepted so far 4)
+2026-12-17 22:19:05   volcano_island         stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:19:05 ROUND 11 stage 1
+2026-12-17 22:21:10   1280 races in 2.1 min (7.30 cpu-s per race, 0 errors)
+2026-12-17 22:21:10 ROUND 11 stage 2
+2026-12-17 22:25:00   2400 races in 3.8 min (7.19 cpu-s per race, 0 errors)
+2026-12-17 22:25:00   cocoa_temple           stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:25:00   hacienda               stage1 0.50 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:25:00   snowtuxpeak            stage1 0.55 -> stage2 0.567 over 300: ACCEPT  (sigma 0.034, accepted so far 5)
+2026-12-17 22:25:00   volcano_island         stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:25:00 ROUND 12 stage 1
+2026-12-17 22:27:04   1280 races in 2.1 min (7.28 cpu-s per race, 0 errors)
+2026-12-17 22:27:04 ROUND 12 stage 2
+2026-12-17 22:30:55   2400 races in 3.9 min (7.22 cpu-s per race, 0 errors)
+2026-12-17 22:30:55   cocoa_temple           stage1 0.57 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:30:55   hacienda               stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:30:55   snowtuxpeak            stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.034, accepted so far 5)
+2026-12-17 22:30:55   volcano_island         stage1 0.57 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:30:55 ROUND 13 stage 1
+2026-12-17 22:33:00   1280 races in 2.1 min (7.30 cpu-s per race, 0 errors)
+2026-12-17 22:33:00 ROUND 13 stage 2
+2026-12-17 22:36:51   2400 races in 3.9 min (7.23 cpu-s per race, 0 errors)
+2026-12-17 22:36:51   cocoa_temple           stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:36:51   hacienda               stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:36:51   snowtuxpeak            stage1 0.65 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 22:36:51   volcano_island         stage1 0.65 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:36:51 ROUND 14 stage 1
+2026-12-17 22:38:56   1280 races in 2.1 min (7.29 cpu-s per race, 0 errors)
+2026-12-17 22:38:56 ROUND 14 stage 2
+2026-12-17 22:42:47   2400 races in 3.8 min (7.21 cpu-s per race, 0 errors)
+2026-12-17 22:42:47   cocoa_temple           stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:42:47   hacienda               stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:42:47   snowtuxpeak            stage1 0.55 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 22:42:47   volcano_island         stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:42:47 ROUND 15 stage 1
+2026-12-17 22:44:52   1280 races in 2.1 min (7.32 cpu-s per race, 0 errors)
+2026-12-17 22:44:52 ROUND 15 stage 2
+2026-12-17 22:48:43   2400 races in 3.9 min (7.23 cpu-s per race, 0 errors)
+2026-12-17 22:48:43   cocoa_temple           stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:48:43   hacienda               stage1 0.62 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:48:43   snowtuxpeak            stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 22:48:43   volcano_island         stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:48:43 ROUND 16 stage 1
+2026-12-17 22:50:47   1280 races in 2.1 min (7.26 cpu-s per race, 0 errors)
+2026-12-17 22:50:47 ROUND 16 stage 2
+2026-12-17 22:54:38   2400 races in 3.9 min (7.23 cpu-s per race, 0 errors)
+2026-12-17 22:54:38   cocoa_temple           stage1 0.72 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:54:38   hacienda               stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:54:38   snowtuxpeak            stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 22:54:38   volcano_island         stage1 0.62 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:54:38 ROUND 17 stage 1
+2026-12-17 22:56:42   1280 races in 2.1 min (7.27 cpu-s per race, 0 errors)
+2026-12-17 22:56:42 ROUND 17 stage 2
+2026-12-17 23:00:34   2400 races in 3.9 min (7.24 cpu-s per race, 0 errors)
+2026-12-17 23:00:34   cocoa_temple           stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:00:34   hacienda               stage1 0.50 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:00:34   snowtuxpeak            stage1 0.57 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:00:34   volcano_island         stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 23:00:34 ROUND 18 stage 1
+2026-12-17 23:02:38   1280 races in 2.1 min (7.27 cpu-s per race, 0 errors)
+2026-12-17 23:02:38 ROUND 18 stage 2
+2026-12-17 23:06:29   2400 races in 3.8 min (7.20 cpu-s per race, 0 errors)
+2026-12-17 23:06:29   cocoa_temple           stage1 0.62 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:06:29   hacienda               stage1 0.62 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:06:29   snowtuxpeak            stage1 0.65 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:06:29   volcano_island         stage1 0.62 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 23:06:29 ROUND 19 stage 1
+2026-12-17 23:08:34   1280 races in 2.1 min (7.32 cpu-s per race, 0 errors)
+2026-12-17 23:08:34 ROUND 19 stage 2
+2026-12-17 23:12:25   2400 races in 3.9 min (7.24 cpu-s per race, 0 errors)
+2026-12-17 23:12:25   cocoa_temple           stage1 0.60 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:12:25   hacienda               stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:12:25   snowtuxpeak            stage1 0.57 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:12:25   volcano_island         stage1 0.53 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 23:12:25 ROUND 20 stage 1
+2026-12-17 23:14:30   1280 races in 2.1 min (7.31 cpu-s per race, 0 errors)
+2026-12-17 23:14:30 ROUND 20 stage 2
+2026-12-17 23:18:22   2400 races in 3.9 min (7.24 cpu-s per race, 0 errors)
+2026-12-17 23:18:22   cocoa_temple           stage1 0.60 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:18:22   hacienda               stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:18:22   snowtuxpeak            stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:18:22   volcano_island         stage1 0.60 -> stage2 0.580 over 300: ACCEPT  (sigma 0.030, accepted so far 1)
+2026-12-17 23:18:22 ROUND 21 stage 1
+2026-12-17 23:20:27   1280 races in 2.1 min (7.32 cpu-s per race, 0 errors)
+2026-12-17 23:20:27 ROUND 21 stage 2
+2026-12-17 23:24:19   2400 races in 3.9 min (7.27 cpu-s per race, 0 errors)
+2026-12-17 23:24:19   cocoa_temple           stage1 0.50 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:24:19   hacienda               stage1 0.57 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 3)
+2026-12-17 23:24:19   snowtuxpeak            stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:24:19   volcano_island         stage1 0.60 -> stage2 0.573 over 300: ACCEPT  (sigma 0.030, accepted so far 2)
+2026-12-17 23:24:19 ROUND 22 stage 1
+2026-12-17 23:26:24   1280 races in 2.1 min (7.32 cpu-s per race, 0 errors)
+2026-12-17 23:26:24 ROUND 22 stage 2
+2026-12-17 23:30:15   2400 races in 3.8 min (7.22 cpu-s per race, 0 errors)
+2026-12-17 23:30:15   cocoa_temple           stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:30:15   hacienda               stage1 0.65 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:30:15   snowtuxpeak            stage1 0.55 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:30:15   volcano_island         stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:30:15 ROUND 23 stage 1
+2026-12-17 23:32:20   1280 races in 2.1 min (7.31 cpu-s per race, 0 errors)
+2026-12-17 23:32:20 ROUND 23 stage 2
+2026-12-17 23:36:12   2400 races in 3.9 min (7.25 cpu-s per race, 0 errors)
+2026-12-17 23:36:12   cocoa_temple           stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:36:12   hacienda               stage1 0.53 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:36:12   snowtuxpeak            stage1 0.50 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:36:12   volcano_island         stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:36:12 ROUND 24 stage 1
+2026-12-17 23:38:17   1280 races in 2.1 min (7.33 cpu-s per race, 0 errors)
+2026-12-17 23:38:17 ROUND 24 stage 2
+2026-12-17 23:42:09   2400 races in 3.9 min (7.25 cpu-s per race, 0 errors)
+2026-12-17 23:42:09   cocoa_temple           stage1 0.57 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 2)
+2026-12-17 23:42:09   hacienda               stage1 0.53 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:42:09   snowtuxpeak            stage1 0.60 -> stage2 0.590 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-17 23:42:09   volcano_island         stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:42:09 ROUND 25 stage 1
+2026-12-17 23:44:14   1280 races in 2.1 min (7.31 cpu-s per race, 0 errors)
+2026-12-17 23:44:14 ROUND 25 stage 2
+2026-12-17 23:48:06   2400 races in 3.9 min (7.24 cpu-s per race, 0 errors)
+2026-12-17 23:48:06   cocoa_temple           stage1 0.57 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:48:06   hacienda               stage1 0.55 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-17 23:48:06   snowtuxpeak            stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 23:48:06   volcano_island         stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:48:06 ROUND 26 stage 1
+2026-12-17 23:50:10   1280 races in 2.1 min (7.27 cpu-s per race, 0 errors)
+2026-12-17 23:50:10 ROUND 26 stage 2
+2026-12-17 23:54:02   2400 races in 3.9 min (7.23 cpu-s per race, 0 errors)
+2026-12-17 23:54:02   cocoa_temple           stage1 0.57 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:54:02   hacienda               stage1 0.47 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 23:54:02   snowtuxpeak            stage1 0.55 -> stage2 0.617 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-17 23:54:02   volcano_island         stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:54:02 ROUND 27 stage 1
+2026-12-17 23:56:05   1280 races in 2.1 min (7.26 cpu-s per race, 0 errors)
+2026-12-17 23:56:05 ROUND 27 stage 2
+2026-12-17 23:59:57   2400 races in 3.9 min (7.23 cpu-s per race, 0 errors)
+2026-12-17 23:59:57   cocoa_temple           stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:59:57   hacienda               stage1 0.65 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-17 23:59:57   snowtuxpeak            stage1 0.62 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-17 23:59:57   volcano_island         stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:59:57 ROUND 28 stage 1
+2026-12-18 00:02:02   1280 races in 2.1 min (7.32 cpu-s per race, 0 errors)
+2026-12-18 00:02:02 ROUND 28 stage 2
+2026-12-18 00:05:54   2400 races in 3.9 min (7.24 cpu-s per race, 0 errors)
+2026-12-18 00:05:54   cocoa_temple           stage1 0.53 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 3)
+2026-12-18 00:05:54   hacienda               stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:05:54   snowtuxpeak            stage1 0.65 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 00:05:54   volcano_island         stage1 0.68 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:05:54 ROUND 29 stage 1
+2026-12-18 00:07:58   1280 races in 2.1 min (7.30 cpu-s per race, 0 errors)
+2026-12-18 00:07:58 ROUND 29 stage 2
+2026-12-18 00:11:49   2400 races in 3.8 min (7.21 cpu-s per race, 0 errors)
+2026-12-18 00:11:49   cocoa_temple           stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:11:49   hacienda               stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:11:49   snowtuxpeak            stage1 0.55 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 00:11:49   volcano_island         stage1 0.68 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:11:49 ROUND 30 stage 1
+2026-12-18 00:13:54   1280 races in 2.1 min (7.31 cpu-s per race, 0 errors)
+2026-12-18 00:13:54 ROUND 30 stage 2
+2026-12-18 00:17:45   2400 races in 3.9 min (7.22 cpu-s per race, 0 errors)
+2026-12-18 00:17:45   cocoa_temple           stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:17:45   hacienda               stage1 0.68 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 00:17:45   snowtuxpeak            stage1 0.62 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 00:17:45   volcano_island         stage1 0.68 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:17:45 ROUND 31 stage 1
+2026-12-18 00:19:50   1280 races in 2.1 min (7.30 cpu-s per race, 0 errors)
+2026-12-18 00:19:50 ROUND 31 stage 2
+2026-12-18 00:23:41   2400 races in 3.9 min (7.25 cpu-s per race, 0 errors)
+2026-12-18 00:23:41   cocoa_temple           stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:23:41   hacienda               stage1 0.57 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:23:41   snowtuxpeak            stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 00:23:41   volcano_island         stage1 0.60 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:23:41 ROUND 32 stage 1
+2026-12-18 00:25:46   1280 races in 2.1 min (7.30 cpu-s per race, 0 errors)
+2026-12-18 00:25:46 ROUND 32 stage 2
+2026-12-18 00:29:38   2400 races in 3.9 min (7.25 cpu-s per race, 0 errors)
+2026-12-18 00:29:38   cocoa_temple           stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:29:38   hacienda               stage1 0.57 -> stage2 0.573 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 00:29:38   snowtuxpeak            stage1 0.55 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 00:29:38   volcano_island         stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:29:38 ROUND 33 stage 1
+2026-12-18 00:31:42   1280 races in 2.1 min (7.29 cpu-s per race, 0 errors)
+2026-12-18 00:31:42 ROUND 33 stage 2
+2026-12-18 00:35:35   2400 races in 3.9 min (7.26 cpu-s per race, 0 errors)
+2026-12-18 00:35:35   cocoa_temple           stage1 0.55 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:35:35   hacienda               stage1 0.50 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 00:35:35   snowtuxpeak            stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 00:35:35   volcano_island         stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:35:35 ROUND 34 stage 1
+2026-12-18 00:37:39   1280 races in 2.1 min (7.31 cpu-s per race, 0 errors)
+2026-12-18 00:37:39 ROUND 34 stage 2
+2026-12-18 00:41:31   2400 races in 3.9 min (7.24 cpu-s per race, 0 errors)
+2026-12-18 00:41:31   cocoa_temple           stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:41:31   hacienda               stage1 0.65 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 00:41:31   snowtuxpeak            stage1 0.53 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 00:41:31   volcano_island         stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:41:31 ROUND 35 stage 1
+2026-12-18 00:43:35   1280 races in 2.1 min (7.28 cpu-s per race, 0 errors)
+2026-12-18 00:43:35 ROUND 35 stage 2
+2026-12-18 00:47:27   2400 races in 3.9 min (7.23 cpu-s per race, 0 errors)
+2026-12-18 00:47:27   cocoa_temple           stage1 0.62 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:47:27   hacienda               stage1 0.60 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 00:47:27   snowtuxpeak            stage1 0.60 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 00:47:27   volcano_island         stage1 0.62 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:47:27 ROUND 36 stage 1
+2026-12-18 00:49:33   1280 races in 2.1 min (7.37 cpu-s per race, 0 errors)
+2026-12-18 00:49:33 ROUND 36 stage 2
+2026-12-18 00:53:25   2400 races in 3.9 min (7.25 cpu-s per race, 0 errors)
+2026-12-18 00:53:25   cocoa_temple           stage1 0.57 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:53:25   hacienda               stage1 0.50 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 00:53:25   snowtuxpeak            stage1 0.70 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 00:53:25   volcano_island         stage1 0.50 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:53:25 ROUND 37 stage 1
+2026-12-18 00:55:30   1280 races in 2.1 min (7.31 cpu-s per race, 0 errors)
+2026-12-18 00:55:30 ROUND 37 stage 2
+2026-12-18 00:59:22   2400 races in 3.9 min (7.26 cpu-s per race, 0 errors)
+2026-12-18 00:59:22   cocoa_temple           stage1 0.62 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:59:22   hacienda               stage1 0.53 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 00:59:22   snowtuxpeak            stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 00:59:22   volcano_island         stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:59:22 ROUND 38 stage 1
+2026-12-18 01:01:27   1280 races in 2.1 min (7.31 cpu-s per race, 0 errors)
+2026-12-18 01:01:27 ROUND 38 stage 2
+2026-12-18 01:05:18   2400 races in 3.9 min (7.24 cpu-s per race, 0 errors)
+2026-12-18 01:05:18   cocoa_temple           stage1 0.62 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:05:18   hacienda               stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:05:18   snowtuxpeak            stage1 0.65 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 01:05:18   volcano_island         stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 01:05:18 ROUND 39 stage 1
+2026-12-18 01:07:23   1280 races in 2.1 min (7.32 cpu-s per race, 0 errors)
+2026-12-18 01:07:23 ROUND 39 stage 2
+2026-12-18 01:11:16   2400 races in 3.9 min (7.28 cpu-s per race, 0 errors)
+2026-12-18 01:11:16   cocoa_temple           stage1 0.65 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:11:16   hacienda               stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:11:16   snowtuxpeak            stage1 0.60 -> stage2 0.433 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 01:11:16   volcano_island         stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 01:11:16 ROUND 40 stage 1
+2026-12-18 01:13:21   1280 races in 2.1 min (7.30 cpu-s per race, 0 errors)
+2026-12-18 01:13:21 ROUND 40 stage 2
+2026-12-18 01:17:13   2400 races in 3.9 min (7.24 cpu-s per race, 0 errors)
+2026-12-18 01:17:13   cocoa_temple           stage1 0.65 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:17:13   hacienda               stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:17:13   snowtuxpeak            stage1 0.57 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 01:17:13   volcano_island         stage1 0.50 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 01:17:13 ROUND 41 stage 1
+2026-12-18 01:19:18   1280 races in 2.1 min (7.33 cpu-s per race, 0 errors)
+2026-12-18 01:19:18 ROUND 41 stage 2
+2026-12-18 01:23:10   2400 races in 3.9 min (7.27 cpu-s per race, 0 errors)
+2026-12-18 01:23:10   cocoa_temple           stage1 0.72 -> stage2 0.610 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-18 01:23:10   hacienda               stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:23:10   snowtuxpeak            stage1 0.65 -> stage2 0.587 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 01:23:10   volcano_island         stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 01:23:10 ROUND 42 stage 1
+2026-12-18 01:25:15   1280 races in 2.1 min (7.31 cpu-s per race, 0 errors)
+2026-12-18 01:25:15 ROUND 42 stage 2
+2026-12-18 01:29:07   2400 races in 3.9 min (7.23 cpu-s per race, 0 errors)
+2026-12-18 01:29:07   cocoa_temple           stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 01:29:07   hacienda               stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:29:07   snowtuxpeak            stage1 0.50 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 01:29:07   volcano_island         stage1 0.62 -> stage2 0.573 over 300: ACCEPT  (sigma 0.030, accepted so far 3)
+2026-12-18 01:29:07 ROUND 43 stage 1
+2026-12-18 01:31:11   1280 races in 2.1 min (7.31 cpu-s per race, 0 errors)
+2026-12-18 01:31:11 ROUND 43 stage 2
+2026-12-18 01:35:04   2400 races in 3.9 min (7.28 cpu-s per race, 0 errors)
+2026-12-18 01:35:04   cocoa_temple           stage1 0.50 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 01:35:04   hacienda               stage1 0.65 -> stage2 0.573 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 01:35:04   snowtuxpeak            stage1 0.55 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 12)
+2026-12-18 01:35:04   volcano_island         stage1 0.53 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:35:04 ROUND 44 stage 1
+2026-12-18 01:37:09   1280 races in 2.1 min (7.29 cpu-s per race, 0 errors)
+2026-12-18 01:37:09 ROUND 44 stage 2
+2026-12-18 01:41:01   2400 races in 3.9 min (7.26 cpu-s per race, 0 errors)
+2026-12-18 01:41:01   cocoa_temple           stage1 0.53 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 01:41:01   hacienda               stage1 0.65 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 01:41:01   snowtuxpeak            stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:41:01   volcano_island         stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:41:01 ROUND 45 stage 1
+2026-12-18 01:43:08   1280 races in 2.1 min (7.40 cpu-s per race, 0 errors)
+2026-12-18 01:43:08 ROUND 45 stage 2
+2026-12-18 01:47:03   2400 races in 3.9 min (7.35 cpu-s per race, 0 errors)
+2026-12-18 01:47:03   cocoa_temple           stage1 0.53 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 01:47:03   hacienda               stage1 0.57 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 01:47:03   snowtuxpeak            stage1 0.60 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:47:03   volcano_island         stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:47:03 ROUND 46 stage 1
+2026-12-18 01:49:09   1280 races in 2.1 min (7.37 cpu-s per race, 0 errors)
+2026-12-18 01:49:09 ROUND 46 stage 2
+2026-12-18 01:53:02   2400 races in 3.9 min (7.28 cpu-s per race, 0 errors)
+2026-12-18 01:53:02   cocoa_temple           stage1 0.53 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 01:53:02   hacienda               stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 01:53:02   snowtuxpeak            stage1 0.60 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:53:02   volcano_island         stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:53:02 ROUND 47 stage 1
+2026-12-18 01:55:06   1280 races in 2.1 min (7.28 cpu-s per race, 0 errors)
+2026-12-18 01:55:06 ROUND 47 stage 2
+2026-12-18 01:58:59   2400 races in 3.9 min (7.28 cpu-s per race, 0 errors)
+2026-12-18 01:58:59   cocoa_temple           stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 01:58:59   hacienda               stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 01:58:59   snowtuxpeak            stage1 0.50 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:58:59   volcano_island         stage1 0.65 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:58:59 ROUND 48 stage 1
+2026-12-18 02:01:06   1280 races in 2.1 min (7.41 cpu-s per race, 0 errors)
+2026-12-18 02:01:06 ROUND 48 stage 2
+2026-12-18 02:04:59   2400 races in 3.9 min (7.31 cpu-s per race, 0 errors)
+2026-12-18 02:04:59   cocoa_temple           stage1 0.65 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-18 02:04:59   hacienda               stage1 0.50 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 02:04:59   snowtuxpeak            stage1 0.53 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:04:59   volcano_island         stage1 0.53 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:04:59 ROUND 49 stage 1
+2026-12-18 02:07:06   1280 races in 2.1 min (7.40 cpu-s per race, 0 errors)
+2026-12-18 02:07:06 ROUND 49 stage 2
+2026-12-18 02:10:57   2400 races in 3.9 min (7.24 cpu-s per race, 0 errors)
+2026-12-18 02:10:57   cocoa_temple           stage1 0.60 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:10:57   hacienda               stage1 0.53 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 02:10:57   snowtuxpeak            stage1 0.72 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:10:57   volcano_island         stage1 0.62 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:10:57 ROUND 50 stage 1
+2026-12-18 02:13:03   1280 races in 2.1 min (7.35 cpu-s per race, 0 errors)
+2026-12-18 02:13:03 ROUND 50 stage 2
+2026-12-18 02:16:58   2400 races in 3.9 min (7.36 cpu-s per race, 0 errors)
+2026-12-18 02:16:58   cocoa_temple           stage1 0.55 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 02:16:58   hacienda               stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 02:16:58   snowtuxpeak            stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:16:58   volcano_island         stage1 0.65 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:16:58 ROUND 51 stage 1
+2026-12-18 02:19:04   1280 races in 2.1 min (7.38 cpu-s per race, 0 errors)
+2026-12-18 02:19:04 ROUND 51 stage 2
+2026-12-18 02:23:00   2400 races in 3.9 min (7.36 cpu-s per race, 0 errors)
+2026-12-18 02:23:00   cocoa_temple           stage1 0.68 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:23:00   hacienda               stage1 0.55 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 02:23:00   snowtuxpeak            stage1 0.60 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:23:00   volcano_island         stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:23:00 ROUND 52 stage 1
+2026-12-18 02:25:06   1280 races in 2.1 min (7.37 cpu-s per race, 0 errors)
+2026-12-18 02:25:06 ROUND 52 stage 2
+2026-12-18 02:28:57   2400 races in 3.8 min (7.21 cpu-s per race, 0 errors)
+2026-12-18 02:28:57   cocoa_temple           stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:28:57   hacienda               stage1 0.53 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 02:28:57   snowtuxpeak            stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:28:57   volcano_island         stage1 0.50 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:28:57 ROUND 53 stage 1
+2026-12-18 02:31:00   1280 races in 2.0 min (7.20 cpu-s per race, 0 errors)
+2026-12-18 02:31:00 ROUND 53 stage 2
+2026-12-18 02:34:49   2400 races in 3.8 min (7.16 cpu-s per race, 0 errors)
+2026-12-18 02:34:49   cocoa_temple           stage1 0.50 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:34:49   hacienda               stage1 0.72 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 02:34:49   snowtuxpeak            stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:34:49   volcano_island         stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:34:49 ROUND 54 stage 1
+2026-12-18 02:36:52   1280 races in 2.1 min (7.23 cpu-s per race, 0 errors)
+2026-12-18 02:36:52 ROUND 54 stage 2
+2026-12-18 02:40:40   2400 races in 3.8 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 02:40:40   cocoa_temple           stage1 0.70 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:40:40   hacienda               stage1 0.60 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 02:40:40   snowtuxpeak            stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:40:40   volcano_island         stage1 0.53 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:40:40 ROUND 55 stage 1
+2026-12-18 02:42:42   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 02:42:42 ROUND 55 stage 2
+2026-12-18 02:46:30   2400 races in 3.8 min (7.11 cpu-s per race, 0 errors)
+2026-12-18 02:46:30   cocoa_temple           stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:46:30   hacienda               stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 02:46:30   snowtuxpeak            stage1 0.62 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:46:30   volcano_island         stage1 0.60 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:46:30 ROUND 56 stage 1
+2026-12-18 02:48:32   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 02:48:32 ROUND 56 stage 2
+2026-12-18 02:52:19   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 02:52:19   cocoa_temple           stage1 0.53 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:52:19   hacienda               stage1 0.53 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 02:52:19   snowtuxpeak            stage1 0.53 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:52:19   volcano_island         stage1 0.65 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:52:19 ROUND 57 stage 1
+2026-12-18 02:54:21   1280 races in 2.0 min (7.16 cpu-s per race, 0 errors)
+2026-12-18 02:54:21 ROUND 57 stage 2
+2026-12-18 02:58:08   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 02:58:08   cocoa_temple           stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:58:08   hacienda               stage1 0.68 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 12)
+2026-12-18 02:58:08   snowtuxpeak            stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:58:08   volcano_island         stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:58:08 ROUND 58 stage 1
+2026-12-18 03:00:10   1280 races in 2.0 min (7.14 cpu-s per race, 0 errors)
+2026-12-18 03:00:10 ROUND 58 stage 2
+2026-12-18 03:03:57   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 03:03:57   cocoa_temple           stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:03:57   hacienda               stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:03:57   snowtuxpeak            stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:03:57   volcano_island         stage1 0.57 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-18 03:03:57 ROUND 59 stage 1
+2026-12-18 03:06:00   1280 races in 2.0 min (7.16 cpu-s per race, 0 errors)
+2026-12-18 03:06:00 ROUND 59 stage 2
+2026-12-18 03:09:49   2400 races in 3.8 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 03:09:49   cocoa_temple           stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:09:49   hacienda               stage1 0.53 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:09:49   snowtuxpeak            stage1 0.57 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:09:49   volcano_island         stage1 0.55 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:09:49 ROUND 60 stage 1
+2026-12-18 03:11:51   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 03:11:51 ROUND 60 stage 2
+2026-12-18 03:15:38   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 03:15:38   cocoa_temple           stage1 0.72 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:15:38   hacienda               stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:15:38   snowtuxpeak            stage1 0.57 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 13)
+2026-12-18 03:15:38   volcano_island         stage1 0.62 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:15:38 ROUND 61 stage 1
+2026-12-18 03:17:40   1280 races in 2.0 min (7.17 cpu-s per race, 0 errors)
+2026-12-18 03:17:40 ROUND 61 stage 2
+2026-12-18 03:21:28   2400 races in 3.8 min (7.11 cpu-s per race, 0 errors)
+2026-12-18 03:21:28   cocoa_temple           stage1 0.53 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:21:28   hacienda               stage1 0.57 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:21:28   snowtuxpeak            stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 03:21:28   volcano_island         stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:21:28 ROUND 62 stage 1
+2026-12-18 03:23:31   1280 races in 2.0 min (7.18 cpu-s per race, 0 errors)
+2026-12-18 03:23:31 ROUND 62 stage 2
+2026-12-18 03:27:18   2400 races in 3.8 min (7.11 cpu-s per race, 0 errors)
+2026-12-18 03:27:18   cocoa_temple           stage1 0.60 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:27:18   hacienda               stage1 0.47 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:27:18   snowtuxpeak            stage1 0.50 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 14)
+2026-12-18 03:27:18   volcano_island         stage1 0.60 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:27:18 ROUND 63 stage 1
+2026-12-18 03:29:21   1280 races in 2.0 min (7.19 cpu-s per race, 0 errors)
+2026-12-18 03:29:21 ROUND 63 stage 2
+2026-12-18 03:33:10   2400 races in 3.8 min (7.16 cpu-s per race, 0 errors)
+2026-12-18 03:33:10   cocoa_temple           stage1 0.55 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:33:10   hacienda               stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:33:10   snowtuxpeak            stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 03:33:10   volcano_island         stage1 0.62 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:33:10 ROUND 64 stage 1
+2026-12-18 03:35:13   1280 races in 2.1 min (7.21 cpu-s per race, 0 errors)
+2026-12-18 03:35:13 ROUND 64 stage 2
+2026-12-18 03:39:01   2400 races in 3.8 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 03:39:01   cocoa_temple           stage1 0.57 -> stage2 0.437 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:39:01   hacienda               stage1 0.47 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:39:01   snowtuxpeak            stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 03:39:01   volcano_island         stage1 0.68 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:39:01 ROUND 65 stage 1
+2026-12-18 03:41:04   1280 races in 2.0 min (7.20 cpu-s per race, 0 errors)
+2026-12-18 03:41:04 ROUND 65 stage 2
+2026-12-18 03:44:51   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 03:44:51   cocoa_temple           stage1 0.62 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:44:51   hacienda               stage1 0.60 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:44:51   snowtuxpeak            stage1 0.78 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 15)
+2026-12-18 03:44:51   volcano_island         stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:44:51 ROUND 66 stage 1
+2026-12-18 03:46:54   1280 races in 2.0 min (7.19 cpu-s per race, 0 errors)
+2026-12-18 03:46:54 ROUND 66 stage 2
+2026-12-18 03:50:43   2400 races in 3.8 min (7.14 cpu-s per race, 0 errors)
+2026-12-18 03:50:43   cocoa_temple           stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:50:43   hacienda               stage1 0.62 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:50:43   snowtuxpeak            stage1 0.62 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 03:50:43   volcano_island         stage1 0.47 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:50:43 ROUND 67 stage 1
+2026-12-18 03:52:45   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 03:52:45 ROUND 67 stage 2
+2026-12-18 03:56:33   2400 races in 3.8 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 03:56:33   cocoa_temple           stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:56:33   hacienda               stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 03:56:33   snowtuxpeak            stage1 0.55 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 03:56:33   volcano_island         stage1 0.60 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-18 03:56:33 ROUND 68 stage 1
+2026-12-18 03:58:36   1280 races in 2.0 min (7.18 cpu-s per race, 0 errors)
+2026-12-18 03:58:36 ROUND 68 stage 2
+2026-12-18 04:02:23   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 04:02:23   cocoa_temple           stage1 0.55 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 04:02:23   hacienda               stage1 0.57 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 04:02:23   snowtuxpeak            stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 04:02:23   volcano_island         stage1 0.53 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:02:23 ROUND 69 stage 1
+2026-12-18 04:04:26   1280 races in 2.0 min (7.21 cpu-s per race, 0 errors)
+2026-12-18 04:04:26 ROUND 69 stage 2
+2026-12-18 04:08:14   2400 races in 3.8 min (7.14 cpu-s per race, 0 errors)
+2026-12-18 04:08:14   cocoa_temple           stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:08:14   hacienda               stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 04:08:14   snowtuxpeak            stage1 0.60 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 04:08:14   volcano_island         stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:08:14 ROUND 70 stage 1
+2026-12-18 04:10:17   1280 races in 2.0 min (7.19 cpu-s per race, 0 errors)
+2026-12-18 04:10:17 ROUND 70 stage 2
+2026-12-18 04:14:05   2400 races in 3.8 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 04:14:05   cocoa_temple           stage1 0.47 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:14:05   hacienda               stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 04:14:05   snowtuxpeak            stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 04:14:05   volcano_island         stage1 0.62 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:14:05 ROUND 71 stage 1
+2026-12-18 04:16:09   1280 races in 2.1 min (7.22 cpu-s per race, 0 errors)
+2026-12-18 04:16:09 ROUND 71 stage 2
+2026-12-18 04:19:56   2400 races in 3.8 min (7.12 cpu-s per race, 0 errors)
+2026-12-18 04:19:56   cocoa_temple           stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:19:56   hacienda               stage1 0.65 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 04:19:56   snowtuxpeak            stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 04:19:56   volcano_island         stage1 0.55 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:19:56 ROUND 72 stage 1
+2026-12-18 04:21:59   1280 races in 2.0 min (7.17 cpu-s per race, 0 errors)
+2026-12-18 04:21:59 ROUND 72 stage 2
+2026-12-18 04:25:46   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 04:25:46   cocoa_temple           stage1 0.50 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:25:46   hacienda               stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 04:25:46   snowtuxpeak            stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 04:25:46   volcano_island         stage1 0.50 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:25:46 ROUND 73 stage 1
+2026-12-18 04:27:49   1280 races in 2.1 min (7.23 cpu-s per race, 0 errors)
+2026-12-18 04:27:49 ROUND 73 stage 2
+2026-12-18 04:31:38   2400 races in 3.8 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 04:31:38   cocoa_temple           stage1 0.62 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:31:38   hacienda               stage1 0.47 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 04:31:38   snowtuxpeak            stage1 0.65 -> stage2 0.577 over 300: ACCEPT  (sigma 0.030, accepted so far 16)
+2026-12-18 04:31:38   volcano_island         stage1 0.55 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:31:38 ROUND 74 stage 1
+2026-12-18 04:33:40   1280 races in 2.0 min (7.16 cpu-s per race, 0 errors)
+2026-12-18 04:33:40 ROUND 74 stage 2
+2026-12-18 04:37:28   2400 races in 3.8 min (7.12 cpu-s per race, 0 errors)
+2026-12-18 04:37:28   cocoa_temple           stage1 0.62 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:37:28   hacienda               stage1 0.57 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 04:37:28   snowtuxpeak            stage1 0.62 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 04:37:28   volcano_island         stage1 0.53 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:37:28 ROUND 75 stage 1
+2026-12-18 04:39:31   1280 races in 2.1 min (7.22 cpu-s per race, 0 errors)
+2026-12-18 04:39:31 ROUND 75 stage 2
+2026-12-18 04:43:18   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 04:43:18   cocoa_temple           stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:43:18   hacienda               stage1 0.53 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 04:43:18   snowtuxpeak            stage1 0.62 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 17)
+2026-12-18 04:43:18   volcano_island         stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:43:18 ROUND 76 stage 1
+2026-12-18 04:45:20   1280 races in 2.0 min (7.18 cpu-s per race, 0 errors)
+2026-12-18 04:45:20 ROUND 76 stage 2
+2026-12-18 04:49:08   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 04:49:08   cocoa_temple           stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:49:08   hacienda               stage1 0.53 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 13)
+2026-12-18 04:49:08   snowtuxpeak            stage1 0.62 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 04:49:08   volcano_island         stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:49:08 ROUND 77 stage 1
+2026-12-18 04:51:10   1280 races in 2.0 min (7.19 cpu-s per race, 0 errors)
+2026-12-18 04:51:11 ROUND 77 stage 2
+2026-12-18 04:54:59   2400 races in 3.8 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 04:54:59   cocoa_temple           stage1 0.47 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:54:59   hacienda               stage1 0.62 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 04:54:59   snowtuxpeak            stage1 0.50 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 04:54:59   volcano_island         stage1 0.65 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:54:59 ROUND 78 stage 1
+2026-12-18 04:57:01   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 04:57:01 ROUND 78 stage 2
+2026-12-18 05:00:49   2400 races in 3.8 min (7.12 cpu-s per race, 0 errors)
+2026-12-18 05:00:49   cocoa_temple           stage1 0.65 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:00:49   hacienda               stage1 0.62 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 05:00:49   snowtuxpeak            stage1 0.60 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 05:00:49   volcano_island         stage1 0.62 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:00:49 ROUND 79 stage 1
+2026-12-18 05:02:51   1280 races in 2.0 min (7.17 cpu-s per race, 0 errors)
+2026-12-18 05:02:51 ROUND 79 stage 2
+2026-12-18 05:06:38   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 05:06:38   cocoa_temple           stage1 0.55 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:06:38   hacienda               stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 05:06:38   snowtuxpeak            stage1 0.62 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 18)
+2026-12-18 05:06:38   volcano_island         stage1 0.57 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:06:38 ROUND 80 stage 1
+2026-12-18 05:08:40   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 05:08:40 ROUND 80 stage 2
+2026-12-18 05:12:27   2400 races in 3.8 min (7.07 cpu-s per race, 0 errors)
+2026-12-18 05:12:27   cocoa_temple           stage1 0.60 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:12:27   hacienda               stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 05:12:27   snowtuxpeak            stage1 0.65 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 19)
+2026-12-18 05:12:27   volcano_island         stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:12:27 ROUND 81 stage 1
+2026-12-18 05:14:28   1280 races in 2.0 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 05:14:28 ROUND 81 stage 2
+2026-12-18 05:18:16   2400 races in 3.8 min (7.11 cpu-s per race, 0 errors)
+2026-12-18 05:18:16   cocoa_temple           stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:18:16   hacienda               stage1 0.53 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 14)
+2026-12-18 05:18:16   snowtuxpeak            stage1 0.65 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 05:18:16   volcano_island         stage1 0.55 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 05:18:16 ROUND 82 stage 1
+2026-12-18 05:20:18   1280 races in 2.0 min (7.14 cpu-s per race, 0 errors)
+2026-12-18 05:20:18 ROUND 82 stage 2
+2026-12-18 05:24:05   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 05:24:05   cocoa_temple           stage1 0.47 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:24:05   hacienda               stage1 0.62 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 05:24:05   snowtuxpeak            stage1 0.65 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 05:24:05   volcano_island         stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:24:05 ROUND 83 stage 1
+2026-12-18 05:26:07   1280 races in 2.0 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 05:26:07 ROUND 83 stage 2
+2026-12-18 05:29:53   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 05:29:53   cocoa_temple           stage1 0.50 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:29:53   hacienda               stage1 0.50 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 05:29:53   snowtuxpeak            stage1 0.50 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 05:29:53   volcano_island         stage1 0.57 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:29:53 ROUND 84 stage 1
+2026-12-18 05:31:55   1280 races in 2.0 min (7.14 cpu-s per race, 0 errors)
+2026-12-18 05:31:55 ROUND 84 stage 2
+2026-12-18 05:35:42   2400 races in 3.8 min (7.08 cpu-s per race, 0 errors)
+2026-12-18 05:35:42   cocoa_temple           stage1 0.55 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:35:42   hacienda               stage1 0.62 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 15)
+2026-12-18 05:35:42   snowtuxpeak            stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 05:35:42   volcano_island         stage1 0.62 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:35:42 ROUND 85 stage 1
+2026-12-18 05:37:44   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 05:37:44 ROUND 85 stage 2
+2026-12-18 05:41:30   2400 races in 3.8 min (7.08 cpu-s per race, 0 errors)
+2026-12-18 05:41:30   cocoa_temple           stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 05:41:30   hacienda               stage1 0.65 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 05:41:30   snowtuxpeak            stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 05:41:30   volcano_island         stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:41:30 ROUND 86 stage 1
+2026-12-18 05:43:32   1280 races in 2.0 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 05:43:32 ROUND 86 stage 2
+2026-12-18 05:47:19   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 05:47:19   cocoa_temple           stage1 0.53 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 05:47:19   hacienda               stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 05:47:19   snowtuxpeak            stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 05:47:19   volcano_island         stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:47:19 ROUND 87 stage 1
+2026-12-18 05:49:22   1280 races in 2.0 min (7.19 cpu-s per race, 0 errors)
+2026-12-18 05:49:22 ROUND 87 stage 2
+2026-12-18 05:53:09   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 05:53:09   cocoa_temple           stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:53:09   hacienda               stage1 0.60 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 05:53:09   snowtuxpeak            stage1 0.50 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 05:53:09   volcano_island         stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:53:09 ROUND 88 stage 1
+2026-12-18 05:55:12   1280 races in 2.0 min (7.18 cpu-s per race, 0 errors)
+2026-12-18 05:55:12 ROUND 88 stage 2
+2026-12-18 05:58:59   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 05:58:59   cocoa_temple           stage1 0.62 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:58:59   hacienda               stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 05:58:59   snowtuxpeak            stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 05:58:59   volcano_island         stage1 0.62 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:58:59 ROUND 89 stage 1
+2026-12-18 06:01:01   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 06:01:01 ROUND 89 stage 2
+2026-12-18 06:04:48   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 06:04:48   cocoa_temple           stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:04:48   hacienda               stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 06:04:48   snowtuxpeak            stage1 0.42 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 06:04:48   volcano_island         stage1 0.60 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:04:48 ROUND 90 stage 1
+2026-12-18 06:06:50   1280 races in 2.0 min (7.16 cpu-s per race, 0 errors)
+2026-12-18 06:06:50 ROUND 90 stage 2
+2026-12-18 06:10:37   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 06:10:37   cocoa_temple           stage1 0.62 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:10:37   hacienda               stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 06:10:37   snowtuxpeak            stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 06:10:37   volcano_island         stage1 0.65 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:10:37 ROUND 91 stage 1
+2026-12-18 06:12:39   1280 races in 2.0 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 06:12:39 ROUND 91 stage 2
+2026-12-18 06:16:26   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 06:16:26   cocoa_temple           stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:16:26   hacienda               stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 06:16:26   snowtuxpeak            stage1 0.60 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 20)
+2026-12-18 06:16:26   volcano_island         stage1 0.65 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:16:26 ROUND 92 stage 1
+2026-12-18 06:18:28   1280 races in 2.0 min (7.16 cpu-s per race, 0 errors)
+2026-12-18 06:18:28 ROUND 92 stage 2
+2026-12-18 06:22:14   2400 races in 3.8 min (7.05 cpu-s per race, 0 errors)
+2026-12-18 06:22:14   cocoa_temple           stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 06:22:14   hacienda               stage1 0.55 -> stage2 0.580 over 300: ACCEPT  (sigma 0.030, accepted so far 16)
+2026-12-18 06:22:14   snowtuxpeak            stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 06:22:14   volcano_island         stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:22:14 ROUND 93 stage 1
+2026-12-18 06:24:17   1280 races in 2.0 min (7.19 cpu-s per race, 0 errors)
+2026-12-18 06:24:17 ROUND 93 stage 2
+2026-12-18 06:28:03   2400 races in 3.8 min (7.07 cpu-s per race, 0 errors)
+2026-12-18 06:28:03   cocoa_temple           stage1 0.53 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 06:28:03   hacienda               stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 06:28:03   snowtuxpeak            stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 06:28:03   volcano_island         stage1 0.65 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:28:03 ROUND 94 stage 1
+2026-12-18 06:30:05   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 06:30:05 ROUND 94 stage 2
+2026-12-18 06:33:52   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 06:33:52   cocoa_temple           stage1 0.50 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:33:52   hacienda               stage1 0.53 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 06:33:52   snowtuxpeak            stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 06:33:52   volcano_island         stage1 0.57 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:33:52 ROUND 95 stage 1
+2026-12-18 06:35:54   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 06:35:54 ROUND 95 stage 2
+2026-12-18 06:39:41   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 06:39:41   cocoa_temple           stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:39:41   hacienda               stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 06:39:41   snowtuxpeak            stage1 0.68 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 06:39:41   volcano_island         stage1 0.68 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:39:41 ROUND 96 stage 1
+2026-12-18 06:41:43   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 06:41:43 ROUND 96 stage 2
+2026-12-18 06:45:29   2400 races in 3.8 min (7.06 cpu-s per race, 0 errors)
+2026-12-18 06:45:29   cocoa_temple           stage1 0.65 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:45:29   hacienda               stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 06:45:29   snowtuxpeak            stage1 0.65 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 06:45:29   volcano_island         stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:45:29 ROUND 97 stage 1
+2026-12-18 06:47:31   1280 races in 2.0 min (7.14 cpu-s per race, 0 errors)
+2026-12-18 06:47:31 ROUND 97 stage 2
+2026-12-18 06:51:18   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 06:51:18   cocoa_temple           stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:51:18   hacienda               stage1 0.65 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 06:51:18   snowtuxpeak            stage1 0.60 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 06:51:18   volcano_island         stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:51:18 ROUND 98 stage 1
+2026-12-18 06:53:19   1280 races in 2.0 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 06:53:19 ROUND 98 stage 2
+2026-12-18 06:57:06   2400 races in 3.8 min (7.07 cpu-s per race, 0 errors)
+2026-12-18 06:57:06   cocoa_temple           stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 06:57:06   hacienda               stage1 0.55 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 06:57:06   snowtuxpeak            stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 06:57:06   volcano_island         stage1 0.57 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:57:06 ROUND 99 stage 1
+2026-12-18 06:59:08   1280 races in 2.0 min (7.16 cpu-s per race, 0 errors)
+2026-12-18 06:59:08 ROUND 99 stage 2
+2026-12-18 07:02:55   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 07:02:55   cocoa_temple           stage1 0.53 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 07:02:55   hacienda               stage1 0.65 -> stage2 0.583 over 300: ACCEPT  (sigma 0.030, accepted so far 17)
+2026-12-18 07:02:55   snowtuxpeak            stage1 0.57 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:02:55   volcano_island         stage1 0.70 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:02:55 ROUND 100 stage 1
+2026-12-18 07:04:57   1280 races in 2.0 min (7.14 cpu-s per race, 0 errors)
+2026-12-18 07:04:57 ROUND 100 stage 2
+2026-12-18 07:08:44   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 07:08:44   cocoa_temple           stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 07:08:44   hacienda               stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:08:44   snowtuxpeak            stage1 0.50 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:08:44   volcano_island         stage1 0.62 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:08:44 ROUND 101 stage 1
+2026-12-18 07:10:46   1280 races in 2.0 min (7.14 cpu-s per race, 0 errors)
+2026-12-18 07:10:46 ROUND 101 stage 2
+2026-12-18 07:14:32   2400 races in 3.8 min (7.08 cpu-s per race, 0 errors)
+2026-12-18 07:14:32   cocoa_temple           stage1 0.50 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 07:14:32   hacienda               stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:14:32   snowtuxpeak            stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:14:32   volcano_island         stage1 0.53 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:14:32 ROUND 102 stage 1
+2026-12-18 07:16:34   1280 races in 2.0 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 07:16:34 ROUND 102 stage 2
+2026-12-18 07:20:21   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 07:20:21   cocoa_temple           stage1 0.60 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 07:20:21   hacienda               stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:20:21   snowtuxpeak            stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:20:21   volcano_island         stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:20:21 ROUND 103 stage 1
+2026-12-18 07:22:23   1280 races in 2.0 min (7.16 cpu-s per race, 0 errors)
+2026-12-18 07:22:23 ROUND 103 stage 2
+2026-12-18 07:26:10   2400 races in 3.8 min (7.08 cpu-s per race, 0 errors)
+2026-12-18 07:26:10   cocoa_temple           stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 07:26:10   hacienda               stage1 0.68 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:26:10   snowtuxpeak            stage1 0.57 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:26:10   volcano_island         stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:26:10 ROUND 104 stage 1
+2026-12-18 07:28:13   1280 races in 2.1 min (7.21 cpu-s per race, 0 errors)
+2026-12-18 07:28:13 ROUND 104 stage 2
+2026-12-18 07:32:01   2400 races in 3.8 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 07:32:01   cocoa_temple           stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 07:32:01   hacienda               stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:32:01   snowtuxpeak            stage1 0.50 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:32:01   volcano_island         stage1 0.62 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 07:32:01 ROUND 105 stage 1
+2026-12-18 07:34:03   1280 races in 2.0 min (7.14 cpu-s per race, 0 errors)
+2026-12-18 07:34:03 ROUND 105 stage 2
+2026-12-18 07:37:49   2400 races in 3.8 min (7.06 cpu-s per race, 0 errors)
+2026-12-18 07:37:49   cocoa_temple           stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 07:37:49   hacienda               stage1 0.62 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:37:49   snowtuxpeak            stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:37:49   volcano_island         stage1 0.53 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 07:37:49 ROUND 106 stage 1
+2026-12-18 07:39:51   1280 races in 2.0 min (7.14 cpu-s per race, 0 errors)
+2026-12-18 07:39:51 ROUND 106 stage 2
+2026-12-18 07:43:38   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 07:43:38   cocoa_temple           stage1 0.55 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 07:43:38   hacienda               stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:43:38   snowtuxpeak            stage1 0.57 -> stage2 0.423 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:43:38   volcano_island         stage1 0.55 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 07:43:38 ROUND 107 stage 1
+2026-12-18 07:45:40   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 07:45:40 ROUND 107 stage 2
+2026-12-18 07:49:26   2400 races in 3.8 min (7.05 cpu-s per race, 0 errors)
+2026-12-18 07:49:26   cocoa_temple           stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 07:49:26   hacienda               stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:49:26   snowtuxpeak            stage1 0.53 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:49:26   volcano_island         stage1 0.50 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 07:49:26 ROUND 108 stage 1
+2026-12-18 07:51:28   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 07:51:28 ROUND 108 stage 2
+2026-12-18 07:55:14   2400 races in 3.8 min (7.06 cpu-s per race, 0 errors)
+2026-12-18 07:55:14   cocoa_temple           stage1 0.62 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 07:55:14   hacienda               stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:55:14   snowtuxpeak            stage1 0.62 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:55:14   volcano_island         stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:55:14 ROUND 109 stage 1
+2026-12-18 07:57:16   1280 races in 2.0 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 07:57:16 ROUND 109 stage 2
+2026-12-18 08:01:02   2400 races in 3.8 min (7.08 cpu-s per race, 0 errors)
+2026-12-18 08:01:02   cocoa_temple           stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:01:02   hacienda               stage1 0.70 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 18)
+2026-12-18 08:01:02   snowtuxpeak            stage1 0.50 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:01:02   volcano_island         stage1 0.60 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 08:01:02 ROUND 110 stage 1
+2026-12-18 08:03:05   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 08:03:05 ROUND 110 stage 2
+2026-12-18 08:06:52   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 08:06:52   cocoa_temple           stage1 0.55 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:06:52   hacienda               stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 08:06:52   snowtuxpeak            stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:06:52   volcano_island         stage1 0.47 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 08:06:52 ROUND 111 stage 1
+2026-12-18 08:08:54   1280 races in 2.0 min (7.13 cpu-s per race, 0 errors)
+2026-12-18 08:08:54 ROUND 111 stage 2
+2026-12-18 08:12:41   2400 races in 3.8 min (7.11 cpu-s per race, 0 errors)
+2026-12-18 08:12:41   cocoa_temple           stage1 0.50 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:12:41   hacienda               stage1 0.65 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 08:12:41   snowtuxpeak            stage1 0.62 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:12:41   volcano_island         stage1 0.53 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 08:12:41 ROUND 112 stage 1
+2026-12-18 08:14:42   1280 races in 2.0 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 08:14:42 ROUND 112 stage 2
+2026-12-18 08:18:29   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 08:18:29   cocoa_temple           stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:18:29   hacienda               stage1 0.50 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 19)
+2026-12-18 08:18:29   snowtuxpeak            stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:18:29   volcano_island         stage1 0.55 -> stage2 0.440 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 08:18:29 ROUND 113 stage 1
+2026-12-18 08:20:31   1280 races in 2.0 min (7.12 cpu-s per race, 0 errors)
+2026-12-18 08:20:31 ROUND 113 stage 2
+2026-12-18 08:24:17   2400 races in 3.8 min (7.07 cpu-s per race, 0 errors)
+2026-12-18 08:24:17   cocoa_temple           stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:24:17   hacienda               stage1 0.65 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 08:24:17   snowtuxpeak            stage1 0.60 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:24:17   volcano_island         stage1 0.57 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 08:24:17 ROUND 114 stage 1
+2026-12-18 08:26:19   1280 races in 2.0 min (7.16 cpu-s per race, 0 errors)
+2026-12-18 08:26:19 ROUND 114 stage 2
+2026-12-18 08:30:07   2400 races in 3.8 min (7.11 cpu-s per race, 0 errors)
+2026-12-18 08:30:07   cocoa_temple           stage1 0.50 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 08:30:07   hacienda               stage1 0.57 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 08:30:07   snowtuxpeak            stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:30:07   volcano_island         stage1 0.65 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 08:30:07 ROUND 115 stage 1
+2026-12-18 08:32:09   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 08:32:09 ROUND 115 stage 2
+2026-12-18 08:35:56   2400 races in 3.8 min (7.09 cpu-s per race, 0 errors)
+2026-12-18 08:35:56   cocoa_temple           stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:35:56   hacienda               stage1 0.53 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 08:35:56   snowtuxpeak            stage1 0.65 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:35:56   volcano_island         stage1 0.62 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:35:56 ROUND 116 stage 1
+2026-12-18 08:37:58   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 08:37:58 ROUND 116 stage 2
+2026-12-18 08:41:45   2400 races in 3.8 min (7.10 cpu-s per race, 0 errors)
+2026-12-18 08:41:45   cocoa_temple           stage1 0.60 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:41:45   hacienda               stage1 0.57 -> stage2 0.590 over 300: ACCEPT  (sigma 0.030, accepted so far 20)
+2026-12-18 08:41:45   snowtuxpeak            stage1 0.62 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:41:45   volcano_island         stage1 0.57 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:41:45 ROUND 117 stage 1
+2026-12-18 08:43:47   1280 races in 2.0 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 08:43:47 ROUND 117 stage 2
+2026-12-18 08:47:34   2400 races in 3.8 min (7.07 cpu-s per race, 0 errors)
+2026-12-18 08:47:34   cocoa_temple           stage1 0.47 -> stage2 0.407 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:47:34   hacienda               stage1 0.57 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:47:34   snowtuxpeak            stage1 0.65 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:47:34   volcano_island         stage1 0.47 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:47:34 ROUND 118 stage 1
+2026-12-18 08:49:36   1280 races in 2.0 min (7.16 cpu-s per race, 0 errors)
+2026-12-18 08:49:36 ROUND 118 stage 2
+2026-12-18 08:53:22   2400 races in 3.8 min (7.06 cpu-s per race, 0 errors)
+2026-12-18 08:53:22   cocoa_temple           stage1 0.53 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:53:22   hacienda               stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:53:22   snowtuxpeak            stage1 0.55 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:53:22   volcano_island         stage1 0.60 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:53:22 ROUND 119 stage 1
+2026-12-18 08:55:23   1280 races in 2.0 min (7.12 cpu-s per race, 0 errors)
+2026-12-18 08:55:23 ROUND 119 stage 2
+2026-12-18 08:59:10   2400 races in 3.8 min (7.07 cpu-s per race, 0 errors)
+2026-12-18 08:59:10   cocoa_temple           stage1 0.55 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 08:59:10   hacienda               stage1 0.68 -> stage2 0.423 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:59:10   snowtuxpeak            stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:59:10   volcano_island         stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:59:10 ROUND 120 stage 1
+2026-12-18 09:01:11   1280 races in 2.0 min (7.11 cpu-s per race, 0 errors)
+2026-12-18 09:01:11 ROUND 120 stage 2
+2026-12-18 09:04:58   2400 races in 3.8 min (7.08 cpu-s per race, 0 errors)
+2026-12-18 09:04:58   cocoa_temple           stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:04:58   hacienda               stage1 0.65 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:04:58   snowtuxpeak            stage1 0.65 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:04:58   volcano_island         stage1 0.72 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:04:58 ROUND 121 stage 1
+2026-12-18 09:06:59   1280 races in 2.0 min (7.12 cpu-s per race, 0 errors)
+2026-12-18 09:06:59 ROUND 121 stage 2
+2026-12-18 09:10:45   2400 races in 3.8 min (7.06 cpu-s per race, 0 errors)
+2026-12-18 09:10:45   cocoa_temple           stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:10:45   hacienda               stage1 0.60 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:10:45   snowtuxpeak            stage1 0.50 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:10:45   volcano_island         stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:10:45 ROUND 122 stage 1
+2026-12-18 09:12:47   1280 races in 2.0 min (7.12 cpu-s per race, 0 errors)
+2026-12-18 09:12:47 ROUND 122 stage 2
+2026-12-18 09:16:33   2400 races in 3.8 min (7.07 cpu-s per race, 0 errors)
+2026-12-18 09:16:33   cocoa_temple           stage1 0.68 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:16:33   hacienda               stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:16:33   snowtuxpeak            stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:16:33   volcano_island         stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:16:33 ROUND 123 stage 1
+2026-12-18 09:18:35   1280 races in 2.0 min (7.17 cpu-s per race, 0 errors)
+2026-12-18 09:18:35 ROUND 123 stage 2
+2026-12-18 09:22:22   2400 races in 3.8 min (7.08 cpu-s per race, 0 errors)
+2026-12-18 09:22:22   cocoa_temple           stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 09:22:22   hacienda               stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:22:22   snowtuxpeak            stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:22:22   volcano_island         stage1 0.57 -> stage2 0.417 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:22:22 stop searching: round 124, 0.15 h left, next round needs ~0.10 h + final ~0.08 h
+2026-12-18 09:22:22 FINAL CHECK vs original v4m on 800 fresh races: ['cocoa_temple', 'hacienda', 'snowtuxpeak', 'volcano_island']
+2026-12-18 09:27:27   3200 races in 5.1 min (7.15 cpu-s per race, 0 errors)
+2026-12-18 09:27:27   cocoa_temple           final settings ahead of v4m in 0.570 of 800: SWITCH
+2026-12-18 09:27:27   hacienda               final settings ahead of v4m in 0.436 of 800: keep v4m
+2026-12-18 09:27:27   snowtuxpeak            final settings ahead of v4m in 0.672 of 800: SWITCH
+2026-12-18 09:27:27   volcano_island         final settings ahead of v4m in 0.564 of 800: SWITCH
+2026-12-18 09:27:28 DONE: switched ['cocoa_temple', 'snowtuxpeak', 'volcano_island'] -> out_D/v4t.pt, out_D/final.json

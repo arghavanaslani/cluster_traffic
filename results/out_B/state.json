@@ -1,0 +1,512 @@
+{
+ "round": 109,
+ "stage": 1,
+ "next_seed": 904320,
+ "race_cpu_s": 8.691461777836084,
+ "orig": {
+  "black_forest": {
+   "pilot_start": 0.716,
+   "pilot_release": 0.2861,
+   "pilot_min_hold": 12,
+   "pilot_max_hold": 25,
+   "pilot_look": 6.3805,
+   "pilot_look_per_speed": 0.5268,
+   "pilot_min_speed": 10.4645,
+   "pilot_edge": 0.6394,
+   "pilot_far_scale": 1.2978,
+   "pilot_far_frac": 0.8443,
+   "pilot_off_start": 0.6233,
+   "pilot_residual": 0.3116,
+   "nitro_curv": 0.2866,
+   "nitro_min_speed": 7.6233,
+   "zipper_curv": 0.05,
+   "line_mix": 0.0926,
+   "line_look": 18.466,
+   "line_inside": 0.0
+  },
+  "fortmagma": {
+   "pilot_start": 0.3818,
+   "pilot_release": 0.0969,
+   "pilot_min_hold": 20,
+   "pilot_max_hold": 117,
+   "pilot_look": 4.4501,
+   "pilot_look_per_speed": 0.9377,
+   "pilot_min_speed": 18.344,
+   "pilot_edge": 0.6519,
+   "pilot_far_scale": 2.7218,
+   "pilot_far_frac": 0.5311,
+   "pilot_off_start": 0.8349,
+   "pilot_residual": 0.3256,
+   "nitro_curv": 0.1721,
+   "nitro_min_speed": 4.2784,
+   "zipper_curv": 0.1375,
+   "line_mix": 0.0827,
+   "line_look": 10.4911,
+   "line_inside": 0.0
+  },
+  "olivermath": {
+   "pilot_start": 0.4922,
+   "pilot_release": 0.2954,
+   "pilot_min_hold": 12,
+   "pilot_max_hold": 100,
+   "pilot_look": 7.4253,
+   "pilot_look_per_speed": 0.486,
+   "pilot_min_speed": 13.3689,
+   "pilot_edge": 0.5117,
+   "pilot_far_scale": 3.2382,
+   "pilot_far_frac": 0.0415,
+   "pilot_off_start": 0.7874,
+   "pilot_residual": 0.5,
+   "nitro_curv": 0.15,
+   "nitro_min_speed": 10.0,
+   "zipper_curv": 0.2,
+   "line_mix": 0.0,
+   "line_look": 10.0,
+   "line_inside": 0.0
+  },
+  "scotland": {
+   "pilot_start": 0.4449,
+   "pilot_release": 0.4788,
+   "pilot_min_hold": 24,
+   "pilot_max_hold": 93,
+   "pilot_look": 14.6716,
+   "pilot_look_per_speed": 0.4983,
+   "pilot_min_speed": 16.3497,
+   "pilot_edge": 0.5614,
+   "pilot_far_scale": 2.6273,
+   "pilot_far_frac": 0.0288,
+   "pilot_off_start": 0.8992,
+   "pilot_residual": 0.4548,
+   "nitro_curv": 0.15,
+   "nitro_min_speed": 10.0,
+   "zipper_curv": 0.2,
+   "line_mix": 0.0,
+   "line_look": 10.0,
+   "line_inside": 0.0
+  }
+ },
+ "tracks": {
+  "black_forest": {
+   "inc": {
+    "pilot_start": 0.7178,
+    "pilot_release": 0.2508,
+    "pilot_min_hold": 14,
+    "pilot_max_hold": 32,
+    "pilot_look": 4.0,
+    "pilot_look_per_speed": 0.5081,
+    "pilot_min_speed": 11.8959,
+    "pilot_edge": 0.6098,
+    "pilot_far_scale": 1.2479,
+    "pilot_far_frac": 0.8251,
+    "pilot_off_start": 0.7983,
+    "pilot_residual": 0.1545,
+    "nitro_curv": 0.4138,
+    "nitro_min_speed": 8.4992,
+    "zipper_curv": 0.1849,
+    "line_mix": 0.1773,
+    "line_look": 16.1634,
+    "line_inside": 0.0513
+   },
+   "sigma": 0.03,
+   "fails": 0,
+   "accepted": [
+    {
+     "round": 2,
+     "rate": 0.56,
+     "n": 300
+    },
+    {
+     "round": 6,
+     "rate": 0.6033333333333334,
+     "n": 300
+    },
+    {
+     "round": 12,
+     "rate": 0.5766666666666667,
+     "n": 300
+    },
+    {
+     "round": 19,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 22,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 31,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 52,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 66,
+     "rate": 0.58,
+     "n": 300
+    },
+    {
+     "round": 67,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 99,
+     "rate": 0.5666666666666667,
+     "n": 300
+    },
+    {
+     "round": 102,
+     "rate": 0.5566666666666666,
+     "n": 300
+    }
+   ]
+  },
+  "fortmagma": {
+   "inc": {
+    "pilot_start": 0.4086,
+    "pilot_release": 0.05,
+    "pilot_min_hold": 19,
+    "pilot_max_hold": 96,
+    "pilot_look": 4.1181,
+    "pilot_look_per_speed": 0.8314,
+    "pilot_min_speed": 18.6629,
+    "pilot_edge": 0.6689,
+    "pilot_far_scale": 2.7338,
+    "pilot_far_frac": 0.651,
+    "pilot_off_start": 0.6895,
+    "pilot_residual": 0.2285,
+    "nitro_curv": 0.3014,
+    "nitro_min_speed": 3.2485,
+    "zipper_curv": 0.2697,
+    "line_mix": 0.1906,
+    "line_look": 11.1036,
+    "line_inside": 0.01
+   },
+   "sigma": 0.03,
+   "fails": 0,
+   "accepted": [
+    {
+     "round": 1,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 2,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 16,
+     "rate": 0.5666666666666667,
+     "n": 300
+    },
+    {
+     "round": 38,
+     "rate": 0.5833333333333334,
+     "n": 300
+    },
+    {
+     "round": 56,
+     "rate": 0.5633333333333334,
+     "n": 300
+    },
+    {
+     "round": 69,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 80,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 86,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 93,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 102,
+     "rate": 0.56,
+     "n": 300
+    }
+   ]
+  },
+  "olivermath": {
+   "inc": {
+    "pilot_start": 0.5849,
+    "pilot_release": 0.3262,
+    "pilot_min_hold": 15,
+    "pilot_max_hold": 124,
+    "pilot_look": 6.7017,
+    "pilot_look_per_speed": 0.8658,
+    "pilot_min_speed": 10.1409,
+    "pilot_edge": 0.5622,
+    "pilot_far_scale": 2.9302,
+    "pilot_far_frac": 0.1818,
+    "pilot_off_start": 0.6954,
+    "pilot_residual": 0.7555,
+    "nitro_curv": 0.151,
+    "nitro_min_speed": 6.8892,
+    "zipper_curv": 0.5064,
+    "line_mix": 0.103,
+    "line_look": 3.5435,
+    "line_inside": 0.0359
+   },
+   "sigma": 0.03,
+   "fails": 0,
+   "accepted": [
+    {
+     "round": 0,
+     "rate": 0.56,
+     "n": 300
+    },
+    {
+     "round": 1,
+     "rate": 0.57,
+     "n": 300
+    },
+    {
+     "round": 2,
+     "rate": 0.58,
+     "n": 300
+    },
+    {
+     "round": 3,
+     "rate": 0.5866666666666667,
+     "n": 300
+    },
+    {
+     "round": 25,
+     "rate": 0.56,
+     "n": 300
+    },
+    {
+     "round": 28,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 35,
+     "rate": 0.5766666666666667,
+     "n": 300
+    },
+    {
+     "round": 67,
+     "rate": 0.5766666666666667,
+     "n": 300
+    },
+    {
+     "round": 89,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 95,
+     "rate": 0.5866666666666667,
+     "n": 300
+    },
+    {
+     "round": 100,
+     "rate": 0.56,
+     "n": 300
+    }
+   ]
+  },
+  "scotland": {
+   "inc": {
+    "pilot_start": 0.4501,
+    "pilot_release": 0.3976,
+    "pilot_min_hold": 19,
+    "pilot_max_hold": 80,
+    "pilot_look": 11.5179,
+    "pilot_look_per_speed": 0.366,
+    "pilot_min_speed": 15.3093,
+    "pilot_edge": 0.5914,
+    "pilot_far_scale": 2.8301,
+    "pilot_far_frac": 0.3355,
+    "pilot_off_start": 0.835,
+    "pilot_residual": 0.2684,
+    "nitro_curv": 0.1371,
+    "nitro_min_speed": 4.5674,
+    "zipper_curv": 0.2064,
+    "line_mix": 0.0,
+    "line_look": 5.5487,
+    "line_inside": 0.0259
+   },
+   "sigma": 0.03,
+   "fails": 0,
+   "accepted": [
+    {
+     "round": 0,
+     "rate": 0.57,
+     "n": 300
+    },
+    {
+     "round": 3,
+     "rate": 0.5666666666666667,
+     "n": 300
+    },
+    {
+     "round": 9,
+     "rate": 0.58,
+     "n": 300
+    },
+    {
+     "round": 16,
+     "rate": 0.5566666666666666,
+     "n": 300
+    },
+    {
+     "round": 18,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 30,
+     "rate": 0.55,
+     "n": 300
+    },
+    {
+     "round": 37,
+     "rate": 0.5566666666666666,
+     "n": 300
+    },
+    {
+     "round": 73,
+     "rate": 0.59,
+     "n": 300
+    },
+    {
+     "round": 85,
+     "rate": 0.5533333333333333,
+     "n": 300
+    },
+    {
+     "round": 87,
+     "rate": 0.5566666666666666,
+     "n": 300
+    },
+    {
+     "round": 88,
+     "rate": 0.56,
+     "n": 300
+    }
+   ]
+  }
+ },
+ "pending": null,
+ "final": {
+  "black_forest": {
+   "switch": true,
+   "rate_vs_v4m": 0.60125,
+   "n": 800,
+   "settings": {
+    "pilot_start": 0.7178,
+    "pilot_release": 0.2508,
+    "pilot_min_hold": 14,
+    "pilot_max_hold": 32,
+    "pilot_look": 4.0,
+    "pilot_look_per_speed": 0.5081,
+    "pilot_min_speed": 11.8959,
+    "pilot_edge": 0.6098,
+    "pilot_far_scale": 1.2479,
+    "pilot_far_frac": 0.8251,
+    "pilot_off_start": 0.7983,
+    "pilot_residual": 0.1545,
+    "nitro_curv": 0.4138,
+    "nitro_min_speed": 8.4992,
+    "zipper_curv": 0.1849,
+    "line_mix": 0.1773,
+    "line_look": 16.1634,
+    "line_inside": 0.0513
+   }
+  },
+  "fortmagma": {
+   "switch": true,
+   "rate_vs_v4m": 0.55875,
+   "n": 800,
+   "settings": {
+    "pilot_start": 0.4086,
+    "pilot_release": 0.05,
+    "pilot_min_hold": 19,
+    "pilot_max_hold": 96,
+    "pilot_look": 4.1181,
+    "pilot_look_per_speed": 0.8314,
+    "pilot_min_speed": 18.6629,
+    "pilot_edge": 0.6689,
+    "pilot_far_scale": 2.7338,
+    "pilot_far_frac": 0.651,
+    "pilot_off_start": 0.6895,
+    "pilot_residual": 0.2285,
+    "nitro_curv": 0.3014,
+    "nitro_min_speed": 3.2485,
+    "zipper_curv": 0.2697,
+    "line_mix": 0.1906,
+    "line_look": 11.1036,
+    "line_inside": 0.01
+   }
+  },
+  "olivermath": {
+   "switch": true,
+   "rate_vs_v4m": 0.67125,
+   "n": 800,
+   "settings": {
+    "pilot_start": 0.5849,
+    "pilot_release": 0.3262,
+    "pilot_min_hold": 15,
+    "pilot_max_hold": 124,
+    "pilot_look": 6.7017,
+    "pilot_look_per_speed": 0.8658,
+    "pilot_min_speed": 10.1409,
+    "pilot_edge": 0.5622,
+    "pilot_far_scale": 2.9302,
+    "pilot_far_frac": 0.1818,
+    "pilot_off_start": 0.6954,
+    "pilot_residual": 0.7555,
+    "nitro_curv": 0.151,
+    "nitro_min_speed": 6.8892,
+    "zipper_curv": 0.5064,
+    "line_mix": 0.103,
+    "line_look": 3.5435,
+    "line_inside": 0.0359
+   }
+  },
+  "scotland": {
+   "switch": true,
+   "rate_vs_v4m": 0.63875,
+   "n": 800,
+   "settings": {
+    "pilot_start": 0.4501,
+    "pilot_release": 0.3976,
+    "pilot_min_hold": 19,
+    "pilot_max_hold": 80,
+    "pilot_look": 11.5179,
+    "pilot_look_per_speed": 0.366,
+    "pilot_min_speed": 15.3093,
+    "pilot_edge": 0.5914,
+    "pilot_far_scale": 2.8301,
+    "pilot_far_frac": 0.3355,
+    "pilot_off_start": 0.835,
+    "pilot_residual": 0.2684,
+    "nitro_curv": 0.1371,
+    "nitro_min_speed": 4.5674,
+    "zipper_curv": 0.2064,
+    "line_mix": 0.0,
+    "line_look": 5.5487,
+    "line_inside": 0.0259
+   }
+  }
+ }
+}

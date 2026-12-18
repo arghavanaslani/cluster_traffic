@@ -1,0 +1,1290 @@
+2026-12-17 20:58:09 START tracks=['abyss', 'cornfield_crossing', 'lighthouse', 'sandtrack', 'zengarden'] k=8 r1=40 m=2 r2=300 rf=800 accept>=0.55 keep>=0.535 workers=79 hours=12.6
+2026-12-17 20:58:10 ROUND 0 stage 1
+2026-12-17 21:13:18 RESUME round 0 stage 1
+2026-12-17 21:13:19 ROUND 0 stage 1
+2026-12-17 21:15:29   1600 races in 2.2 min (6.44 cpu-s per race, 0 errors)
+2026-12-17 21:15:29 ROUND 0 stage 2
+2026-12-17 21:18:48   3000 races in 3.3 min (5.25 cpu-s per race, 0 errors)
+2026-12-17 21:18:48   abyss                  stage1 0.60 -> stage2 0.577 over 300: ACCEPT  (sigma 0.100, accepted so far 1)
+2026-12-17 21:18:48   cornfield_crossing     stage1 0.47 -> stage2 0.463 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:18:48   lighthouse             stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:18:48   sandtrack              stage1 0.47 -> stage2 0.540 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:18:48   zengarden              stage1 0.68 -> stage2 0.537 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:18:48 ROUND 1 stage 1
+2026-12-17 21:20:36   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-17 21:20:36 ROUND 1 stage 2
+2026-12-17 21:23:56   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-17 21:23:56   abyss                  stage1 0.47 -> stage2 0.540 over 300: keep  (sigma 0.100, accepted so far 1)
+2026-12-17 21:23:56   cornfield_crossing     stage1 0.50 -> stage2 0.443 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:23:56   lighthouse             stage1 0.55 -> stage2 0.467 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:23:56   sandtrack              stage1 0.68 -> stage2 0.460 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:23:56   zengarden              stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:23:56 ROUND 2 stage 1
+2026-12-17 21:25:43   1600 races in 1.8 min (5.30 cpu-s per race, 0 errors)
+2026-12-17 21:25:43 ROUND 2 stage 2
+2026-12-17 21:29:04   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-17 21:29:04   abyss                  stage1 0.55 -> stage2 0.443 over 300: keep  (sigma 0.070, accepted so far 1)
+2026-12-17 21:29:04   cornfield_crossing     stage1 0.45 -> stage2 0.460 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:29:04   lighthouse             stage1 0.55 -> stage2 0.573 over 300: ACCEPT  (sigma 0.070, accepted so far 1)
+2026-12-17 21:29:04   sandtrack              stage1 0.65 -> stage2 0.477 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:29:04   zengarden              stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:29:04 ROUND 3 stage 1
+2026-12-17 21:30:52   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-17 21:30:52 ROUND 3 stage 2
+2026-12-17 21:34:11   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-17 21:34:11   abyss                  stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.070, accepted so far 1)
+2026-12-17 21:34:11   cornfield_crossing     stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:34:11   lighthouse             stage1 0.53 -> stage2 0.583 over 300: ACCEPT  (sigma 0.070, accepted so far 2)
+2026-12-17 21:34:11   sandtrack              stage1 0.50 -> stage2 0.483 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:34:11   zengarden              stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:34:11 ROUND 4 stage 1
+2026-12-17 21:36:00   1600 races in 1.8 min (5.39 cpu-s per race, 0 errors)
+2026-12-17 21:36:00 ROUND 4 stage 2
+2026-12-17 21:39:20   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-17 21:39:20   abyss                  stage1 0.55 -> stage2 0.433 over 300: keep  (sigma 0.049, accepted so far 1)
+2026-12-17 21:39:20   cornfield_crossing     stage1 0.57 -> stage2 0.453 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:39:20   lighthouse             stage1 0.57 -> stage2 0.467 over 300: keep  (sigma 0.070, accepted so far 2)
+2026-12-17 21:39:20   sandtrack              stage1 0.50 -> stage2 0.447 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:39:20   zengarden              stage1 0.65 -> stage2 0.530 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:39:20 ROUND 5 stage 1
+2026-12-17 21:41:08   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-17 21:41:08 ROUND 5 stage 2
+2026-12-17 21:44:27   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-17 21:44:27   abyss                  stage1 0.50 -> stage2 0.537 over 300: keep  (sigma 0.049, accepted so far 1)
+2026-12-17 21:44:27   cornfield_crossing     stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.034, accepted so far 0)
+2026-12-17 21:44:27   lighthouse             stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.049, accepted so far 2)
+2026-12-17 21:44:27   sandtrack              stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.034, accepted so far 0)
+2026-12-17 21:44:27   zengarden              stage1 0.68 -> stage2 0.463 over 300: keep  (sigma 0.034, accepted so far 0)
+2026-12-17 21:44:27 ROUND 6 stage 1
+2026-12-17 21:46:15   1600 races in 1.8 min (5.30 cpu-s per race, 0 errors)
+2026-12-17 21:46:15 ROUND 6 stage 2
+2026-12-17 21:49:34   3000 races in 3.3 min (5.25 cpu-s per race, 0 errors)
+2026-12-17 21:49:34   abyss                  stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.034, accepted so far 1)
+2026-12-17 21:49:34   cornfield_crossing     stage1 0.65 -> stage2 0.557 over 300: ACCEPT  (sigma 0.034, accepted so far 1)
+2026-12-17 21:49:34   lighthouse             stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.049, accepted so far 2)
+2026-12-17 21:49:34   sandtrack              stage1 0.57 -> stage2 0.600 over 300: ACCEPT  (sigma 0.034, accepted so far 1)
+2026-12-17 21:49:34   zengarden              stage1 0.53 -> stage2 0.480 over 300: keep  (sigma 0.034, accepted so far 0)
+2026-12-17 21:49:34 ROUND 7 stage 1
+2026-12-17 21:51:21   1600 races in 1.8 min (5.27 cpu-s per race, 0 errors)
+2026-12-17 21:51:21 ROUND 7 stage 2
+2026-12-17 21:54:40   3000 races in 3.3 min (5.25 cpu-s per race, 0 errors)
+2026-12-17 21:54:40   abyss                  stage1 0.53 -> stage2 0.450 over 300: keep  (sigma 0.034, accepted so far 1)
+2026-12-17 21:54:40   cornfield_crossing     stage1 0.75 -> stage2 0.530 over 300: keep  (sigma 0.034, accepted so far 1)
+2026-12-17 21:54:40   lighthouse             stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.034, accepted so far 2)
+2026-12-17 21:54:40   sandtrack              stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.034, accepted so far 1)
+2026-12-17 21:54:40   zengarden              stage1 0.65 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 21:54:40 ROUND 8 stage 1
+2026-12-17 21:56:28   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-17 21:56:28 ROUND 8 stage 2
+2026-12-17 21:59:48   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-17 21:59:48   abyss                  stage1 0.50 -> stage2 0.450 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 21:59:48   cornfield_crossing     stage1 0.50 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 21:59:48   lighthouse             stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.034, accepted so far 2)
+2026-12-17 21:59:48   sandtrack              stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 21:59:48   zengarden              stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 21:59:48 ROUND 9 stage 1
+2026-12-17 22:01:36   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-17 22:01:36 ROUND 9 stage 2
+2026-12-17 22:04:56   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-17 22:04:56   abyss                  stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:04:56   cornfield_crossing     stage1 0.57 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:04:56   lighthouse             stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:04:56   sandtrack              stage1 0.60 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:04:56   zengarden              stage1 0.53 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:04:56 ROUND 10 stage 1
+2026-12-17 22:06:43   1600 races in 1.8 min (5.28 cpu-s per race, 0 errors)
+2026-12-17 22:06:43 ROUND 10 stage 2
+2026-12-17 22:10:03   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-17 22:10:03   abyss                  stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:10:03   cornfield_crossing     stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:10:03   lighthouse             stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:10:03   sandtrack              stage1 0.55 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:10:03   zengarden              stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:10:03 ROUND 11 stage 1
+2026-12-17 22:11:52   1600 races in 1.8 min (5.41 cpu-s per race, 0 errors)
+2026-12-17 22:11:52 ROUND 11 stage 2
+2026-12-17 22:15:12   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-17 22:15:12   abyss                  stage1 0.53 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:15:12   cornfield_crossing     stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:15:12   lighthouse             stage1 0.60 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:15:12   sandtrack              stage1 0.60 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:15:12   zengarden              stage1 0.70 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:15:12 ROUND 12 stage 1
+2026-12-17 22:17:00   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-17 22:17:00 ROUND 12 stage 2
+2026-12-17 22:20:19   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-17 22:20:19   abyss                  stage1 0.53 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:20:19   cornfield_crossing     stage1 0.60 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:20:19   lighthouse             stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:20:19   sandtrack              stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:20:19   zengarden              stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:20:19 ROUND 13 stage 1
+2026-12-17 22:22:07   1600 races in 1.8 min (5.30 cpu-s per race, 0 errors)
+2026-12-17 22:22:07 ROUND 13 stage 2
+2026-12-17 22:25:27   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-17 22:25:27   abyss                  stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:25:27   cornfield_crossing     stage1 0.68 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:25:27   lighthouse             stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:25:27   sandtrack              stage1 0.65 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:25:27   zengarden              stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:25:27 ROUND 14 stage 1
+2026-12-17 22:27:14   1600 races in 1.8 min (5.28 cpu-s per race, 0 errors)
+2026-12-17 22:27:14 ROUND 14 stage 2
+2026-12-17 22:30:34   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-17 22:30:34   abyss                  stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:30:34   cornfield_crossing     stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:30:34   lighthouse             stage1 0.50 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:30:34   sandtrack              stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:30:34   zengarden              stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:30:34 ROUND 15 stage 1
+2026-12-17 22:32:21   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-17 22:32:21 ROUND 15 stage 2
+2026-12-17 22:35:41   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-17 22:35:41   abyss                  stage1 0.65 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:35:41   cornfield_crossing     stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:35:41   lighthouse             stage1 0.50 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:35:41   sandtrack              stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:35:41   zengarden              stage1 0.68 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:35:41 ROUND 16 stage 1
+2026-12-17 22:37:29   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-17 22:37:29 ROUND 16 stage 2
+2026-12-17 22:40:48   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-17 22:40:48   abyss                  stage1 0.55 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:40:48   cornfield_crossing     stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:40:48   lighthouse             stage1 0.62 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:40:48   sandtrack              stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:40:48   zengarden              stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:40:48 ROUND 17 stage 1
+2026-12-17 22:42:36   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-17 22:42:36 ROUND 17 stage 2
+2026-12-17 22:45:57   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-17 22:45:57   abyss                  stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:45:57   cornfield_crossing     stage1 0.50 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:45:57   lighthouse             stage1 0.60 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:45:57   sandtrack              stage1 0.53 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:45:57   zengarden              stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:45:57 ROUND 18 stage 1
+2026-12-17 22:47:44   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-17 22:47:44 ROUND 18 stage 2
+2026-12-17 22:51:05   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-17 22:51:05   abyss                  stage1 0.62 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 2)
+2026-12-17 22:51:05   cornfield_crossing     stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:51:05   lighthouse             stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:51:05   sandtrack              stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:51:05   zengarden              stage1 0.50 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:51:05 ROUND 19 stage 1
+2026-12-17 22:52:52   1600 races in 1.8 min (5.30 cpu-s per race, 0 errors)
+2026-12-17 22:52:52 ROUND 19 stage 2
+2026-12-17 22:56:12   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-17 22:56:12   abyss                  stage1 0.50 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:56:12   cornfield_crossing     stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:56:12   lighthouse             stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 22:56:12   sandtrack              stage1 0.55 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 22:56:12   zengarden              stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:56:12 ROUND 20 stage 1
+2026-12-17 22:58:00   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-17 22:58:00 ROUND 20 stage 2
+2026-12-17 23:01:20   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-17 23:01:20   abyss                  stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:01:20   cornfield_crossing     stage1 0.62 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:01:20   lighthouse             stage1 0.53 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:01:20   sandtrack              stage1 0.62 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:01:20   zengarden              stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 23:01:20 ROUND 21 stage 1
+2026-12-17 23:03:07   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-17 23:03:08 ROUND 21 stage 2
+2026-12-17 23:06:29   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-17 23:06:29   abyss                  stage1 0.60 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:06:29   cornfield_crossing     stage1 0.53 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:06:29   lighthouse             stage1 0.62 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:06:29   sandtrack              stage1 0.57 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:06:29   zengarden              stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 23:06:29 ROUND 22 stage 1
+2026-12-17 23:08:16   1600 races in 1.8 min (5.28 cpu-s per race, 0 errors)
+2026-12-17 23:08:16 ROUND 22 stage 2
+2026-12-17 23:11:35   3000 races in 3.3 min (5.24 cpu-s per race, 0 errors)
+2026-12-17 23:11:35   abyss                  stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:11:35   cornfield_crossing     stage1 0.53 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 2)
+2026-12-17 23:11:35   lighthouse             stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:11:35   sandtrack              stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:11:35   zengarden              stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 23:11:35 ROUND 23 stage 1
+2026-12-17 23:13:22   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-17 23:13:22 ROUND 23 stage 2
+2026-12-17 23:16:42   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-17 23:16:42   abyss                  stage1 0.68 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:16:42   cornfield_crossing     stage1 0.60 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 3)
+2026-12-17 23:16:42   lighthouse             stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:16:42   sandtrack              stage1 0.50 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:16:42   zengarden              stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 23:16:42 ROUND 24 stage 1
+2026-12-17 23:18:30   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-17 23:18:30 ROUND 24 stage 2
+2026-12-17 23:21:49   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-17 23:21:49   abyss                  stage1 0.62 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:21:49   cornfield_crossing     stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:21:49   lighthouse             stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:21:49   sandtrack              stage1 0.53 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:21:49   zengarden              stage1 0.53 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 23:21:49 ROUND 25 stage 1
+2026-12-17 23:23:38   1600 races in 1.8 min (5.38 cpu-s per race, 0 errors)
+2026-12-17 23:23:38 ROUND 25 stage 2
+2026-12-17 23:26:58   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-17 23:26:58   abyss                  stage1 0.53 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:26:58   cornfield_crossing     stage1 0.60 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:26:58   lighthouse             stage1 0.68 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:26:58   sandtrack              stage1 0.50 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:26:58   zengarden              stage1 0.68 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 1)
+2026-12-17 23:26:58 ROUND 26 stage 1
+2026-12-17 23:28:46   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-17 23:28:47 ROUND 26 stage 2
+2026-12-17 23:32:08   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-17 23:32:08   abyss                  stage1 0.60 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:32:08   cornfield_crossing     stage1 0.62 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:32:08   lighthouse             stage1 0.65 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:32:08   sandtrack              stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:32:08   zengarden              stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:32:08 ROUND 27 stage 1
+2026-12-17 23:33:55   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-17 23:33:55 ROUND 27 stage 2
+2026-12-17 23:37:15   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-17 23:37:15   abyss                  stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:37:15   cornfield_crossing     stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:37:15   lighthouse             stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:37:15   sandtrack              stage1 0.60 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:37:15   zengarden              stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:37:15 ROUND 28 stage 1
+2026-12-17 23:39:03   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-17 23:39:03 ROUND 28 stage 2
+2026-12-17 23:42:23   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-17 23:42:23   abyss                  stage1 0.62 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:42:23   cornfield_crossing     stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:42:23   lighthouse             stage1 0.53 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:42:23   sandtrack              stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:42:23   zengarden              stage1 0.62 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:42:23 ROUND 29 stage 1
+2026-12-17 23:44:11   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-17 23:44:11 ROUND 29 stage 2
+2026-12-17 23:47:32   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-17 23:47:32   abyss                  stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:47:32   cornfield_crossing     stage1 0.68 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:47:32   lighthouse             stage1 0.65 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:47:32   sandtrack              stage1 0.57 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:47:32   zengarden              stage1 0.57 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:47:32 ROUND 30 stage 1
+2026-12-17 23:49:19   1600 races in 1.8 min (5.28 cpu-s per race, 0 errors)
+2026-12-17 23:49:19 ROUND 30 stage 2
+2026-12-17 23:52:40   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-17 23:52:40   abyss                  stage1 0.53 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 3)
+2026-12-17 23:52:40   cornfield_crossing     stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:52:40   lighthouse             stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:52:40   sandtrack              stage1 0.53 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:52:40   zengarden              stage1 0.53 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 2)
+2026-12-17 23:52:40 ROUND 31 stage 1
+2026-12-17 23:54:28   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-17 23:54:28 ROUND 31 stage 2
+2026-12-17 23:57:48   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-17 23:57:48   abyss                  stage1 0.57 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:57:48   cornfield_crossing     stage1 0.70 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 23:57:48   lighthouse             stage1 0.65 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:57:48   sandtrack              stage1 0.65 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:57:48   zengarden              stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-17 23:57:48 ROUND 32 stage 1
+2026-12-17 23:59:35   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-17 23:59:35 ROUND 32 stage 2
+2026-12-18 00:02:56   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 00:02:56   abyss                  stage1 0.57 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:02:56   cornfield_crossing     stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:02:56   lighthouse             stage1 0.62 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:02:56   sandtrack              stage1 0.57 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-18 00:02:56   zengarden              stage1 0.65 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:02:56 ROUND 33 stage 1
+2026-12-18 00:04:43   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 00:04:43 ROUND 33 stage 2
+2026-12-18 00:08:04   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 00:08:04   abyss                  stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:08:04   cornfield_crossing     stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:08:04   lighthouse             stage1 0.62 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:08:04   sandtrack              stage1 0.53 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-18 00:08:04   zengarden              stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:08:04 ROUND 34 stage 1
+2026-12-18 00:09:51   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 00:09:51 ROUND 34 stage 2
+2026-12-18 00:13:14   3000 races in 3.4 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 00:13:14   abyss                  stage1 0.53 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-18 00:13:14   cornfield_crossing     stage1 0.53 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:13:14   lighthouse             stage1 0.53 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:13:14   sandtrack              stage1 0.53 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-18 00:13:14   zengarden              stage1 0.57 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:13:14 ROUND 35 stage 1
+2026-12-18 00:15:01   1600 races in 1.8 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 00:15:01 ROUND 35 stage 2
+2026-12-18 00:18:22   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 00:18:22   abyss                  stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 00:18:22   cornfield_crossing     stage1 0.50 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:18:22   lighthouse             stage1 0.72 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:18:22   sandtrack              stage1 0.50 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 2)
+2026-12-18 00:18:22   zengarden              stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:18:22 ROUND 36 stage 1
+2026-12-18 00:20:10   1600 races in 1.8 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 00:20:10 ROUND 36 stage 2
+2026-12-18 00:23:30   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 00:23:30   abyss                  stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 00:23:30   cornfield_crossing     stage1 0.47 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:23:30   lighthouse             stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:23:30   sandtrack              stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:23:30   zengarden              stage1 0.57 -> stage2 0.577 over 300: ACCEPT  (sigma 0.030, accepted so far 3)
+2026-12-18 00:23:30 ROUND 37 stage 1
+2026-12-18 00:25:18   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 00:25:18 ROUND 37 stage 2
+2026-12-18 00:28:39   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 00:28:39   abyss                  stage1 0.60 -> stage2 0.570 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-18 00:28:39   cornfield_crossing     stage1 0.57 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:28:39   lighthouse             stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:28:39   sandtrack              stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:28:39   zengarden              stage1 0.57 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-18 00:28:39 ROUND 38 stage 1
+2026-12-18 00:30:27   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 00:30:27 ROUND 38 stage 2
+2026-12-18 00:33:48   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 00:33:48   abyss                  stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:33:48   cornfield_crossing     stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:33:48   lighthouse             stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:33:48   sandtrack              stage1 0.65 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 3)
+2026-12-18 00:33:48   zengarden              stage1 0.55 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 00:33:48 ROUND 39 stage 1
+2026-12-18 00:35:36   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 00:35:36 ROUND 39 stage 2
+2026-12-18 00:38:57   3000 races in 3.4 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 00:38:57   abyss                  stage1 0.60 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:38:57   cornfield_crossing     stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:38:57   lighthouse             stage1 0.65 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:38:57   sandtrack              stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:38:57   zengarden              stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 00:38:57 ROUND 40 stage 1
+2026-12-18 00:40:45   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 00:40:45 ROUND 40 stage 2
+2026-12-18 00:44:07   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 00:44:07   abyss                  stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:44:07   cornfield_crossing     stage1 0.60 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:44:07   lighthouse             stage1 0.60 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:44:07   sandtrack              stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:44:07   zengarden              stage1 0.55 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 00:44:07 ROUND 41 stage 1
+2026-12-18 00:45:55   1600 races in 1.8 min (5.36 cpu-s per race, 0 errors)
+2026-12-18 00:45:55 ROUND 41 stage 2
+2026-12-18 00:49:17   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 00:49:17   abyss                  stage1 0.60 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:49:17   cornfield_crossing     stage1 0.55 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:49:17   lighthouse             stage1 0.60 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:49:17   sandtrack              stage1 0.62 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:49:17   zengarden              stage1 0.50 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 00:49:17 ROUND 42 stage 1
+2026-12-18 00:51:04   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 00:51:04 ROUND 42 stage 2
+2026-12-18 00:54:25   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 00:54:25   abyss                  stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:54:25   cornfield_crossing     stage1 0.53 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:54:25   lighthouse             stage1 0.65 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:54:25   sandtrack              stage1 0.62 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:54:25   zengarden              stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 00:54:25 ROUND 43 stage 1
+2026-12-18 00:56:13   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 00:56:13 ROUND 43 stage 2
+2026-12-18 00:59:34   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 00:59:34   abyss                  stage1 0.65 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 00:59:34   cornfield_crossing     stage1 0.68 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:59:34   lighthouse             stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:59:34   sandtrack              stage1 0.55 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 00:59:34   zengarden              stage1 0.72 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-18 00:59:34 ROUND 44 stage 1
+2026-12-18 01:01:22   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 01:01:22 ROUND 44 stage 2
+2026-12-18 01:04:42   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 01:04:42   abyss                  stage1 0.47 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:04:42   cornfield_crossing     stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:04:42   lighthouse             stage1 0.62 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 3)
+2026-12-18 01:04:42   sandtrack              stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:04:42   zengarden              stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:04:42 ROUND 45 stage 1
+2026-12-18 01:06:30   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 01:06:30 ROUND 45 stage 2
+2026-12-18 01:09:52   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 01:09:52   abyss                  stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:09:52   cornfield_crossing     stage1 0.60 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:09:52   lighthouse             stage1 0.62 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:09:52   sandtrack              stage1 0.55 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:09:52   zengarden              stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:09:52 ROUND 46 stage 1
+2026-12-18 01:11:40   1600 races in 1.8 min (5.35 cpu-s per race, 0 errors)
+2026-12-18 01:11:40 ROUND 46 stage 2
+2026-12-18 01:15:02   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 01:15:02   abyss                  stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:15:02   cornfield_crossing     stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:15:02   lighthouse             stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:15:02   sandtrack              stage1 0.50 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:15:02   zengarden              stage1 0.65 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:15:02 ROUND 47 stage 1
+2026-12-18 01:16:50   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 01:16:50 ROUND 47 stage 2
+2026-12-18 01:20:11   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 01:20:11   abyss                  stage1 0.53 -> stage2 0.570 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 01:20:11   cornfield_crossing     stage1 0.78 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:20:11   lighthouse             stage1 0.60 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:20:11   sandtrack              stage1 0.62 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:20:11   zengarden              stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:20:11 ROUND 48 stage 1
+2026-12-18 01:21:59   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 01:21:59 ROUND 48 stage 2
+2026-12-18 01:25:20   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 01:25:20   abyss                  stage1 0.72 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:25:20   cornfield_crossing     stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:25:20   lighthouse             stage1 0.57 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:25:20   sandtrack              stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:25:20   zengarden              stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:25:20 ROUND 49 stage 1
+2026-12-18 01:27:08   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 01:27:08 ROUND 49 stage 2
+2026-12-18 01:30:29   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 01:30:29   abyss                  stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:30:29   cornfield_crossing     stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:30:29   lighthouse             stage1 0.53 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:30:29   sandtrack              stage1 0.60 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:30:29   zengarden              stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:30:29 ROUND 50 stage 1
+2026-12-18 01:32:17   1600 races in 1.8 min (5.35 cpu-s per race, 0 errors)
+2026-12-18 01:32:17 ROUND 50 stage 2
+2026-12-18 01:35:39   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 01:35:39   abyss                  stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:35:39   cornfield_crossing     stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:35:39   lighthouse             stage1 0.62 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:35:39   sandtrack              stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:35:39   zengarden              stage1 0.50 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:35:39 ROUND 51 stage 1
+2026-12-18 01:37:29   1600 races in 1.8 min (5.42 cpu-s per race, 0 errors)
+2026-12-18 01:37:29 ROUND 51 stage 2
+2026-12-18 01:40:50   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 01:40:50   abyss                  stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:40:50   cornfield_crossing     stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:40:50   lighthouse             stage1 0.70 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:40:50   sandtrack              stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:40:50   zengarden              stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:40:50 ROUND 52 stage 1
+2026-12-18 01:42:39   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 01:42:39 ROUND 52 stage 2
+2026-12-18 01:46:00   3000 races in 3.4 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 01:46:00   abyss                  stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:46:00   cornfield_crossing     stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:46:00   lighthouse             stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:46:00   sandtrack              stage1 0.62 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:46:00   zengarden              stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:46:00 ROUND 53 stage 1
+2026-12-18 01:47:48   1600 races in 1.8 min (5.36 cpu-s per race, 0 errors)
+2026-12-18 01:47:48 ROUND 53 stage 2
+2026-12-18 01:51:10   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 01:51:10   abyss                  stage1 0.65 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:51:10   cornfield_crossing     stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:51:10   lighthouse             stage1 0.60 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:51:10   sandtrack              stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:51:10   zengarden              stage1 0.60 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:51:10 ROUND 54 stage 1
+2026-12-18 01:52:58   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 01:52:58 ROUND 54 stage 2
+2026-12-18 01:56:18   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 01:56:18   abyss                  stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:56:18   cornfield_crossing     stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:56:18   lighthouse             stage1 0.60 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:56:18   sandtrack              stage1 0.70 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:56:18   zengarden              stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 01:56:18 ROUND 55 stage 1
+2026-12-18 01:58:07   1600 races in 1.8 min (5.37 cpu-s per race, 0 errors)
+2026-12-18 01:58:07 ROUND 55 stage 2
+2026-12-18 02:01:28   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 02:01:28   abyss                  stage1 0.53 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:01:28   cornfield_crossing     stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:01:28   lighthouse             stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:01:28   sandtrack              stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:01:28   zengarden              stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:01:28 ROUND 56 stage 1
+2026-12-18 02:03:16   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 02:03:16 ROUND 56 stage 2
+2026-12-18 02:06:36   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 02:06:36   abyss                  stage1 0.47 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:06:36   cornfield_crossing     stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:06:36   lighthouse             stage1 0.55 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:06:36   sandtrack              stage1 0.50 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:06:36   zengarden              stage1 0.62 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:06:36 ROUND 57 stage 1
+2026-12-18 02:08:24   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 02:08:24 ROUND 57 stage 2
+2026-12-18 02:11:45   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 02:11:45   abyss                  stage1 0.45 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:11:45   cornfield_crossing     stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:11:45   lighthouse             stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:11:45   sandtrack              stage1 0.62 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:11:45   zengarden              stage1 0.65 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:11:45 ROUND 58 stage 1
+2026-12-18 02:13:34   1600 races in 1.8 min (5.35 cpu-s per race, 0 errors)
+2026-12-18 02:13:34 ROUND 58 stage 2
+2026-12-18 02:16:55   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 02:16:55   abyss                  stage1 0.53 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:16:55   cornfield_crossing     stage1 0.62 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:16:55   lighthouse             stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:16:55   sandtrack              stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:16:55   zengarden              stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:16:55 ROUND 59 stage 1
+2026-12-18 02:18:43   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 02:18:43 ROUND 59 stage 2
+2026-12-18 02:22:04   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 02:22:04   abyss                  stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:22:04   cornfield_crossing     stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:22:04   lighthouse             stage1 0.62 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:22:04   sandtrack              stage1 0.60 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-18 02:22:04   zengarden              stage1 0.60 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:22:04 ROUND 60 stage 1
+2026-12-18 02:23:52   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 02:23:52 ROUND 60 stage 2
+2026-12-18 02:27:13   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 02:27:13   abyss                  stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:27:13   cornfield_crossing     stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:27:13   lighthouse             stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:27:13   sandtrack              stage1 0.57 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-18 02:27:13   zengarden              stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:27:13 ROUND 61 stage 1
+2026-12-18 02:29:01   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 02:29:01 ROUND 61 stage 2
+2026-12-18 02:32:22   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 02:32:22   abyss                  stage1 0.50 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:32:22   cornfield_crossing     stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:32:22   lighthouse             stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:32:22   sandtrack              stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:32:22   zengarden              stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:32:22 ROUND 62 stage 1
+2026-12-18 02:34:10   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 02:34:10 ROUND 62 stage 2
+2026-12-18 02:37:32   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 02:37:32   abyss                  stage1 0.45 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:37:32   cornfield_crossing     stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:37:32   lighthouse             stage1 0.60 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:37:32   sandtrack              stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:37:32   zengarden              stage1 0.60 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:37:32 ROUND 63 stage 1
+2026-12-18 02:39:19   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 02:39:19 ROUND 63 stage 2
+2026-12-18 02:42:41   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 02:42:41   abyss                  stage1 0.75 -> stage2 0.450 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:42:41   cornfield_crossing     stage1 0.60 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:42:41   lighthouse             stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:42:41   sandtrack              stage1 0.65 -> stage2 0.590 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 02:42:41   zengarden              stage1 0.65 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 02:42:41 ROUND 64 stage 1
+2026-12-18 02:44:29   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 02:44:29 ROUND 64 stage 2
+2026-12-18 02:47:49   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 02:47:49   abyss                  stage1 0.60 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:47:49   cornfield_crossing     stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:47:49   lighthouse             stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:47:49   sandtrack              stage1 0.70 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:47:49   zengarden              stage1 0.60 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 02:47:49 ROUND 65 stage 1
+2026-12-18 02:49:38   1600 races in 1.8 min (5.37 cpu-s per race, 0 errors)
+2026-12-18 02:49:38 ROUND 65 stage 2
+2026-12-18 02:52:59   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 02:52:59   abyss                  stage1 0.60 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:52:59   cornfield_crossing     stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:52:59   lighthouse             stage1 0.55 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:52:59   sandtrack              stage1 0.60 -> stage2 0.610 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 02:52:59   zengarden              stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:52:59 ROUND 66 stage 1
+2026-12-18 02:54:48   1600 races in 1.8 min (5.35 cpu-s per race, 0 errors)
+2026-12-18 02:54:48 ROUND 66 stage 2
+2026-12-18 02:58:09   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 02:58:09   abyss                  stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:58:09   cornfield_crossing     stage1 0.50 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:58:09   lighthouse             stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:58:09   sandtrack              stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 02:58:09   zengarden              stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 02:58:09 ROUND 67 stage 1
+2026-12-18 02:59:57   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 02:59:57 ROUND 67 stage 2
+2026-12-18 03:03:18   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 03:03:18   abyss                  stage1 0.50 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:03:18   cornfield_crossing     stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:03:18   lighthouse             stage1 0.65 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:03:18   sandtrack              stage1 0.53 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:03:18   zengarden              stage1 0.47 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:03:18 ROUND 68 stage 1
+2026-12-18 03:05:06   1600 races in 1.8 min (5.35 cpu-s per race, 0 errors)
+2026-12-18 03:05:06 ROUND 68 stage 2
+2026-12-18 03:08:28   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 03:08:28   abyss                  stage1 0.65 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:08:28   cornfield_crossing     stage1 0.55 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:08:28   lighthouse             stage1 0.62 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:08:28   sandtrack              stage1 0.57 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 03:08:28   zengarden              stage1 0.65 -> stage2 0.593 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 03:08:28 ROUND 69 stage 1
+2026-12-18 03:10:16   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 03:10:16 ROUND 69 stage 2
+2026-12-18 03:13:38   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 03:13:38   abyss                  stage1 0.62 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:13:38   cornfield_crossing     stage1 0.55 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:13:38   lighthouse             stage1 0.60 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-18 03:13:38   sandtrack              stage1 0.60 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:13:38   zengarden              stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:13:38 ROUND 70 stage 1
+2026-12-18 03:15:26   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 03:15:26 ROUND 70 stage 2
+2026-12-18 03:18:47   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 03:18:47   abyss                  stage1 0.68 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:18:47   cornfield_crossing     stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:18:47   lighthouse             stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:18:47   sandtrack              stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:18:47   zengarden              stage1 0.55 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:18:47 ROUND 71 stage 1
+2026-12-18 03:20:36   1600 races in 1.8 min (5.36 cpu-s per race, 0 errors)
+2026-12-18 03:20:36 ROUND 71 stage 2
+2026-12-18 03:23:57   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 03:23:57   abyss                  stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:23:57   cornfield_crossing     stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:23:57   lighthouse             stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:23:57   sandtrack              stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:23:57   zengarden              stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:23:57 ROUND 72 stage 1
+2026-12-18 03:25:46   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 03:25:46 ROUND 72 stage 2
+2026-12-18 03:29:07   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 03:29:07   abyss                  stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:29:07   cornfield_crossing     stage1 0.62 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:29:07   lighthouse             stage1 0.55 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-18 03:29:07   sandtrack              stage1 0.55 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 03:29:07   zengarden              stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:29:07 ROUND 73 stage 1
+2026-12-18 03:30:55   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 03:30:55 ROUND 73 stage 2
+2026-12-18 03:34:18   3000 races in 3.4 min (5.35 cpu-s per race, 0 errors)
+2026-12-18 03:34:18   abyss                  stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:34:18   cornfield_crossing     stage1 0.65 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:34:18   lighthouse             stage1 0.62 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 03:34:18   sandtrack              stage1 0.62 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 03:34:18   zengarden              stage1 0.62 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:34:18 ROUND 74 stage 1
+2026-12-18 03:36:06   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 03:36:06 ROUND 74 stage 2
+2026-12-18 03:39:28   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 03:39:28   abyss                  stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:39:28   cornfield_crossing     stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:39:28   lighthouse             stage1 0.57 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 03:39:28   sandtrack              stage1 0.65 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 03:39:28   zengarden              stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:39:28 ROUND 75 stage 1
+2026-12-18 03:41:16   1600 races in 1.8 min (5.36 cpu-s per race, 0 errors)
+2026-12-18 03:41:16 ROUND 75 stage 2
+2026-12-18 03:44:37   3000 races in 3.4 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 03:44:37   abyss                  stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:44:37   cornfield_crossing     stage1 0.57 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-18 03:44:37   lighthouse             stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 03:44:37   sandtrack              stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 03:44:37   zengarden              stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:44:37 ROUND 76 stage 1
+2026-12-18 03:46:25   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 03:46:25 ROUND 76 stage 2
+2026-12-18 03:49:47   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 03:49:47   abyss                  stage1 0.53 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:49:47   cornfield_crossing     stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:49:47   lighthouse             stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 03:49:47   sandtrack              stage1 0.57 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 03:49:47   zengarden              stage1 0.53 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:49:47 ROUND 77 stage 1
+2026-12-18 03:51:35   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 03:51:35 ROUND 77 stage 2
+2026-12-18 03:54:56   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 03:54:56   abyss                  stage1 0.70 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 03:54:56   cornfield_crossing     stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 03:54:56   lighthouse             stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 03:54:56   sandtrack              stage1 0.55 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 03:54:56   zengarden              stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 03:54:56 ROUND 78 stage 1
+2026-12-18 03:56:44   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 03:56:44 ROUND 78 stage 2
+2026-12-18 04:00:05   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 04:00:05   abyss                  stage1 0.60 -> stage2 0.593 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 04:00:05   cornfield_crossing     stage1 0.53 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:00:05   lighthouse             stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:00:05   sandtrack              stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 04:00:05   zengarden              stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:00:05 ROUND 79 stage 1
+2026-12-18 04:01:53   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 04:01:53 ROUND 79 stage 2
+2026-12-18 04:05:14   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 04:05:14   abyss                  stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:05:14   cornfield_crossing     stage1 0.53 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:05:14   lighthouse             stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:05:14   sandtrack              stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 04:05:14   zengarden              stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:05:15 ROUND 80 stage 1
+2026-12-18 04:07:02   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 04:07:02 ROUND 80 stage 2
+2026-12-18 04:10:24   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 04:10:24   abyss                  stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 04:10:24   cornfield_crossing     stage1 0.60 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:10:24   lighthouse             stage1 0.72 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:10:24   sandtrack              stage1 0.62 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 04:10:24   zengarden              stage1 0.60 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 04:10:24 ROUND 81 stage 1
+2026-12-18 04:12:12   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 04:12:12 ROUND 81 stage 2
+2026-12-18 04:15:33   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 04:15:33   abyss                  stage1 0.60 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 04:15:33   cornfield_crossing     stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:15:33   lighthouse             stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:15:33   sandtrack              stage1 0.57 -> stage2 0.603 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 04:15:33   zengarden              stage1 0.53 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:15:33 ROUND 82 stage 1
+2026-12-18 04:17:21   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 04:17:21 ROUND 82 stage 2
+2026-12-18 04:20:41   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 04:20:41   abyss                  stage1 0.60 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:20:41   cornfield_crossing     stage1 0.55 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:20:41   lighthouse             stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:20:41   sandtrack              stage1 0.65 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 04:20:41   zengarden              stage1 0.68 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:20:41 ROUND 83 stage 1
+2026-12-18 04:22:28   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 04:22:28 ROUND 83 stage 2
+2026-12-18 04:25:51   3000 races in 3.4 min (5.35 cpu-s per race, 0 errors)
+2026-12-18 04:25:51   abyss                  stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:25:51   cornfield_crossing     stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:25:51   lighthouse             stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:25:52   sandtrack              stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 04:25:52   zengarden              stage1 0.72 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:25:52 ROUND 84 stage 1
+2026-12-18 04:27:40   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 04:27:40 ROUND 84 stage 2
+2026-12-18 04:31:01   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 04:31:01   abyss                  stage1 0.50 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:31:01   cornfield_crossing     stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:31:01   lighthouse             stage1 0.62 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:31:01   sandtrack              stage1 0.62 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 04:31:01   zengarden              stage1 0.62 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:31:01 ROUND 85 stage 1
+2026-12-18 04:32:49   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 04:32:49 ROUND 85 stage 2
+2026-12-18 04:36:09   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 04:36:09   abyss                  stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:36:09   cornfield_crossing     stage1 0.68 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:36:09   lighthouse             stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:36:09   sandtrack              stage1 0.60 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 04:36:09   zengarden              stage1 0.57 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:36:09 ROUND 86 stage 1
+2026-12-18 04:37:57   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 04:37:57 ROUND 86 stage 2
+2026-12-18 04:41:18   3000 races in 3.4 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 04:41:18   abyss                  stage1 0.50 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:41:18   cornfield_crossing     stage1 0.50 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:41:18   lighthouse             stage1 0.50 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:41:18   sandtrack              stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 04:41:18   zengarden              stage1 0.62 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:41:18 ROUND 87 stage 1
+2026-12-18 04:43:06   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 04:43:06 ROUND 87 stage 2
+2026-12-18 04:46:27   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 04:46:27   abyss                  stage1 0.53 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 04:46:27   cornfield_crossing     stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:46:27   lighthouse             stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:46:27   sandtrack              stage1 0.68 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 04:46:27   zengarden              stage1 0.78 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:46:27 ROUND 88 stage 1
+2026-12-18 04:48:15   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 04:48:15 ROUND 88 stage 2
+2026-12-18 04:51:37   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 04:51:37   abyss                  stage1 0.57 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 04:51:37   cornfield_crossing     stage1 0.53 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:51:37   lighthouse             stage1 0.62 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:51:37   sandtrack              stage1 0.62 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 04:51:37   zengarden              stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:51:37 ROUND 89 stage 1
+2026-12-18 04:53:24   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 04:53:24 ROUND 89 stage 2
+2026-12-18 04:56:45   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 04:56:45   abyss                  stage1 0.65 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 04:56:45   cornfield_crossing     stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:56:45   lighthouse             stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 04:56:45   sandtrack              stage1 0.62 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 04:56:45   zengarden              stage1 0.60 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:56:45 ROUND 90 stage 1
+2026-12-18 04:58:33   1600 races in 1.8 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 04:58:33 ROUND 90 stage 2
+2026-12-18 05:01:54   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 05:01:54   abyss                  stage1 0.62 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 05:01:54   cornfield_crossing     stage1 0.60 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:01:54   lighthouse             stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:01:54   sandtrack              stage1 0.65 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 05:01:54   zengarden              stage1 0.55 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:01:54 ROUND 91 stage 1
+2026-12-18 05:03:41   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 05:03:41 ROUND 91 stage 2
+2026-12-18 05:07:03   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 05:07:03   abyss                  stage1 0.53 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 05:07:03   cornfield_crossing     stage1 0.45 -> stage2 0.430 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:07:03   lighthouse             stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:07:03   sandtrack              stage1 0.55 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 05:07:03   zengarden              stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 05:07:03 ROUND 92 stage 1
+2026-12-18 05:08:51   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 05:08:51 ROUND 92 stage 2
+2026-12-18 05:12:12   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 05:12:12   abyss                  stage1 0.65 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 05:12:12   cornfield_crossing     stage1 0.62 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:12:12   lighthouse             stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:12:12   sandtrack              stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 05:12:12   zengarden              stage1 0.55 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 05:12:12 ROUND 93 stage 1
+2026-12-18 05:14:00   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 05:14:00 ROUND 93 stage 2
+2026-12-18 05:17:21   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 05:17:21   abyss                  stage1 0.53 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:17:21   cornfield_crossing     stage1 0.68 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:17:21   lighthouse             stage1 0.62 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:17:21   sandtrack              stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 05:17:21   zengarden              stage1 0.62 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 05:17:21 ROUND 94 stage 1
+2026-12-18 05:19:09   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 05:19:09 ROUND 94 stage 2
+2026-12-18 05:22:30   3000 races in 3.4 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 05:22:30   abyss                  stage1 0.60 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:22:30   cornfield_crossing     stage1 0.57 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:22:30   lighthouse             stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:22:30   sandtrack              stage1 0.53 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 05:22:30   zengarden              stage1 0.57 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 05:22:30 ROUND 95 stage 1
+2026-12-18 05:24:18   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 05:24:18 ROUND 95 stage 2
+2026-12-18 05:27:40   3000 races in 3.4 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 05:27:40   abyss                  stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:27:40   cornfield_crossing     stage1 0.65 -> stage2 0.450 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:27:40   lighthouse             stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:27:40   sandtrack              stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 05:27:40   zengarden              stage1 0.68 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 05:27:40 ROUND 96 stage 1
+2026-12-18 05:29:28   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 05:29:28 ROUND 96 stage 2
+2026-12-18 05:32:48   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 05:32:48   abyss                  stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:32:48   cornfield_crossing     stage1 0.55 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-18 05:32:48   lighthouse             stage1 0.55 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:32:48   sandtrack              stage1 0.55 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 05:32:48   zengarden              stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 05:32:48 ROUND 97 stage 1
+2026-12-18 05:34:36   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 05:34:36 ROUND 97 stage 2
+2026-12-18 05:37:57   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 05:37:57   abyss                  stage1 0.60 -> stage2 0.437 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:37:57   cornfield_crossing     stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:37:57   lighthouse             stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:37:57   sandtrack              stage1 0.65 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 12)
+2026-12-18 05:37:57   zengarden              stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 05:37:57 ROUND 98 stage 1
+2026-12-18 05:39:45   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 05:39:45 ROUND 98 stage 2
+2026-12-18 05:43:06   3000 races in 3.4 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 05:43:06   abyss                  stage1 0.65 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:43:06   cornfield_crossing     stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:43:06   lighthouse             stage1 0.57 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:43:06   sandtrack              stage1 0.62 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 05:43:06   zengarden              stage1 0.53 -> stage2 0.590 over 300: ACCEPT  (sigma 0.030, accepted so far 12)
+2026-12-18 05:43:06 ROUND 99 stage 1
+2026-12-18 05:44:55   1600 races in 1.8 min (5.35 cpu-s per race, 0 errors)
+2026-12-18 05:44:55 ROUND 99 stage 2
+2026-12-18 05:48:15   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 05:48:15   abyss                  stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:48:15   cornfield_crossing     stage1 0.45 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:48:15   lighthouse             stage1 0.60 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:48:16   sandtrack              stage1 0.57 -> stage2 0.580 over 300: ACCEPT  (sigma 0.030, accepted so far 13)
+2026-12-18 05:48:16   zengarden              stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 05:48:16 ROUND 100 stage 1
+2026-12-18 05:50:03   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 05:50:03 ROUND 100 stage 2
+2026-12-18 05:53:24   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 05:53:24   abyss                  stage1 0.47 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:53:24   cornfield_crossing     stage1 0.57 -> stage2 0.570 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 05:53:24   lighthouse             stage1 0.62 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:53:24   sandtrack              stage1 0.68 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 14)
+2026-12-18 05:53:24   zengarden              stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 05:53:24 ROUND 101 stage 1
+2026-12-18 05:55:11   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 05:55:11 ROUND 101 stage 2
+2026-12-18 05:58:32   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 05:58:32   abyss                  stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:58:32   cornfield_crossing     stage1 0.50 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 05:58:32   lighthouse             stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 05:58:32   sandtrack              stage1 0.50 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 05:58:32   zengarden              stage1 0.65 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 05:58:32 ROUND 102 stage 1
+2026-12-18 06:00:20   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 06:00:20 ROUND 102 stage 2
+2026-12-18 06:03:40   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 06:03:41   abyss                  stage1 0.65 -> stage2 0.597 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 06:03:41   cornfield_crossing     stage1 0.57 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:03:41   lighthouse             stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 06:03:41   sandtrack              stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 06:03:41   zengarden              stage1 0.53 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 06:03:41 ROUND 103 stage 1
+2026-12-18 06:05:29   1600 races in 1.8 min (5.34 cpu-s per race, 0 errors)
+2026-12-18 06:05:29 ROUND 103 stage 2
+2026-12-18 06:08:49   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 06:08:49   abyss                  stage1 0.65 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 12)
+2026-12-18 06:08:49   cornfield_crossing     stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:08:49   lighthouse             stage1 0.53 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 06:08:49   sandtrack              stage1 0.62 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 06:08:49   zengarden              stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 06:08:49 ROUND 104 stage 1
+2026-12-18 06:10:37   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 06:10:37 ROUND 104 stage 2
+2026-12-18 06:13:58   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 06:13:58   abyss                  stage1 0.62 -> stage2 0.597 over 300: ACCEPT  (sigma 0.030, accepted so far 13)
+2026-12-18 06:13:58   cornfield_crossing     stage1 0.50 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:13:58   lighthouse             stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 06:13:58   sandtrack              stage1 0.50 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 06:13:58   zengarden              stage1 0.60 -> stage2 0.590 over 300: ACCEPT  (sigma 0.030, accepted so far 13)
+2026-12-18 06:13:58 ROUND 105 stage 1
+2026-12-18 06:15:46   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 06:15:46 ROUND 105 stage 2
+2026-12-18 06:19:06   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 06:19:06   abyss                  stage1 0.62 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 14)
+2026-12-18 06:19:06   cornfield_crossing     stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:19:06   lighthouse             stage1 0.57 -> stage2 0.450 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 06:19:06   sandtrack              stage1 0.55 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 06:19:06   zengarden              stage1 0.55 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 06:19:06 ROUND 106 stage 1
+2026-12-18 06:20:54   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 06:20:54 ROUND 106 stage 2
+2026-12-18 06:24:14   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 06:24:14   abyss                  stage1 0.68 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 06:24:14   cornfield_crossing     stage1 0.50 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:24:14   lighthouse             stage1 0.68 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 06:24:14   sandtrack              stage1 0.62 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 06:24:14   zengarden              stage1 0.62 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 06:24:14 ROUND 107 stage 1
+2026-12-18 06:26:02   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 06:26:02 ROUND 107 stage 2
+2026-12-18 06:29:23   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 06:29:23   abyss                  stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 06:29:23   cornfield_crossing     stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:29:23   lighthouse             stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 06:29:23   sandtrack              stage1 0.57 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 15)
+2026-12-18 06:29:23   zengarden              stage1 0.57 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 14)
+2026-12-18 06:29:23 ROUND 108 stage 1
+2026-12-18 06:31:10   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 06:31:10 ROUND 108 stage 2
+2026-12-18 06:34:30   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 06:34:30   abyss                  stage1 0.57 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 15)
+2026-12-18 06:34:30   cornfield_crossing     stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:34:30   lighthouse             stage1 0.55 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 06:34:30   sandtrack              stage1 0.72 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 06:34:30   zengarden              stage1 0.60 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 15)
+2026-12-18 06:34:30 ROUND 109 stage 1
+2026-12-18 06:36:18   1600 races in 1.8 min (5.33 cpu-s per race, 0 errors)
+2026-12-18 06:36:18 ROUND 109 stage 2
+2026-12-18 06:39:39   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 06:39:39   abyss                  stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 06:39:39   cornfield_crossing     stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:39:39   lighthouse             stage1 0.62 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 06:39:39   sandtrack              stage1 0.50 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 06:39:39   zengarden              stage1 0.55 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 16)
+2026-12-18 06:39:39 ROUND 110 stage 1
+2026-12-18 06:41:26   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 06:41:26 ROUND 110 stage 2
+2026-12-18 06:44:47   3000 races in 3.4 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 06:44:47   abyss                  stage1 0.53 -> stage2 0.437 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 06:44:47   cornfield_crossing     stage1 0.53 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:44:47   lighthouse             stage1 0.53 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 06:44:47   sandtrack              stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 06:44:47   zengarden              stage1 0.65 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 06:44:47 ROUND 111 stage 1
+2026-12-18 06:46:35   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 06:46:35 ROUND 111 stage 2
+2026-12-18 06:49:55   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 06:49:55   abyss                  stage1 0.70 -> stage2 0.577 over 300: ACCEPT  (sigma 0.030, accepted so far 16)
+2026-12-18 06:49:55   cornfield_crossing     stage1 0.50 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 06:49:55   lighthouse             stage1 0.68 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 06:49:55   sandtrack              stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 06:49:55   zengarden              stage1 0.62 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 06:49:55 ROUND 112 stage 1
+2026-12-18 06:51:42   1600 races in 1.8 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 06:51:42 ROUND 112 stage 2
+2026-12-18 06:55:03   3000 races in 3.3 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 06:55:03   abyss                  stage1 0.70 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 06:55:03   cornfield_crossing     stage1 0.50 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 06:55:03   lighthouse             stage1 0.70 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 06:55:03   sandtrack              stage1 0.70 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 06:55:03   zengarden              stage1 0.62 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 06:55:03 ROUND 113 stage 1
+2026-12-18 06:56:50   1600 races in 1.8 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 06:56:50 ROUND 113 stage 2
+2026-12-18 07:00:10   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 07:00:10   abyss                  stage1 0.53 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 17)
+2026-12-18 07:00:10   cornfield_crossing     stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 07:00:10   lighthouse             stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:00:10   sandtrack              stage1 0.62 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 07:00:10   zengarden              stage1 0.60 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 17)
+2026-12-18 07:00:10 ROUND 114 stage 1
+2026-12-18 07:01:58   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 07:01:58 ROUND 114 stage 2
+2026-12-18 07:05:18   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-18 07:05:18   abyss                  stage1 0.57 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:05:18   cornfield_crossing     stage1 0.60 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 07:05:18   lighthouse             stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:05:18   sandtrack              stage1 0.50 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 16)
+2026-12-18 07:05:18   zengarden              stage1 0.53 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:05:18 ROUND 115 stage 1
+2026-12-18 07:07:05   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 07:07:05 ROUND 115 stage 2
+2026-12-18 07:10:26   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 07:10:26   abyss                  stage1 0.60 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 18)
+2026-12-18 07:10:26   cornfield_crossing     stage1 0.62 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 07:10:26   lighthouse             stage1 0.53 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:10:26   sandtrack              stage1 0.47 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 07:10:26   zengarden              stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:10:26 ROUND 116 stage 1
+2026-12-18 07:12:13   1600 races in 1.8 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 07:12:13 ROUND 116 stage 2
+2026-12-18 07:15:34   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 07:15:34   abyss                  stage1 0.57 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 07:15:34   cornfield_crossing     stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:15:34   lighthouse             stage1 0.60 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:15:34   sandtrack              stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 07:15:34   zengarden              stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:15:34 ROUND 117 stage 1
+2026-12-18 07:17:21   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 07:17:21 ROUND 117 stage 2
+2026-12-18 07:20:42   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 07:20:42   abyss                  stage1 0.60 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 19)
+2026-12-18 07:20:42   cornfield_crossing     stage1 0.65 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:20:42   lighthouse             stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:20:42   sandtrack              stage1 0.57 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 07:20:42   zengarden              stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:20:42 ROUND 118 stage 1
+2026-12-18 07:22:29   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 07:22:30 ROUND 118 stage 2
+2026-12-18 07:25:50   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 07:25:50   abyss                  stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 07:25:50   cornfield_crossing     stage1 0.50 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 07:25:50   lighthouse             stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:25:50   sandtrack              stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 07:25:50   zengarden              stage1 0.53 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:25:50 ROUND 119 stage 1
+2026-12-18 07:27:38   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 07:27:38 ROUND 119 stage 2
+2026-12-18 07:30:58   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 07:30:58   abyss                  stage1 0.53 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 20)
+2026-12-18 07:30:58   cornfield_crossing     stage1 0.53 -> stage2 0.590 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 07:30:58   lighthouse             stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:30:58   sandtrack              stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 07:30:58   zengarden              stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:30:58 ROUND 120 stage 1
+2026-12-18 07:32:46   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 07:32:46 ROUND 120 stage 2
+2026-12-18 07:36:06   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-18 07:36:06   abyss                  stage1 0.60 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:36:06   cornfield_crossing     stage1 0.60 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:36:06   lighthouse             stage1 0.57 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:36:06   sandtrack              stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 07:36:06   zengarden              stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 07:36:06 ROUND 121 stage 1
+2026-12-18 07:37:53   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 07:37:53 ROUND 121 stage 2
+2026-12-18 07:41:13   3000 races in 3.3 min (5.24 cpu-s per race, 0 errors)
+2026-12-18 07:41:13   abyss                  stage1 0.60 -> stage2 0.427 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:41:13   cornfield_crossing     stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:41:13   lighthouse             stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:41:13   sandtrack              stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 07:41:13   zengarden              stage1 0.68 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 18)
+2026-12-18 07:41:13 ROUND 122 stage 1
+2026-12-18 07:43:00   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 07:43:00 ROUND 122 stage 2
+2026-12-18 07:46:20   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 07:46:20   abyss                  stage1 0.65 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:46:20   cornfield_crossing     stage1 0.53 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:46:20   lighthouse             stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:46:20   sandtrack              stage1 0.70 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 07:46:20   zengarden              stage1 0.62 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 07:46:20 ROUND 123 stage 1
+2026-12-18 07:48:08   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 07:48:08 ROUND 123 stage 2
+2026-12-18 07:51:27   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-18 07:51:27   abyss                  stage1 0.47 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:51:27   cornfield_crossing     stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:51:27   lighthouse             stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:51:27   sandtrack              stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 07:51:27   zengarden              stage1 0.50 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 07:51:27 ROUND 124 stage 1
+2026-12-18 07:53:15   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 07:53:15 ROUND 124 stage 2
+2026-12-18 07:56:35   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 07:56:35   abyss                  stage1 0.75 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 07:56:35   cornfield_crossing     stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 07:56:35   lighthouse             stage1 0.60 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 07:56:35   sandtrack              stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 07:56:35   zengarden              stage1 0.45 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 07:56:35 ROUND 125 stage 1
+2026-12-18 07:58:22   1600 races in 1.8 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 07:58:22 ROUND 125 stage 2
+2026-12-18 08:01:42   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-18 08:01:42   abyss                  stage1 0.68 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:01:42   cornfield_crossing     stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:01:42   lighthouse             stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 08:01:42   sandtrack              stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:01:42   zengarden              stage1 0.47 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 08:01:42 ROUND 126 stage 1
+2026-12-18 08:03:29   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 08:03:29 ROUND 126 stage 2
+2026-12-18 08:06:50   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 08:06:50   abyss                  stage1 0.65 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:06:50   cornfield_crossing     stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:06:50   lighthouse             stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 08:06:50   sandtrack              stage1 0.60 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:06:50   zengarden              stage1 0.57 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 08:06:50 ROUND 127 stage 1
+2026-12-18 08:08:37   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 08:08:37 ROUND 127 stage 2
+2026-12-18 08:11:57   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 08:11:57   abyss                  stage1 0.50 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:11:57   cornfield_crossing     stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 08:11:57   lighthouse             stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 08:11:57   sandtrack              stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:11:57   zengarden              stage1 0.65 -> stage2 0.573 over 300: ACCEPT  (sigma 0.030, accepted so far 19)
+2026-12-18 08:11:57 ROUND 128 stage 1
+2026-12-18 08:13:45   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 08:13:45 ROUND 128 stage 2
+2026-12-18 08:17:04   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-18 08:17:04   abyss                  stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:17:04   cornfield_crossing     stage1 0.68 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 08:17:04   lighthouse             stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 08:17:04   sandtrack              stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:17:04   zengarden              stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 08:17:04 ROUND 129 stage 1
+2026-12-18 08:18:52   1600 races in 1.8 min (5.32 cpu-s per race, 0 errors)
+2026-12-18 08:18:52 ROUND 129 stage 2
+2026-12-18 08:22:12   3000 races in 3.3 min (5.25 cpu-s per race, 0 errors)
+2026-12-18 08:22:12   abyss                  stage1 0.55 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:22:12   cornfield_crossing     stage1 0.60 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:22:12   lighthouse             stage1 0.72 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 08:22:12   sandtrack              stage1 0.55 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:22:12   zengarden              stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 08:22:12 ROUND 130 stage 1
+2026-12-18 08:23:59   1600 races in 1.8 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 08:23:59 ROUND 130 stage 2
+2026-12-18 08:27:18   3000 races in 3.3 min (5.25 cpu-s per race, 0 errors)
+2026-12-18 08:27:18   abyss                  stage1 0.50 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:27:18   cornfield_crossing     stage1 0.57 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:27:18   lighthouse             stage1 0.47 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 08:27:18   sandtrack              stage1 0.55 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:27:18   zengarden              stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 08:27:18 ROUND 131 stage 1
+2026-12-18 08:29:06   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 08:29:06 ROUND 131 stage 2
+2026-12-18 08:32:26   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 08:32:26   abyss                  stage1 0.47 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:32:26   cornfield_crossing     stage1 0.53 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:32:26   lighthouse             stage1 0.53 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 08:32:26   sandtrack              stage1 0.57 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:32:26   zengarden              stage1 0.62 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 08:32:26 ROUND 132 stage 1
+2026-12-18 08:34:12   1600 races in 1.8 min (5.26 cpu-s per race, 0 errors)
+2026-12-18 08:34:12 ROUND 132 stage 2
+2026-12-18 08:37:33   3000 races in 3.3 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 08:37:33   abyss                  stage1 0.55 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:37:33   cornfield_crossing     stage1 0.53 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:37:33   lighthouse             stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 08:37:33   sandtrack              stage1 0.57 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:37:33   zengarden              stage1 0.68 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 20)
+2026-12-18 08:37:33 ROUND 133 stage 1
+2026-12-18 08:39:20   1600 races in 1.8 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 08:39:20 ROUND 133 stage 2
+2026-12-18 08:42:39   3000 races in 3.3 min (5.25 cpu-s per race, 0 errors)
+2026-12-18 08:42:39   abyss                  stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:42:39   cornfield_crossing     stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:42:39   lighthouse             stage1 0.60 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 08:42:39   sandtrack              stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:42:39   zengarden              stage1 0.65 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:42:39 ROUND 134 stage 1
+2026-12-18 08:44:26   1600 races in 1.8 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 08:44:26 ROUND 134 stage 2
+2026-12-18 08:47:46   3000 races in 3.3 min (5.27 cpu-s per race, 0 errors)
+2026-12-18 08:47:46   abyss                  stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:47:46   cornfield_crossing     stage1 0.70 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:47:46   lighthouse             stage1 0.62 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-18 08:47:46   sandtrack              stage1 0.55 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:47:46   zengarden              stage1 0.65 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:47:46 ROUND 135 stage 1
+2026-12-18 08:49:33   1600 races in 1.8 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 08:49:33 ROUND 135 stage 2
+2026-12-18 08:52:53   3000 races in 3.3 min (5.25 cpu-s per race, 0 errors)
+2026-12-18 08:52:53   abyss                  stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:52:53   cornfield_crossing     stage1 0.53 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:52:53   lighthouse             stage1 0.55 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 08:52:53   sandtrack              stage1 0.62 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:52:53   zengarden              stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:52:53 ROUND 136 stage 1
+2026-12-18 08:54:40   1600 races in 1.8 min (5.29 cpu-s per race, 0 errors)
+2026-12-18 08:54:40 ROUND 136 stage 2
+2026-12-18 08:57:59   3000 races in 3.3 min (5.25 cpu-s per race, 0 errors)
+2026-12-18 08:57:59   abyss                  stage1 0.57 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:57:59   cornfield_crossing     stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 08:57:59   lighthouse             stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:57:59   sandtrack              stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 08:57:59   zengarden              stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 08:57:59 ROUND 137 stage 1
+2026-12-18 08:59:47   1600 races in 1.8 min (5.30 cpu-s per race, 0 errors)
+2026-12-18 08:59:47 ROUND 137 stage 2
+2026-12-18 09:03:06   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-18 09:03:06   abyss                  stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:03:06   cornfield_crossing     stage1 0.60 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:03:06   lighthouse             stage1 0.72 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 09:03:06   sandtrack              stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 09:03:06   zengarden              stage1 0.55 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:03:06 ROUND 138 stage 1
+2026-12-18 09:04:54   1600 races in 1.8 min (5.31 cpu-s per race, 0 errors)
+2026-12-18 09:04:54 ROUND 138 stage 2
+2026-12-18 09:08:13   3000 races in 3.3 min (5.26 cpu-s per race, 0 errors)
+2026-12-18 09:08:13   abyss                  stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:08:13   cornfield_crossing     stage1 0.55 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:08:13   lighthouse             stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 09:08:13   sandtrack              stage1 0.62 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 09:08:13   zengarden              stage1 0.60 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 21)
+2026-12-18 09:08:13 ROUND 139 stage 1
+2026-12-18 09:10:02   1600 races in 1.8 min (5.35 cpu-s per race, 0 errors)
+2026-12-18 09:10:02 ROUND 139 stage 2
+2026-12-18 09:13:21   3000 races in 3.3 min (5.24 cpu-s per race, 0 errors)
+2026-12-18 09:13:21   abyss                  stage1 0.62 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:13:21   cornfield_crossing     stage1 0.60 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:13:21   lighthouse             stage1 0.70 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 09:13:21   sandtrack              stage1 0.62 -> stage2 0.443 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 09:13:21   zengarden              stage1 0.50 -> stage2 0.603 over 300: ACCEPT  (sigma 0.030, accepted so far 22)
+2026-12-18 09:13:21 ROUND 140 stage 1
+2026-12-18 09:15:08   1600 races in 1.8 min (5.28 cpu-s per race, 0 errors)
+2026-12-18 09:15:08 ROUND 140 stage 2
+2026-12-18 09:18:27   3000 races in 3.3 min (5.23 cpu-s per race, 0 errors)
+2026-12-18 09:18:27   abyss                  stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:18:27   cornfield_crossing     stage1 0.55 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:18:27   lighthouse             stage1 0.60 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 09:18:27   sandtrack              stage1 0.53 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 17)
+2026-12-18 09:18:27   zengarden              stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 22)
+2026-12-18 09:18:27 ROUND 141 stage 1
+2026-12-18 09:20:13   1600 races in 1.8 min (5.26 cpu-s per race, 0 errors)
+2026-12-18 09:20:13 ROUND 141 stage 2
+2026-12-18 09:23:33   3000 races in 3.3 min (5.25 cpu-s per race, 0 errors)
+2026-12-18 09:23:33   abyss                  stage1 0.60 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 09:23:33   cornfield_crossing     stage1 0.62 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 09:23:33   lighthouse             stage1 0.55 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 09:23:33   sandtrack              stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 09:23:33   zengarden              stage1 0.53 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 22)
+2026-12-18 09:23:33 stop searching: round 142, 0.13 h left, next round needs ~0.08 h + final ~0.07 h
+2026-12-18 09:23:33 FINAL CHECK vs original v4m on 800 fresh races: ['abyss', 'cornfield_crossing', 'lighthouse', 'sandtrack', 'zengarden']
+2026-12-18 09:27:58   4000 races in 4.4 min (5.25 cpu-s per race, 0 errors)
+2026-12-18 09:27:58   abyss                  final settings ahead of v4m in 0.748 of 800: SWITCH
+2026-12-18 09:27:58   cornfield_crossing     final settings ahead of v4m in 0.600 of 800: SWITCH
+2026-12-18 09:27:58   lighthouse             final settings ahead of v4m in 0.519 of 800: keep v4m
+2026-12-18 09:27:58   sandtrack              final settings ahead of v4m in 0.584 of 800: SWITCH
+2026-12-18 09:27:58   zengarden              final settings ahead of v4m in 0.611 of 800: SWITCH
+2026-12-18 09:28:00 DONE: switched ['abyss', 'cornfield_crossing', 'sandtrack', 'zengarden'] -> out_A/v4t.pt, out_A/final.json

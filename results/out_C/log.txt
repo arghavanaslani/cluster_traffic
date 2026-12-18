@@ -1,0 +1,1083 @@
+2026-12-17 20:58:07 START tracks=['candela_city', 'gran_paradiso_island', 'ravenbridge_mansion', 'snowmountain'] k=8 r1=40 m=2 r2=300 rf=800 accept>=0.55 keep>=0.535 workers=75 hours=12.6
+2026-12-17 20:58:08 ROUND 0 stage 1
+2026-12-17 21:13:01 RESUME round 0 stage 1
+2026-12-17 21:13:01 ROUND 0 stage 1
+2026-12-17 21:15:19   1280 races in 2.3 min (8.09 cpu-s per race, 0 errors)
+2026-12-17 21:15:19 ROUND 0 stage 2
+2026-12-17 21:18:59   2400 races in 3.7 min (6.86 cpu-s per race, 0 errors)
+2026-12-17 21:18:59   candela_city           stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:18:59   gran_paradiso_island   stage1 0.55 -> stage2 0.573 over 300: ACCEPT  (sigma 0.100, accepted so far 1)
+2026-12-17 21:18:59   ravenbridge_mansion    stage1 0.80 -> stage2 0.733 over 300: ACCEPT  (sigma 0.100, accepted so far 1)
+2026-12-17 21:18:59   snowmountain           stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.100, accepted so far 0)
+2026-12-17 21:18:59 ROUND 1 stage 1
+2026-12-17 21:20:56   1280 races in 2.0 min (6.88 cpu-s per race, 0 errors)
+2026-12-17 21:20:56 ROUND 1 stage 2
+2026-12-17 21:24:34   2400 races in 3.6 min (6.79 cpu-s per race, 0 errors)
+2026-12-17 21:24:34   candela_city           stage1 0.68 -> stage2 0.547 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:24:34   gran_paradiso_island   stage1 0.62 -> stage2 0.583 over 300: ACCEPT  (sigma 0.100, accepted so far 2)
+2026-12-17 21:24:34   ravenbridge_mansion    stage1 0.68 -> stage2 0.463 over 300: keep  (sigma 0.100, accepted so far 1)
+2026-12-17 21:24:34   snowmountain           stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:24:34 ROUND 2 stage 1
+2026-12-17 21:26:30   1280 races in 1.9 min (6.84 cpu-s per race, 0 errors)
+2026-12-17 21:26:30 ROUND 2 stage 2
+2026-12-17 21:30:08   2400 races in 3.6 min (6.81 cpu-s per race, 0 errors)
+2026-12-17 21:30:08   candela_city           stage1 0.68 -> stage2 0.653 over 300: ACCEPT  (sigma 0.070, accepted so far 1)
+2026-12-17 21:30:08   gran_paradiso_island   stage1 0.60 -> stage2 0.533 over 300: keep  (sigma 0.100, accepted so far 2)
+2026-12-17 21:30:08   ravenbridge_mansion    stage1 0.65 -> stage2 0.467 over 300: keep  (sigma 0.070, accepted so far 1)
+2026-12-17 21:30:08   snowmountain           stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.070, accepted so far 0)
+2026-12-17 21:30:08 ROUND 3 stage 1
+2026-12-17 21:32:05   1280 races in 2.0 min (6.86 cpu-s per race, 0 errors)
+2026-12-17 21:32:05 ROUND 3 stage 2
+2026-12-17 21:35:44   2400 races in 3.6 min (6.82 cpu-s per race, 0 errors)
+2026-12-17 21:35:44   candela_city           stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.070, accepted so far 1)
+2026-12-17 21:35:44   gran_paradiso_island   stage1 0.57 -> stage2 0.567 over 300: ACCEPT  (sigma 0.100, accepted so far 3)
+2026-12-17 21:35:44   ravenbridge_mansion    stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.070, accepted so far 1)
+2026-12-17 21:35:44   snowmountain           stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:35:44 ROUND 4 stage 1
+2026-12-17 21:37:40   1280 races in 1.9 min (6.83 cpu-s per race, 0 errors)
+2026-12-17 21:37:40 ROUND 4 stage 2
+2026-12-17 21:41:17   2400 races in 3.6 min (6.79 cpu-s per race, 0 errors)
+2026-12-17 21:41:17   candela_city           stage1 0.57 -> stage2 0.590 over 300: ACCEPT  (sigma 0.070, accepted so far 2)
+2026-12-17 21:41:17   gran_paradiso_island   stage1 0.55 -> stage2 0.600 over 300: ACCEPT  (sigma 0.100, accepted so far 4)
+2026-12-17 21:41:18   ravenbridge_mansion    stage1 0.47 -> stage2 0.480 over 300: keep  (sigma 0.049, accepted so far 1)
+2026-12-17 21:41:18   snowmountain           stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.049, accepted so far 0)
+2026-12-17 21:41:18 ROUND 5 stage 1
+2026-12-17 21:43:14   1280 races in 1.9 min (6.80 cpu-s per race, 0 errors)
+2026-12-17 21:43:14 ROUND 5 stage 2
+2026-12-17 21:46:50   2400 races in 3.6 min (6.77 cpu-s per race, 0 errors)
+2026-12-17 21:46:50   candela_city           stage1 0.53 -> stage2 0.617 over 300: ACCEPT  (sigma 0.070, accepted so far 3)
+2026-12-17 21:46:50   gran_paradiso_island   stage1 0.60 -> stage2 0.483 over 300: keep  (sigma 0.100, accepted so far 4)
+2026-12-17 21:46:50   ravenbridge_mansion    stage1 0.57 -> stage2 0.550 over 300: ACCEPT  (sigma 0.049, accepted so far 2)
+2026-12-17 21:46:50   snowmountain           stage1 0.65 -> stage2 0.493 over 300: keep  (sigma 0.034, accepted so far 0)
+2026-12-17 21:46:50 ROUND 6 stage 1
+2026-12-17 21:48:47   1280 races in 1.9 min (6.85 cpu-s per race, 0 errors)
+2026-12-17 21:48:47 ROUND 6 stage 2
+2026-12-17 21:52:24   2400 races in 3.6 min (6.77 cpu-s per race, 0 errors)
+2026-12-17 21:52:24   candela_city           stage1 0.62 -> stage2 0.500 over 300: keep  (sigma 0.070, accepted so far 3)
+2026-12-17 21:52:24   gran_paradiso_island   stage1 0.47 -> stage2 0.517 over 300: keep  (sigma 0.070, accepted so far 4)
+2026-12-17 21:52:24   ravenbridge_mansion    stage1 0.50 -> stage2 0.520 over 300: keep  (sigma 0.049, accepted so far 2)
+2026-12-17 21:52:24   snowmountain           stage1 0.53 -> stage2 0.520 over 300: keep  (sigma 0.034, accepted so far 0)
+2026-12-17 21:52:24 ROUND 7 stage 1
+2026-12-17 21:54:20   1280 races in 1.9 min (6.80 cpu-s per race, 0 errors)
+2026-12-17 21:54:20 ROUND 7 stage 2
+2026-12-17 21:57:56   2400 races in 3.6 min (6.74 cpu-s per race, 0 errors)
+2026-12-17 21:57:56   candela_city           stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.049, accepted so far 3)
+2026-12-17 21:57:56   gran_paradiso_island   stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.070, accepted so far 4)
+2026-12-17 21:57:56   ravenbridge_mansion    stage1 0.55 -> stage2 0.547 over 300: keep  (sigma 0.034, accepted so far 2)
+2026-12-17 21:57:56   snowmountain           stage1 0.57 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 21:57:56 ROUND 8 stage 1
+2026-12-17 21:59:53   1280 races in 1.9 min (6.85 cpu-s per race, 0 errors)
+2026-12-17 21:59:53 ROUND 8 stage 2
+2026-12-17 22:03:30   2400 races in 3.6 min (6.79 cpu-s per race, 0 errors)
+2026-12-17 22:03:30   candela_city           stage1 0.53 -> stage2 0.507 over 300: keep  (sigma 0.049, accepted so far 3)
+2026-12-17 22:03:30   gran_paradiso_island   stage1 0.60 -> stage2 0.473 over 300: keep  (sigma 0.049, accepted so far 4)
+2026-12-17 22:03:30   ravenbridge_mansion    stage1 0.62 -> stage2 0.570 over 300: ACCEPT  (sigma 0.034, accepted so far 3)
+2026-12-17 22:03:30   snowmountain           stage1 0.53 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:03:30 ROUND 9 stage 1
+2026-12-17 22:05:26   1280 races in 1.9 min (6.79 cpu-s per race, 0 errors)
+2026-12-17 22:05:26 ROUND 9 stage 2
+2026-12-17 22:09:01   2400 races in 3.6 min (6.71 cpu-s per race, 0 errors)
+2026-12-17 22:09:01   candela_city           stage1 0.57 -> stage2 0.463 over 300: keep  (sigma 0.034, accepted so far 3)
+2026-12-17 22:09:01   gran_paradiso_island   stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.049, accepted so far 4)
+2026-12-17 22:09:01   ravenbridge_mansion    stage1 0.70 -> stage2 0.517 over 300: keep  (sigma 0.034, accepted so far 3)
+2026-12-17 22:09:01   snowmountain           stage1 0.60 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:09:01 ROUND 10 stage 1
+2026-12-17 22:10:57   1280 races in 1.9 min (6.83 cpu-s per race, 0 errors)
+2026-12-17 22:10:57 ROUND 10 stage 2
+2026-12-17 22:14:33   2400 races in 3.6 min (6.75 cpu-s per race, 0 errors)
+2026-12-17 22:14:33   candela_city           stage1 0.57 -> stage2 0.560 over 300: ACCEPT  (sigma 0.034, accepted so far 4)
+2026-12-17 22:14:33   gran_paradiso_island   stage1 0.60 -> stage2 0.483 over 300: keep  (sigma 0.034, accepted so far 4)
+2026-12-17 22:14:33   ravenbridge_mansion    stage1 0.68 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-17 22:14:33   snowmountain           stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:14:33 ROUND 11 stage 1
+2026-12-17 22:16:29   1280 races in 1.9 min (6.77 cpu-s per race, 0 errors)
+2026-12-17 22:16:29 ROUND 11 stage 2
+2026-12-17 22:20:04   2400 races in 3.6 min (6.74 cpu-s per race, 0 errors)
+2026-12-17 22:20:05   candela_city           stage1 0.62 -> stage2 0.557 over 300: ACCEPT  (sigma 0.034, accepted so far 5)
+2026-12-17 22:20:05   gran_paradiso_island   stage1 0.68 -> stage2 0.513 over 300: keep  (sigma 0.034, accepted so far 4)
+2026-12-17 22:20:05   ravenbridge_mansion    stage1 0.60 -> stage2 0.617 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-17 22:20:05   snowmountain           stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:20:05 ROUND 12 stage 1
+2026-12-17 22:22:00   1280 races in 1.9 min (6.77 cpu-s per race, 0 errors)
+2026-12-17 22:22:00 ROUND 12 stage 2
+2026-12-17 22:25:36   2400 races in 3.6 min (6.73 cpu-s per race, 0 errors)
+2026-12-17 22:25:36   candela_city           stage1 0.50 -> stage2 0.537 over 300: keep  (sigma 0.034, accepted so far 5)
+2026-12-17 22:25:36   gran_paradiso_island   stage1 0.53 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-17 22:25:36   ravenbridge_mansion    stage1 0.60 -> stage2 0.580 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-17 22:25:36   snowmountain           stage1 0.60 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:25:36 ROUND 13 stage 1
+2026-12-17 22:27:32   1280 races in 1.9 min (6.81 cpu-s per race, 0 errors)
+2026-12-17 22:27:32 ROUND 13 stage 2
+2026-12-17 22:31:08   2400 races in 3.6 min (6.76 cpu-s per race, 0 errors)
+2026-12-17 22:31:08   candela_city           stage1 0.65 -> stage2 0.583 over 300: ACCEPT  (sigma 0.034, accepted so far 6)
+2026-12-17 22:31:08   gran_paradiso_island   stage1 0.55 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-17 22:31:08   ravenbridge_mansion    stage1 0.55 -> stage2 0.623 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-17 22:31:08   snowmountain           stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:31:08 ROUND 14 stage 1
+2026-12-17 22:33:03   1280 races in 1.9 min (6.75 cpu-s per race, 0 errors)
+2026-12-17 22:33:03 ROUND 14 stage 2
+2026-12-17 22:36:40   2400 races in 3.6 min (6.78 cpu-s per race, 0 errors)
+2026-12-17 22:36:40   candela_city           stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.034, accepted so far 6)
+2026-12-17 22:36:40   gran_paradiso_island   stage1 0.68 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 22:36:40   ravenbridge_mansion    stage1 0.50 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 22:36:40   snowmountain           stage1 0.53 -> stage2 0.450 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:36:40 ROUND 15 stage 1
+2026-12-17 22:38:36   1280 races in 1.9 min (6.79 cpu-s per race, 0 errors)
+2026-12-17 22:38:36 ROUND 15 stage 2
+2026-12-17 22:42:13   2400 races in 3.6 min (6.77 cpu-s per race, 0 errors)
+2026-12-17 22:42:13   candela_city           stage1 0.65 -> stage2 0.560 over 300: ACCEPT  (sigma 0.034, accepted so far 7)
+2026-12-17 22:42:13   gran_paradiso_island   stage1 0.60 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 22:42:13   ravenbridge_mansion    stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 22:42:13   snowmountain           stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:42:13 ROUND 16 stage 1
+2026-12-17 22:44:09   1280 races in 1.9 min (6.78 cpu-s per race, 0 errors)
+2026-12-17 22:44:09 ROUND 16 stage 2
+2026-12-17 22:47:45   2400 races in 3.6 min (6.76 cpu-s per race, 0 errors)
+2026-12-17 22:47:45   candela_city           stage1 0.65 -> stage2 0.583 over 300: ACCEPT  (sigma 0.034, accepted so far 8)
+2026-12-17 22:47:45   gran_paradiso_island   stage1 0.47 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 22:47:45   ravenbridge_mansion    stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 22:47:45   snowmountain           stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:47:45 ROUND 17 stage 1
+2026-12-17 22:49:41   1280 races in 1.9 min (6.78 cpu-s per race, 0 errors)
+2026-12-17 22:49:41 ROUND 17 stage 2
+2026-12-17 22:53:17   2400 races in 3.6 min (6.75 cpu-s per race, 0 errors)
+2026-12-17 22:53:17   candela_city           stage1 0.45 -> stage2 0.490 over 300: keep  (sigma 0.034, accepted so far 8)
+2026-12-17 22:53:17   gran_paradiso_island   stage1 0.62 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 22:53:17   ravenbridge_mansion    stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 22:53:17   snowmountain           stage1 0.47 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:53:17 ROUND 18 stage 1
+2026-12-17 22:55:13   1280 races in 1.9 min (6.80 cpu-s per race, 0 errors)
+2026-12-17 22:55:13 ROUND 18 stage 2
+2026-12-17 22:58:49   2400 races in 3.6 min (6.75 cpu-s per race, 0 errors)
+2026-12-17 22:58:49   candela_city           stage1 0.50 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-17 22:58:49   gran_paradiso_island   stage1 0.50 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 22:58:49   ravenbridge_mansion    stage1 0.65 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 22:58:49   snowmountain           stage1 0.70 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 22:58:49 ROUND 19 stage 1
+2026-12-17 23:00:45   1280 races in 1.9 min (6.79 cpu-s per race, 0 errors)
+2026-12-17 23:00:45 ROUND 19 stage 2
+2026-12-17 23:04:21   2400 races in 3.6 min (6.76 cpu-s per race, 0 errors)
+2026-12-17 23:04:21   candela_city           stage1 0.53 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-17 23:04:21   gran_paradiso_island   stage1 0.55 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 5)
+2026-12-17 23:04:21   ravenbridge_mansion    stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 23:04:21   snowmountain           stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 0)
+2026-12-17 23:04:21 ROUND 20 stage 1
+2026-12-17 23:06:18   1280 races in 1.9 min (6.84 cpu-s per race, 0 errors)
+2026-12-17 23:06:18 ROUND 20 stage 2
+2026-12-17 23:09:55   2400 races in 3.6 min (6.76 cpu-s per race, 0 errors)
+2026-12-17 23:09:55   candela_city           stage1 0.47 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:09:55   gran_paradiso_island   stage1 0.60 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-17 23:09:55   ravenbridge_mansion    stage1 0.55 -> stage2 0.603 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-17 23:09:55   snowmountain           stage1 0.60 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 1)
+2026-12-17 23:09:55 ROUND 21 stage 1
+2026-12-17 23:11:51   1280 races in 1.9 min (6.84 cpu-s per race, 0 errors)
+2026-12-17 23:11:51 ROUND 21 stage 2
+2026-12-17 23:15:28   2400 races in 3.6 min (6.75 cpu-s per race, 0 errors)
+2026-12-17 23:15:28   candela_city           stage1 0.60 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:15:28   gran_paradiso_island   stage1 0.50 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 23:15:28   ravenbridge_mansion    stage1 0.42 -> stage2 0.573 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-17 23:15:28   snowmountain           stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:15:28 ROUND 22 stage 1
+2026-12-17 23:17:24   1280 races in 1.9 min (6.80 cpu-s per race, 0 errors)
+2026-12-17 23:17:24 ROUND 22 stage 2
+2026-12-17 23:21:00   2400 races in 3.6 min (6.75 cpu-s per race, 0 errors)
+2026-12-17 23:21:00   candela_city           stage1 0.50 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:21:00   gran_paradiso_island   stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 23:21:00   ravenbridge_mansion    stage1 0.50 -> stage2 0.583 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-17 23:21:00   snowmountain           stage1 0.65 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:21:00 ROUND 23 stage 1
+2026-12-17 23:22:56   1280 races in 1.9 min (6.80 cpu-s per race, 0 errors)
+2026-12-17 23:22:56 ROUND 23 stage 2
+2026-12-17 23:26:32   2400 races in 3.6 min (6.75 cpu-s per race, 0 errors)
+2026-12-17 23:26:32   candela_city           stage1 0.57 -> stage2 0.430 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:26:32   gran_paradiso_island   stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 23:26:32   ravenbridge_mansion    stage1 0.62 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:26:32   snowmountain           stage1 0.50 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:26:32 ROUND 24 stage 1
+2026-12-17 23:28:29   1280 races in 1.9 min (6.84 cpu-s per race, 0 errors)
+2026-12-17 23:28:29 ROUND 24 stage 2
+2026-12-17 23:32:05   2400 races in 3.6 min (6.75 cpu-s per race, 0 errors)
+2026-12-17 23:32:05   candela_city           stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:32:05   gran_paradiso_island   stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 23:32:05   ravenbridge_mansion    stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:32:05   snowmountain           stage1 0.53 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:32:05 ROUND 25 stage 1
+2026-12-17 23:34:00   1280 races in 1.9 min (6.79 cpu-s per race, 0 errors)
+2026-12-17 23:34:00 ROUND 25 stage 2
+2026-12-17 23:37:37   2400 races in 3.6 min (6.76 cpu-s per race, 0 errors)
+2026-12-17 23:37:37   candela_city           stage1 0.55 -> stage2 0.443 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:37:37   gran_paradiso_island   stage1 0.65 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 23:37:37   ravenbridge_mansion    stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:37:37   snowmountain           stage1 0.53 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:37:37 ROUND 26 stage 1
+2026-12-17 23:39:33   1280 races in 1.9 min (6.80 cpu-s per race, 0 errors)
+2026-12-17 23:39:33 ROUND 26 stage 2
+2026-12-17 23:43:09   2400 races in 3.6 min (6.73 cpu-s per race, 0 errors)
+2026-12-17 23:43:09   candela_city           stage1 0.62 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:43:09   gran_paradiso_island   stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 23:43:09   ravenbridge_mansion    stage1 0.68 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:43:09   snowmountain           stage1 0.60 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:43:09 ROUND 27 stage 1
+2026-12-17 23:45:05   1280 races in 1.9 min (6.80 cpu-s per race, 0 errors)
+2026-12-17 23:45:05 ROUND 27 stage 2
+2026-12-17 23:48:40   2400 races in 3.6 min (6.74 cpu-s per race, 0 errors)
+2026-12-17 23:48:40   candela_city           stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:48:40   gran_paradiso_island   stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 23:48:40   ravenbridge_mansion    stage1 0.65 -> stage2 0.627 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-17 23:48:40   snowmountain           stage1 0.70 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:48:40 ROUND 28 stage 1
+2026-12-17 23:50:36   1280 races in 1.9 min (6.79 cpu-s per race, 0 errors)
+2026-12-17 23:50:36 ROUND 28 stage 2
+2026-12-17 23:54:12   2400 races in 3.6 min (6.74 cpu-s per race, 0 errors)
+2026-12-17 23:54:12   candela_city           stage1 0.55 -> stage2 0.433 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:54:12   gran_paradiso_island   stage1 0.53 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 23:54:12   ravenbridge_mansion    stage1 0.68 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-17 23:54:12   snowmountain           stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 1)
+2026-12-17 23:54:12 ROUND 29 stage 1
+2026-12-17 23:56:07   1280 races in 1.9 min (6.76 cpu-s per race, 0 errors)
+2026-12-17 23:56:07 ROUND 29 stage 2
+2026-12-17 23:59:42   2400 races in 3.6 min (6.72 cpu-s per race, 0 errors)
+2026-12-17 23:59:42   candela_city           stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-17 23:59:42   gran_paradiso_island   stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-17 23:59:42   ravenbridge_mansion    stage1 0.65 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-17 23:59:42   snowmountain           stage1 0.53 -> stage2 0.573 over 300: ACCEPT  (sigma 0.030, accepted so far 2)
+2026-12-17 23:59:42 ROUND 30 stage 1
+2026-12-18 00:01:38   1280 races in 1.9 min (6.78 cpu-s per race, 0 errors)
+2026-12-18 00:01:38 ROUND 30 stage 2
+2026-12-18 00:05:13   2400 races in 3.6 min (6.71 cpu-s per race, 0 errors)
+2026-12-18 00:05:13   candela_city           stage1 0.45 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 00:05:13   gran_paradiso_island   stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:05:13   ravenbridge_mansion    stage1 0.53 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 00:05:13   snowmountain           stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:05:13 ROUND 31 stage 1
+2026-12-18 00:07:08   1280 races in 1.9 min (6.74 cpu-s per race, 0 errors)
+2026-12-18 00:07:08 ROUND 31 stage 2
+2026-12-18 00:10:43   2400 races in 3.6 min (6.72 cpu-s per race, 0 errors)
+2026-12-18 00:10:43   candela_city           stage1 0.47 -> stage2 0.450 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 00:10:43   gran_paradiso_island   stage1 0.57 -> stage2 0.433 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:10:43   ravenbridge_mansion    stage1 0.62 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 00:10:43   snowmountain           stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:10:43 ROUND 32 stage 1
+2026-12-18 00:12:39   1280 races in 1.9 min (6.78 cpu-s per race, 0 errors)
+2026-12-18 00:12:39 ROUND 32 stage 2
+2026-12-18 00:16:14   2400 races in 3.6 min (6.72 cpu-s per race, 0 errors)
+2026-12-18 00:16:14   candela_city           stage1 0.47 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 00:16:14   gran_paradiso_island   stage1 0.62 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:16:14   ravenbridge_mansion    stage1 0.60 -> stage2 0.577 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 00:16:14   snowmountain           stage1 0.55 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:16:14 ROUND 33 stage 1
+2026-12-18 00:18:09   1280 races in 1.9 min (6.76 cpu-s per race, 0 errors)
+2026-12-18 00:18:09 ROUND 33 stage 2
+2026-12-18 00:21:44   2400 races in 3.6 min (6.70 cpu-s per race, 0 errors)
+2026-12-18 00:21:44   candela_city           stage1 0.50 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 00:21:44   gran_paradiso_island   stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:21:44   ravenbridge_mansion    stage1 0.62 -> stage2 0.597 over 300: ACCEPT  (sigma 0.030, accepted so far 12)
+2026-12-18 00:21:44   snowmountain           stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:21:44 ROUND 34 stage 1
+2026-12-18 00:23:40   1280 races in 1.9 min (6.78 cpu-s per race, 0 errors)
+2026-12-18 00:23:40 ROUND 34 stage 2
+2026-12-18 00:27:15   2400 races in 3.6 min (6.72 cpu-s per race, 0 errors)
+2026-12-18 00:27:15   candela_city           stage1 0.60 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 00:27:15   gran_paradiso_island   stage1 0.60 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:27:15   ravenbridge_mansion    stage1 0.57 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 00:27:15   snowmountain           stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:27:15 ROUND 35 stage 1
+2026-12-18 00:29:10   1280 races in 1.9 min (6.76 cpu-s per race, 0 errors)
+2026-12-18 00:29:10 ROUND 35 stage 2
+2026-12-18 00:32:45   2400 races in 3.6 min (6.72 cpu-s per race, 0 errors)
+2026-12-18 00:32:45   candela_city           stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 00:32:45   gran_paradiso_island   stage1 0.62 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:32:45   ravenbridge_mansion    stage1 0.57 -> stage2 0.610 over 300: ACCEPT  (sigma 0.030, accepted so far 13)
+2026-12-18 00:32:45   snowmountain           stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:32:45 ROUND 36 stage 1
+2026-12-18 00:34:41   1280 races in 1.9 min (6.77 cpu-s per race, 0 errors)
+2026-12-18 00:34:41 ROUND 36 stage 2
+2026-12-18 00:38:16   2400 races in 3.6 min (6.73 cpu-s per race, 0 errors)
+2026-12-18 00:38:16   candela_city           stage1 0.50 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 00:38:16   gran_paradiso_island   stage1 0.53 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:38:16   ravenbridge_mansion    stage1 0.57 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 14)
+2026-12-18 00:38:16   snowmountain           stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:38:16 ROUND 37 stage 1
+2026-12-18 00:40:12   1280 races in 1.9 min (6.77 cpu-s per race, 0 errors)
+2026-12-18 00:40:12 ROUND 37 stage 2
+2026-12-18 00:43:47   2400 races in 3.6 min (6.72 cpu-s per race, 0 errors)
+2026-12-18 00:43:47   candela_city           stage1 0.42 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 00:43:47   gran_paradiso_island   stage1 0.70 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:43:47   ravenbridge_mansion    stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 00:43:47   snowmountain           stage1 0.55 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:43:47 ROUND 38 stage 1
+2026-12-18 00:45:43   1280 races in 1.9 min (6.78 cpu-s per race, 0 errors)
+2026-12-18 00:45:43 ROUND 38 stage 2
+2026-12-18 00:49:18   2400 races in 3.6 min (6.74 cpu-s per race, 0 errors)
+2026-12-18 00:49:18   candela_city           stage1 0.57 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 00:49:18   gran_paradiso_island   stage1 0.55 -> stage2 0.410 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:49:18   ravenbridge_mansion    stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 00:49:18   snowmountain           stage1 0.62 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:49:18 ROUND 39 stage 1
+2026-12-18 00:51:14   1280 races in 1.9 min (6.76 cpu-s per race, 0 errors)
+2026-12-18 00:51:14 ROUND 39 stage 2
+2026-12-18 00:54:49   2400 races in 3.6 min (6.74 cpu-s per race, 0 errors)
+2026-12-18 00:54:49   candela_city           stage1 0.70 -> stage2 0.583 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 00:54:49   gran_paradiso_island   stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 00:54:49   ravenbridge_mansion    stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 14)
+2026-12-18 00:54:49   snowmountain           stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 00:54:49 ROUND 40 stage 1
+2026-12-18 00:56:44   1280 races in 1.9 min (6.71 cpu-s per race, 0 errors)
+2026-12-18 00:56:44 ROUND 40 stage 2
+2026-12-18 01:00:14   2400 races in 3.5 min (6.56 cpu-s per race, 0 errors)
+2026-12-18 01:00:14   candela_city           stage1 0.55 -> stage2 0.597 over 300: ACCEPT  (sigma 0.030, accepted so far 12)
+2026-12-18 01:00:14   gran_paradiso_island   stage1 0.60 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 01:00:14   ravenbridge_mansion    stage1 0.57 -> stage2 0.590 over 300: ACCEPT  (sigma 0.030, accepted so far 15)
+2026-12-18 01:00:14   snowmountain           stage1 0.62 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 01:00:14 ROUND 41 stage 1
+2026-12-18 01:02:08   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 01:02:08 ROUND 41 stage 2
+2026-12-18 01:05:40   2400 races in 3.5 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 01:05:40   candela_city           stage1 0.60 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:05:40   gran_paradiso_island   stage1 0.68 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 7)
+2026-12-18 01:05:40   ravenbridge_mansion    stage1 0.53 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 01:05:40   snowmountain           stage1 0.55 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 01:05:40 ROUND 42 stage 1
+2026-12-18 01:07:34   1280 races in 1.9 min (6.68 cpu-s per race, 0 errors)
+2026-12-18 01:07:34 ROUND 42 stage 2
+2026-12-18 01:11:05   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 01:11:05   candela_city           stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:11:05   gran_paradiso_island   stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:11:06   ravenbridge_mansion    stage1 0.53 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 01:11:06   snowmountain           stage1 0.53 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 2)
+2026-12-18 01:11:06 ROUND 43 stage 1
+2026-12-18 01:12:59   1280 races in 1.9 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 01:12:59 ROUND 43 stage 2
+2026-12-18 01:16:29   2400 races in 3.5 min (6.59 cpu-s per race, 0 errors)
+2026-12-18 01:16:29   candela_city           stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:16:29   gran_paradiso_island   stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:16:29   ravenbridge_mansion    stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 01:16:29   snowmountain           stage1 0.62 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 3)
+2026-12-18 01:16:29 ROUND 44 stage 1
+2026-12-18 01:18:23   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 01:18:23 ROUND 44 stage 2
+2026-12-18 01:21:55   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 01:21:55   candela_city           stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:21:55   gran_paradiso_island   stage1 0.50 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:21:55   ravenbridge_mansion    stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 01:21:55   snowmountain           stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:21:55 ROUND 45 stage 1
+2026-12-18 01:23:49   1280 races in 1.9 min (6.70 cpu-s per race, 0 errors)
+2026-12-18 01:23:49 ROUND 45 stage 2
+2026-12-18 01:27:22   2400 races in 3.6 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 01:27:22   candela_city           stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:27:22   gran_paradiso_island   stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:27:22   ravenbridge_mansion    stage1 0.68 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 01:27:22   snowmountain           stage1 0.60 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:27:22 ROUND 46 stage 1
+2026-12-18 01:29:17   1280 races in 1.9 min (6.72 cpu-s per race, 0 errors)
+2026-12-18 01:29:17 ROUND 46 stage 2
+2026-12-18 01:32:51   2400 races in 3.6 min (6.68 cpu-s per race, 0 errors)
+2026-12-18 01:32:51   candela_city           stage1 0.68 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:32:51   gran_paradiso_island   stage1 0.50 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:32:51   ravenbridge_mansion    stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 01:32:51   snowmountain           stage1 0.55 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:32:51 ROUND 47 stage 1
+2026-12-18 01:34:45   1280 races in 1.9 min (6.69 cpu-s per race, 0 errors)
+2026-12-18 01:34:45 ROUND 47 stage 2
+2026-12-18 01:38:17   2400 races in 3.5 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 01:38:17   candela_city           stage1 0.55 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:38:17   gran_paradiso_island   stage1 0.50 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:38:17   ravenbridge_mansion    stage1 0.55 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 01:38:17   snowmountain           stage1 0.57 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:38:17 ROUND 48 stage 1
+2026-12-18 01:40:11   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 01:40:11 ROUND 48 stage 2
+2026-12-18 01:43:45   2400 races in 3.6 min (6.70 cpu-s per race, 0 errors)
+2026-12-18 01:43:45   candela_city           stage1 0.57 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:43:45   gran_paradiso_island   stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:43:45   ravenbridge_mansion    stage1 0.50 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 01:43:45   snowmountain           stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:43:45 ROUND 49 stage 1
+2026-12-18 01:45:41   1280 races in 1.9 min (6.79 cpu-s per race, 0 errors)
+2026-12-18 01:45:41 ROUND 49 stage 2
+2026-12-18 01:49:17   2400 races in 3.6 min (6.73 cpu-s per race, 0 errors)
+2026-12-18 01:49:17   candela_city           stage1 0.50 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:49:17   gran_paradiso_island   stage1 0.55 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:49:17   ravenbridge_mansion    stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 01:49:17   snowmountain           stage1 0.68 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:49:17 ROUND 50 stage 1
+2026-12-18 01:51:12   1280 races in 1.9 min (6.73 cpu-s per race, 0 errors)
+2026-12-18 01:51:12 ROUND 50 stage 2
+2026-12-18 01:54:44   2400 races in 3.5 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 01:54:44   candela_city           stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 01:54:44   gran_paradiso_island   stage1 0.70 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 7)
+2026-12-18 01:54:44   ravenbridge_mansion    stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 01:54:44   snowmountain           stage1 0.65 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 01:54:44 ROUND 51 stage 1
+2026-12-18 01:56:38   1280 races in 1.9 min (6.69 cpu-s per race, 0 errors)
+2026-12-18 01:56:38 ROUND 51 stage 2
+2026-12-18 02:00:12   2400 races in 3.6 min (6.68 cpu-s per race, 0 errors)
+2026-12-18 02:00:12   candela_city           stage1 0.47 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:00:12   gran_paradiso_island   stage1 0.55 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 8)
+2026-12-18 02:00:12   ravenbridge_mansion    stage1 0.75 -> stage2 0.597 over 300: ACCEPT  (sigma 0.030, accepted so far 16)
+2026-12-18 02:00:12   snowmountain           stage1 0.47 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:00:12 ROUND 52 stage 1
+2026-12-18 02:02:07   1280 races in 1.9 min (6.76 cpu-s per race, 0 errors)
+2026-12-18 02:02:07 ROUND 52 stage 2
+2026-12-18 02:05:42   2400 races in 3.6 min (6.71 cpu-s per race, 0 errors)
+2026-12-18 02:05:42   candela_city           stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:05:42   gran_paradiso_island   stage1 0.53 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 02:05:42   ravenbridge_mansion    stage1 0.70 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 16)
+2026-12-18 02:05:42   snowmountain           stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:05:42 ROUND 53 stage 1
+2026-12-18 02:07:37   1280 races in 1.9 min (6.75 cpu-s per race, 0 errors)
+2026-12-18 02:07:37 ROUND 53 stage 2
+2026-12-18 02:11:10   2400 races in 3.5 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 02:11:10   candela_city           stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:11:10   gran_paradiso_island   stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 02:11:10   ravenbridge_mansion    stage1 0.62 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 17)
+2026-12-18 02:11:10   snowmountain           stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:11:10 ROUND 54 stage 1
+2026-12-18 02:13:05   1280 races in 1.9 min (6.77 cpu-s per race, 0 errors)
+2026-12-18 02:13:05 ROUND 54 stage 2
+2026-12-18 02:16:40   2400 races in 3.6 min (6.72 cpu-s per race, 0 errors)
+2026-12-18 02:16:40   candela_city           stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 02:16:40   gran_paradiso_island   stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 02:16:40   ravenbridge_mansion    stage1 0.55 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 02:16:40   snowmountain           stage1 0.68 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:16:40 ROUND 55 stage 1
+2026-12-18 02:18:35   1280 races in 1.9 min (6.71 cpu-s per race, 0 errors)
+2026-12-18 02:18:35 ROUND 55 stage 2
+2026-12-18 02:22:07   2400 races in 3.5 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 02:22:07   candela_city           stage1 0.60 -> stage2 0.577 over 300: ACCEPT  (sigma 0.030, accepted so far 13)
+2026-12-18 02:22:07   gran_paradiso_island   stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 02:22:07   ravenbridge_mansion    stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 02:22:07   snowmountain           stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:22:07 ROUND 56 stage 1
+2026-12-18 02:24:00   1280 races in 1.9 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 02:24:00 ROUND 56 stage 2
+2026-12-18 02:27:31   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 02:27:31   candela_city           stage1 0.57 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 14)
+2026-12-18 02:27:31   gran_paradiso_island   stage1 0.53 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 02:27:31   ravenbridge_mansion    stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 02:27:31   snowmountain           stage1 0.60 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:27:31 ROUND 57 stage 1
+2026-12-18 02:29:25   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 02:29:25 ROUND 57 stage 2
+2026-12-18 02:32:55   2400 races in 3.5 min (6.57 cpu-s per race, 0 errors)
+2026-12-18 02:32:55   candela_city           stage1 0.65 -> stage2 0.580 over 300: ACCEPT  (sigma 0.030, accepted so far 15)
+2026-12-18 02:32:55   gran_paradiso_island   stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 02:32:55   ravenbridge_mansion    stage1 0.50 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 02:32:55   snowmountain           stage1 0.62 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:32:55 ROUND 58 stage 1
+2026-12-18 02:34:49   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 02:34:49 ROUND 58 stage 2
+2026-12-18 02:38:20   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 02:38:20   candela_city           stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 15)
+2026-12-18 02:38:20   gran_paradiso_island   stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 02:38:20   ravenbridge_mansion    stage1 0.53 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 02:38:20   snowmountain           stage1 0.53 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:38:20 ROUND 59 stage 1
+2026-12-18 02:40:14   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 02:40:14 ROUND 59 stage 2
+2026-12-18 02:43:45   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 02:43:45   candela_city           stage1 0.50 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 16)
+2026-12-18 02:43:45   gran_paradiso_island   stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 02:43:45   ravenbridge_mansion    stage1 0.50 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 17)
+2026-12-18 02:43:45   snowmountain           stage1 0.68 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:43:45 ROUND 60 stage 1
+2026-12-18 02:45:38   1280 races in 1.9 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 02:45:38 ROUND 60 stage 2
+2026-12-18 02:49:10   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 02:49:10   candela_city           stage1 0.57 -> stage2 0.590 over 300: ACCEPT  (sigma 0.030, accepted so far 17)
+2026-12-18 02:49:10   gran_paradiso_island   stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 02:49:10   ravenbridge_mansion    stage1 0.68 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 18)
+2026-12-18 02:49:10   snowmountain           stage1 0.65 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:49:10 ROUND 61 stage 1
+2026-12-18 02:51:03   1280 races in 1.9 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 02:51:03 ROUND 61 stage 2
+2026-12-18 02:54:34   2400 races in 3.5 min (6.59 cpu-s per race, 0 errors)
+2026-12-18 02:54:34   candela_city           stage1 0.62 -> stage2 0.610 over 300: ACCEPT  (sigma 0.030, accepted so far 18)
+2026-12-18 02:54:34   gran_paradiso_island   stage1 0.55 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 02:54:34   ravenbridge_mansion    stage1 0.55 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 02:54:34   snowmountain           stage1 0.65 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:54:34 ROUND 62 stage 1
+2026-12-18 02:56:27   1280 races in 1.9 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 02:56:27 ROUND 62 stage 2
+2026-12-18 02:59:58   2400 races in 3.5 min (6.58 cpu-s per race, 0 errors)
+2026-12-18 02:59:58   candela_city           stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 02:59:58   gran_paradiso_island   stage1 0.62 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 02:59:58   ravenbridge_mansion    stage1 0.62 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 02:59:58   snowmountain           stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 02:59:58 ROUND 63 stage 1
+2026-12-18 03:01:51   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 03:01:51 ROUND 63 stage 2
+2026-12-18 03:05:22   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 03:05:22   candela_city           stage1 0.47 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 19)
+2026-12-18 03:05:22   gran_paradiso_island   stage1 0.62 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:05:22   ravenbridge_mansion    stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 03:05:22   snowmountain           stage1 0.57 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:05:22 ROUND 64 stage 1
+2026-12-18 03:07:16   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 03:07:16 ROUND 64 stage 2
+2026-12-18 03:10:47   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 03:10:47   candela_city           stage1 0.62 -> stage2 0.450 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 03:10:47   gran_paradiso_island   stage1 0.57 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:10:47   ravenbridge_mansion    stage1 0.57 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 03:10:47   snowmountain           stage1 0.62 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:10:47 ROUND 65 stage 1
+2026-12-18 03:12:40   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 03:12:40 ROUND 65 stage 2
+2026-12-18 03:16:11   2400 races in 3.5 min (6.57 cpu-s per race, 0 errors)
+2026-12-18 03:16:11   candela_city           stage1 0.53 -> stage2 0.397 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 03:16:11   gran_paradiso_island   stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:16:11   ravenbridge_mansion    stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 03:16:11   snowmountain           stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:16:11 ROUND 66 stage 1
+2026-12-18 03:18:04   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 03:18:04 ROUND 66 stage 2
+2026-12-18 03:21:35   2400 races in 3.5 min (6.58 cpu-s per race, 0 errors)
+2026-12-18 03:21:35   candela_city           stage1 0.45 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 03:21:35   gran_paradiso_island   stage1 0.47 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:21:35   ravenbridge_mansion    stage1 0.62 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 03:21:35   snowmountain           stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:21:35 ROUND 67 stage 1
+2026-12-18 03:23:28   1280 races in 1.9 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 03:23:28 ROUND 67 stage 2
+2026-12-18 03:27:00   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 03:27:00   candela_city           stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 03:27:00   gran_paradiso_island   stage1 0.53 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:27:00   ravenbridge_mansion    stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 03:27:00   snowmountain           stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:27:00 ROUND 68 stage 1
+2026-12-18 03:28:54   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 03:28:54 ROUND 68 stage 2
+2026-12-18 03:32:25   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 03:32:25   candela_city           stage1 0.62 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 19)
+2026-12-18 03:32:25   gran_paradiso_island   stage1 0.57 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:32:25   ravenbridge_mansion    stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 18)
+2026-12-18 03:32:25   snowmountain           stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:32:25 ROUND 69 stage 1
+2026-12-18 03:34:18   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 03:34:18 ROUND 69 stage 2
+2026-12-18 03:37:50   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 03:37:50   candela_city           stage1 0.47 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 20)
+2026-12-18 03:37:50   gran_paradiso_island   stage1 0.50 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:37:50   ravenbridge_mansion    stage1 0.53 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 19)
+2026-12-18 03:37:50   snowmountain           stage1 0.55 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:37:50 ROUND 70 stage 1
+2026-12-18 03:39:43   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 03:39:43 ROUND 70 stage 2
+2026-12-18 03:43:14   2400 races in 3.5 min (6.59 cpu-s per race, 0 errors)
+2026-12-18 03:43:14   candela_city           stage1 0.62 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 03:43:14   gran_paradiso_island   stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:43:14   ravenbridge_mansion    stage1 0.60 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 20)
+2026-12-18 03:43:14   snowmountain           stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:43:14 ROUND 71 stage 1
+2026-12-18 03:45:08   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 03:45:08 ROUND 71 stage 2
+2026-12-18 03:48:39   2400 races in 3.5 min (6.59 cpu-s per race, 0 errors)
+2026-12-18 03:48:39   candela_city           stage1 0.65 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 21)
+2026-12-18 03:48:39   gran_paradiso_island   stage1 0.55 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:48:39   ravenbridge_mansion    stage1 0.60 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 03:48:39   snowmountain           stage1 0.72 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:48:39 ROUND 72 stage 1
+2026-12-18 03:50:33   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 03:50:33 ROUND 72 stage 2
+2026-12-18 03:54:04   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 03:54:04   candela_city           stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 21)
+2026-12-18 03:54:04   gran_paradiso_island   stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:54:04   ravenbridge_mansion    stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 03:54:04   snowmountain           stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:54:04 ROUND 73 stage 1
+2026-12-18 03:55:58   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 03:55:58 ROUND 73 stage 2
+2026-12-18 03:59:29   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 03:59:29   candela_city           stage1 0.60 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 21)
+2026-12-18 03:59:29   gran_paradiso_island   stage1 0.62 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 03:59:29   ravenbridge_mansion    stage1 0.57 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 03:59:29   snowmountain           stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 03:59:29 ROUND 74 stage 1
+2026-12-18 04:01:22   1280 races in 1.9 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 04:01:22 ROUND 74 stage 2
+2026-12-18 04:04:54   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 04:04:54   candela_city           stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 21)
+2026-12-18 04:04:54   gran_paradiso_island   stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:04:54   ravenbridge_mansion    stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 04:04:54   snowmountain           stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 04:04:54 ROUND 75 stage 1
+2026-12-18 04:06:48   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 04:06:48 ROUND 75 stage 2
+2026-12-18 04:10:20   2400 races in 3.5 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 04:10:20   candela_city           stage1 0.72 -> stage2 0.577 over 300: ACCEPT  (sigma 0.030, accepted so far 22)
+2026-12-18 04:10:20   gran_paradiso_island   stage1 0.62 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:10:20   ravenbridge_mansion    stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 04:10:20   snowmountain           stage1 0.47 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 3)
+2026-12-18 04:10:20 ROUND 76 stage 1
+2026-12-18 04:12:14   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 04:12:14 ROUND 76 stage 2
+2026-12-18 04:15:46   2400 races in 3.5 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 04:15:46   candela_city           stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 22)
+2026-12-18 04:15:46   gran_paradiso_island   stage1 0.62 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:15:46   ravenbridge_mansion    stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 04:15:46   snowmountain           stage1 0.55 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 4)
+2026-12-18 04:15:46 ROUND 77 stage 1
+2026-12-18 04:17:39   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 04:17:40 ROUND 77 stage 2
+2026-12-18 04:21:12   2400 races in 3.5 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 04:21:12   candela_city           stage1 0.53 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 22)
+2026-12-18 04:21:12   gran_paradiso_island   stage1 0.50 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:21:12   ravenbridge_mansion    stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 04:21:12   snowmountain           stage1 0.60 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:21:12 ROUND 78 stage 1
+2026-12-18 04:23:05   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 04:23:05 ROUND 78 stage 2
+2026-12-18 04:26:36   2400 races in 3.5 min (6.59 cpu-s per race, 0 errors)
+2026-12-18 04:26:36   candela_city           stage1 0.62 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 22)
+2026-12-18 04:26:36   gran_paradiso_island   stage1 0.53 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:26:36   ravenbridge_mansion    stage1 0.62 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 04:26:36   snowmountain           stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:26:36 ROUND 79 stage 1
+2026-12-18 04:28:29   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 04:28:29 ROUND 79 stage 2
+2026-12-18 04:32:01   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 04:32:01   candela_city           stage1 0.60 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 22)
+2026-12-18 04:32:01   gran_paradiso_island   stage1 0.53 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:32:01   ravenbridge_mansion    stage1 0.60 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 20)
+2026-12-18 04:32:01   snowmountain           stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:32:01 ROUND 80 stage 1
+2026-12-18 04:33:54   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 04:33:54 ROUND 80 stage 2
+2026-12-18 04:37:26   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 04:37:26   candela_city           stage1 0.60 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 22)
+2026-12-18 04:37:26   gran_paradiso_island   stage1 0.55 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:37:26   ravenbridge_mansion    stage1 0.68 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 21)
+2026-12-18 04:37:26   snowmountain           stage1 0.60 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:37:26 ROUND 81 stage 1
+2026-12-18 04:39:20   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 04:39:20 ROUND 81 stage 2
+2026-12-18 04:42:52   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 04:42:52   candela_city           stage1 0.55 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 22)
+2026-12-18 04:42:52   gran_paradiso_island   stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 8)
+2026-12-18 04:42:52   ravenbridge_mansion    stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 21)
+2026-12-18 04:42:52   snowmountain           stage1 0.65 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:42:52 ROUND 82 stage 1
+2026-12-18 04:44:45   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 04:44:45 ROUND 82 stage 2
+2026-12-18 04:48:17   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 04:48:17   candela_city           stage1 0.62 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 22)
+2026-12-18 04:48:17   gran_paradiso_island   stage1 0.57 -> stage2 0.577 over 300: ACCEPT  (sigma 0.030, accepted so far 9)
+2026-12-18 04:48:17   ravenbridge_mansion    stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 21)
+2026-12-18 04:48:17   snowmountain           stage1 0.70 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:48:17 ROUND 83 stage 1
+2026-12-18 04:50:10   1280 races in 1.9 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 04:50:10 ROUND 83 stage 2
+2026-12-18 04:53:41   2400 races in 3.5 min (6.59 cpu-s per race, 0 errors)
+2026-12-18 04:53:41   candela_city           stage1 0.70 -> stage2 0.580 over 300: ACCEPT  (sigma 0.030, accepted so far 23)
+2026-12-18 04:53:41   gran_paradiso_island   stage1 0.57 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 9)
+2026-12-18 04:53:41   ravenbridge_mansion    stage1 0.62 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 21)
+2026-12-18 04:53:41   snowmountain           stage1 0.50 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:53:41 ROUND 84 stage 1
+2026-12-18 04:55:35   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 04:55:35 ROUND 84 stage 2
+2026-12-18 04:59:07   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 04:59:07   candela_city           stage1 0.60 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 04:59:07   gran_paradiso_island   stage1 0.57 -> stage2 0.570 over 300: ACCEPT  (sigma 0.030, accepted so far 10)
+2026-12-18 04:59:07   ravenbridge_mansion    stage1 0.65 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 21)
+2026-12-18 04:59:07   snowmountain           stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 04:59:07 ROUND 85 stage 1
+2026-12-18 05:01:00   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 05:01:00 ROUND 85 stage 2
+2026-12-18 05:04:32   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 05:04:32   candela_city           stage1 0.57 -> stage2 0.443 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 05:04:32   gran_paradiso_island   stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:04:32   ravenbridge_mansion    stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 21)
+2026-12-18 05:04:32   snowmountain           stage1 0.62 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:04:32 ROUND 86 stage 1
+2026-12-18 05:06:26   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 05:06:26 ROUND 86 stage 2
+2026-12-18 05:09:57   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 05:09:57   candela_city           stage1 0.53 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 05:09:57   gran_paradiso_island   stage1 0.65 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:09:57   ravenbridge_mansion    stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 21)
+2026-12-18 05:09:57   snowmountain           stage1 0.55 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:09:57 ROUND 87 stage 1
+2026-12-18 05:11:51   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 05:11:51 ROUND 87 stage 2
+2026-12-18 05:15:22   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 05:15:22   candela_city           stage1 0.53 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 05:15:22   gran_paradiso_island   stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:15:22   ravenbridge_mansion    stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 21)
+2026-12-18 05:15:22   snowmountain           stage1 0.57 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:15:22 ROUND 88 stage 1
+2026-12-18 05:17:16   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 05:17:16 ROUND 88 stage 2
+2026-12-18 05:20:48   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 05:20:48   candela_city           stage1 0.55 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 05:20:48   gran_paradiso_island   stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:20:48   ravenbridge_mansion    stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 21)
+2026-12-18 05:20:48   snowmountain           stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:20:48 ROUND 89 stage 1
+2026-12-18 05:22:42   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 05:22:42 ROUND 89 stage 2
+2026-12-18 05:26:13   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 05:26:13   candela_city           stage1 0.55 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 05:26:13   gran_paradiso_island   stage1 0.65 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 10)
+2026-12-18 05:26:13   ravenbridge_mansion    stage1 0.62 -> stage2 0.570 over 300: ACCEPT  (sigma 0.030, accepted so far 22)
+2026-12-18 05:26:13   snowmountain           stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:26:13 ROUND 90 stage 1
+2026-12-18 05:28:07   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 05:28:07 ROUND 90 stage 2
+2026-12-18 05:31:38   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 05:31:38   candela_city           stage1 0.62 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 24)
+2026-12-18 05:31:38   gran_paradiso_island   stage1 0.62 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 11)
+2026-12-18 05:31:38   ravenbridge_mansion    stage1 0.53 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 22)
+2026-12-18 05:31:38   snowmountain           stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:31:38 ROUND 91 stage 1
+2026-12-18 05:33:32   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 05:33:32 ROUND 91 stage 2
+2026-12-18 05:37:04   2400 races in 3.5 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 05:37:04   candela_city           stage1 0.68 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 25)
+2026-12-18 05:37:04   gran_paradiso_island   stage1 0.57 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 11)
+2026-12-18 05:37:04   ravenbridge_mansion    stage1 0.53 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 22)
+2026-12-18 05:37:04   snowmountain           stage1 0.57 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:37:04 ROUND 92 stage 1
+2026-12-18 05:38:58   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 05:38:58 ROUND 92 stage 2
+2026-12-18 05:42:30   2400 races in 3.5 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 05:42:30   candela_city           stage1 0.50 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 05:42:30   gran_paradiso_island   stage1 0.53 -> stage2 0.597 over 300: ACCEPT  (sigma 0.030, accepted so far 12)
+2026-12-18 05:42:30   ravenbridge_mansion    stage1 0.55 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 23)
+2026-12-18 05:42:30   snowmountain           stage1 0.53 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:42:30 ROUND 93 stage 1
+2026-12-18 05:44:24   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 05:44:24 ROUND 93 stage 2
+2026-12-18 05:47:55   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 05:47:55   candela_city           stage1 0.53 -> stage2 0.450 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 05:47:55   gran_paradiso_island   stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 05:47:55   ravenbridge_mansion    stage1 0.65 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 05:47:55   snowmountain           stage1 0.50 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:47:55 ROUND 94 stage 1
+2026-12-18 05:49:49   1280 races in 1.9 min (6.68 cpu-s per race, 0 errors)
+2026-12-18 05:49:49 ROUND 94 stage 2
+2026-12-18 05:53:21   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 05:53:21   candela_city           stage1 0.57 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 05:53:21   gran_paradiso_island   stage1 0.53 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 05:53:21   ravenbridge_mansion    stage1 0.50 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 05:53:21   snowmountain           stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:53:21 ROUND 95 stage 1
+2026-12-18 05:55:16   1280 races in 1.9 min (6.70 cpu-s per race, 0 errors)
+2026-12-18 05:55:16 ROUND 95 stage 2
+2026-12-18 05:58:47   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 05:58:47   candela_city           stage1 0.50 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 05:58:47   gran_paradiso_island   stage1 0.53 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 05:58:47   ravenbridge_mansion    stage1 0.57 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 05:58:47   snowmountain           stage1 0.53 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 05:58:47 ROUND 96 stage 1
+2026-12-18 06:00:41   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 06:00:41 ROUND 96 stage 2
+2026-12-18 06:04:14   2400 races in 3.5 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 06:04:14   candela_city           stage1 0.62 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 06:04:14   gran_paradiso_island   stage1 0.47 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 06:04:14   ravenbridge_mansion    stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 06:04:14   snowmountain           stage1 0.65 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 06:04:14 ROUND 97 stage 1
+2026-12-18 06:06:08   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 06:06:08 ROUND 97 stage 2
+2026-12-18 06:09:39   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 06:09:39   candela_city           stage1 0.62 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 06:09:39   gran_paradiso_island   stage1 0.53 -> stage2 0.547 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 06:09:39   ravenbridge_mansion    stage1 0.68 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 06:09:40   snowmountain           stage1 0.53 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 4)
+2026-12-18 06:09:40 ROUND 98 stage 1
+2026-12-18 06:11:33   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 06:11:33 ROUND 98 stage 2
+2026-12-18 06:15:05   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 06:15:05   candela_city           stage1 0.57 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 06:15:05   gran_paradiso_island   stage1 0.57 -> stage2 0.443 over 300: keep  (sigma 0.030, accepted so far 12)
+2026-12-18 06:15:05   ravenbridge_mansion    stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 06:15:05   snowmountain           stage1 0.62 -> stage2 0.570 over 300: ACCEPT  (sigma 0.030, accepted so far 5)
+2026-12-18 06:15:05 ROUND 99 stage 1
+2026-12-18 06:16:58   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 06:16:58 ROUND 99 stage 2
+2026-12-18 06:20:30   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 06:20:30   candela_city           stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 06:20:30   gran_paradiso_island   stage1 0.55 -> stage2 0.573 over 300: ACCEPT  (sigma 0.030, accepted so far 13)
+2026-12-18 06:20:30   ravenbridge_mansion    stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 23)
+2026-12-18 06:20:30   snowmountain           stage1 0.60 -> stage2 0.570 over 300: ACCEPT  (sigma 0.030, accepted so far 6)
+2026-12-18 06:20:30 ROUND 100 stage 1
+2026-12-18 06:22:23   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 06:22:23 ROUND 100 stage 2
+2026-12-18 06:25:56   2400 races in 3.5 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 06:25:56   candela_city           stage1 0.55 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 06:25:56   gran_paradiso_island   stage1 0.50 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 06:25:56   ravenbridge_mansion    stage1 0.55 -> stage2 0.587 over 300: ACCEPT  (sigma 0.030, accepted so far 24)
+2026-12-18 06:25:56   snowmountain           stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:25:56 ROUND 101 stage 1
+2026-12-18 06:27:49   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 06:27:49 ROUND 101 stage 2
+2026-12-18 06:31:21   2400 races in 3.5 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 06:31:21   candela_city           stage1 0.53 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 06:31:21   gran_paradiso_island   stage1 0.57 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 06:31:21   ravenbridge_mansion    stage1 0.60 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 25)
+2026-12-18 06:31:21   snowmountain           stage1 0.57 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:31:21 ROUND 102 stage 1
+2026-12-18 06:33:15   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 06:33:15 ROUND 102 stage 2
+2026-12-18 06:36:47   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 06:36:47   candela_city           stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 06:36:47   gran_paradiso_island   stage1 0.57 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 06:36:47   ravenbridge_mansion    stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 06:36:47   snowmountain           stage1 0.53 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:36:47 ROUND 103 stage 1
+2026-12-18 06:38:41   1280 races in 1.9 min (6.68 cpu-s per race, 0 errors)
+2026-12-18 06:38:41 ROUND 103 stage 2
+2026-12-18 06:42:12   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 06:42:12   candela_city           stage1 0.65 -> stage2 0.443 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 06:42:12   gran_paradiso_island   stage1 0.57 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 06:42:12   ravenbridge_mansion    stage1 0.68 -> stage2 0.563 over 300: ACCEPT  (sigma 0.030, accepted so far 26)
+2026-12-18 06:42:12   snowmountain           stage1 0.55 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:42:13 ROUND 104 stage 1
+2026-12-18 06:44:07   1280 races in 1.9 min (6.70 cpu-s per race, 0 errors)
+2026-12-18 06:44:07 ROUND 104 stage 2
+2026-12-18 06:47:39   2400 races in 3.5 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 06:47:39   candela_city           stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 06:47:39   gran_paradiso_island   stage1 0.53 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 06:47:39   ravenbridge_mansion    stage1 0.55 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 27)
+2026-12-18 06:47:39   snowmountain           stage1 0.60 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:47:39 ROUND 105 stage 1
+2026-12-18 06:49:33   1280 races in 1.9 min (6.69 cpu-s per race, 0 errors)
+2026-12-18 06:49:33 ROUND 105 stage 2
+2026-12-18 06:53:05   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 06:53:05   candela_city           stage1 0.50 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 25)
+2026-12-18 06:53:05   gran_paradiso_island   stage1 0.55 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 06:53:05   ravenbridge_mansion    stage1 0.62 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 27)
+2026-12-18 06:53:05   snowmountain           stage1 0.65 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:53:05 ROUND 106 stage 1
+2026-12-18 06:54:59   1280 races in 1.9 min (6.68 cpu-s per race, 0 errors)
+2026-12-18 06:54:59 ROUND 106 stage 2
+2026-12-18 06:58:31   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 06:58:31   candela_city           stage1 0.62 -> stage2 0.567 over 300: ACCEPT  (sigma 0.030, accepted so far 26)
+2026-12-18 06:58:31   gran_paradiso_island   stage1 0.57 -> stage2 0.443 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 06:58:31   ravenbridge_mansion    stage1 0.60 -> stage2 0.470 over 300: keep  (sigma 0.030, accepted so far 27)
+2026-12-18 06:58:31   snowmountain           stage1 0.57 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 06:58:31 ROUND 107 stage 1
+2026-12-18 07:00:25   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 07:00:25 ROUND 107 stage 2
+2026-12-18 07:03:56   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 07:03:56   candela_city           stage1 0.60 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 26)
+2026-12-18 07:03:56   gran_paradiso_island   stage1 0.55 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 07:03:56   ravenbridge_mansion    stage1 0.53 -> stage2 0.453 over 300: keep  (sigma 0.030, accepted so far 27)
+2026-12-18 07:03:56   snowmountain           stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:03:56 ROUND 108 stage 1
+2026-12-18 07:05:51   1280 races in 1.9 min (6.70 cpu-s per race, 0 errors)
+2026-12-18 07:05:51 ROUND 108 stage 2
+2026-12-18 07:09:23   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 07:09:23   candela_city           stage1 0.70 -> stage2 0.590 over 300: ACCEPT  (sigma 0.030, accepted so far 27)
+2026-12-18 07:09:23   gran_paradiso_island   stage1 0.55 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 07:09:23   ravenbridge_mansion    stage1 0.65 -> stage2 0.573 over 300: ACCEPT  (sigma 0.030, accepted so far 28)
+2026-12-18 07:09:23   snowmountain           stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:09:23 ROUND 109 stage 1
+2026-12-18 07:11:17   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 07:11:17 ROUND 109 stage 2
+2026-12-18 07:14:48   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 07:14:48   candela_city           stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 27)
+2026-12-18 07:14:48   gran_paradiso_island   stage1 0.60 -> stage2 0.443 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 07:14:48   ravenbridge_mansion    stage1 0.55 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 28)
+2026-12-18 07:14:49   snowmountain           stage1 0.55 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:14:49 ROUND 110 stage 1
+2026-12-18 07:16:42   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 07:16:42 ROUND 110 stage 2
+2026-12-18 07:20:14   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 07:20:14   candela_city           stage1 0.60 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 28)
+2026-12-18 07:20:14   gran_paradiso_island   stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 07:20:14   ravenbridge_mansion    stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 28)
+2026-12-18 07:20:14   snowmountain           stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:20:14 ROUND 111 stage 1
+2026-12-18 07:22:07   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 07:22:07 ROUND 111 stage 2
+2026-12-18 07:25:39   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 07:25:39   candela_city           stage1 0.57 -> stage2 0.627 over 300: ACCEPT  (sigma 0.030, accepted so far 29)
+2026-12-18 07:25:39   gran_paradiso_island   stage1 0.55 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 07:25:39   ravenbridge_mansion    stage1 0.62 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 28)
+2026-12-18 07:25:39   snowmountain           stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:25:39 ROUND 112 stage 1
+2026-12-18 07:27:33   1280 races in 1.9 min (6.68 cpu-s per race, 0 errors)
+2026-12-18 07:27:33 ROUND 112 stage 2
+2026-12-18 07:31:05   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 07:31:05   candela_city           stage1 0.57 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 29)
+2026-12-18 07:31:05   gran_paradiso_island   stage1 0.53 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 07:31:05   ravenbridge_mansion    stage1 0.53 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 28)
+2026-12-18 07:31:05   snowmountain           stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:31:05 ROUND 113 stage 1
+2026-12-18 07:33:00   1280 races in 1.9 min (6.73 cpu-s per race, 0 errors)
+2026-12-18 07:33:00 ROUND 113 stage 2
+2026-12-18 07:36:31   2400 races in 3.5 min (6.59 cpu-s per race, 0 errors)
+2026-12-18 07:36:31   candela_city           stage1 0.62 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 29)
+2026-12-18 07:36:31   gran_paradiso_island   stage1 0.60 -> stage2 0.490 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 07:36:31   ravenbridge_mansion    stage1 0.50 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 28)
+2026-12-18 07:36:31   snowmountain           stage1 0.65 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:36:31 ROUND 114 stage 1
+2026-12-18 07:38:24   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 07:38:24 ROUND 114 stage 2
+2026-12-18 07:41:56   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 07:41:56   candela_city           stage1 0.53 -> stage2 0.570 over 300: ACCEPT  (sigma 0.030, accepted so far 30)
+2026-12-18 07:41:56   gran_paradiso_island   stage1 0.57 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 07:41:56   ravenbridge_mansion    stage1 0.60 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 28)
+2026-12-18 07:41:56   snowmountain           stage1 0.55 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:41:56 ROUND 115 stage 1
+2026-12-18 07:43:50   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 07:43:50 ROUND 115 stage 2
+2026-12-18 07:47:21   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 07:47:21   candela_city           stage1 0.53 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 30)
+2026-12-18 07:47:21   gran_paradiso_island   stage1 0.57 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 07:47:21   ravenbridge_mansion    stage1 0.57 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 29)
+2026-12-18 07:47:21   snowmountain           stage1 0.60 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:47:21 ROUND 116 stage 1
+2026-12-18 07:49:15   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 07:49:15 ROUND 116 stage 2
+2026-12-18 07:52:46   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 07:52:46   candela_city           stage1 0.53 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 30)
+2026-12-18 07:52:46   gran_paradiso_island   stage1 0.53 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 07:52:46   ravenbridge_mansion    stage1 0.53 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 29)
+2026-12-18 07:52:46   snowmountain           stage1 0.57 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:52:46 ROUND 117 stage 1
+2026-12-18 07:54:40   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 07:54:40 ROUND 117 stage 2
+2026-12-18 07:58:11   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 07:58:11   candela_city           stage1 0.53 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 30)
+2026-12-18 07:58:11   gran_paradiso_island   stage1 0.60 -> stage2 0.457 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 07:58:11   ravenbridge_mansion    stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 29)
+2026-12-18 07:58:11   snowmountain           stage1 0.70 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 07:58:11 ROUND 118 stage 1
+2026-12-18 08:00:05   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 08:00:05 ROUND 118 stage 2
+2026-12-18 08:03:36   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 08:03:36   candela_city           stage1 0.53 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 30)
+2026-12-18 08:03:36   gran_paradiso_island   stage1 0.60 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 08:03:36   ravenbridge_mansion    stage1 0.55 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 29)
+2026-12-18 08:03:36   snowmountain           stage1 0.55 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:03:36 ROUND 119 stage 1
+2026-12-18 08:05:30   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 08:05:30 ROUND 119 stage 2
+2026-12-18 08:09:02   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 08:09:02   candela_city           stage1 0.53 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 30)
+2026-12-18 08:09:02   gran_paradiso_island   stage1 0.50 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 08:09:02   ravenbridge_mansion    stage1 0.55 -> stage2 0.480 over 300: keep  (sigma 0.030, accepted so far 29)
+2026-12-18 08:09:02   snowmountain           stage1 0.53 -> stage2 0.487 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:09:02 ROUND 120 stage 1
+2026-12-18 08:10:56   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 08:10:56 ROUND 120 stage 2
+2026-12-18 08:14:27   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 08:14:27   candela_city           stage1 0.62 -> stage2 0.627 over 300: ACCEPT  (sigma 0.030, accepted so far 31)
+2026-12-18 08:14:27   gran_paradiso_island   stage1 0.62 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 08:14:27   ravenbridge_mansion    stage1 0.47 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 29)
+2026-12-18 08:14:27   snowmountain           stage1 0.60 -> stage2 0.497 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:14:27 ROUND 121 stage 1
+2026-12-18 08:16:21   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 08:16:21 ROUND 121 stage 2
+2026-12-18 08:19:52   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 08:19:52   candela_city           stage1 0.50 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 31)
+2026-12-18 08:19:52   gran_paradiso_island   stage1 0.60 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 08:19:52   ravenbridge_mansion    stage1 0.60 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 29)
+2026-12-18 08:19:52   snowmountain           stage1 0.55 -> stage2 0.527 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:19:52 ROUND 122 stage 1
+2026-12-18 08:21:45   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 08:21:45 ROUND 122 stage 2
+2026-12-18 08:25:17   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 08:25:17   candela_city           stage1 0.55 -> stage2 0.537 over 300: keep  (sigma 0.030, accepted so far 31)
+2026-12-18 08:25:17   gran_paradiso_island   stage1 0.53 -> stage2 0.543 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 08:25:17   ravenbridge_mansion    stage1 0.62 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 29)
+2026-12-18 08:25:17   snowmountain           stage1 0.57 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:25:17 ROUND 123 stage 1
+2026-12-18 08:27:11   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 08:27:11 ROUND 123 stage 2
+2026-12-18 08:30:42   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 08:30:42   candela_city           stage1 0.60 -> stage2 0.553 over 300: ACCEPT  (sigma 0.030, accepted so far 32)
+2026-12-18 08:30:42   gran_paradiso_island   stage1 0.60 -> stage2 0.463 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 08:30:42   ravenbridge_mansion    stage1 0.47 -> stage2 0.520 over 300: keep  (sigma 0.030, accepted so far 29)
+2026-12-18 08:30:42   snowmountain           stage1 0.55 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:30:42 ROUND 124 stage 1
+2026-12-18 08:32:36   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 08:32:36 ROUND 124 stage 2
+2026-12-18 08:36:07   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 08:36:07   candela_city           stage1 0.53 -> stage2 0.460 over 300: keep  (sigma 0.030, accepted so far 32)
+2026-12-18 08:36:07   gran_paradiso_island   stage1 0.50 -> stage2 0.477 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 08:36:07   ravenbridge_mansion    stage1 0.57 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 29)
+2026-12-18 08:36:07   snowmountain           stage1 0.60 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:36:07 ROUND 125 stage 1
+2026-12-18 08:38:01   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 08:38:01 ROUND 125 stage 2
+2026-12-18 08:41:32   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 08:41:32   candela_city           stage1 0.55 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 32)
+2026-12-18 08:41:32   gran_paradiso_island   stage1 0.53 -> stage2 0.530 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 08:41:32   ravenbridge_mansion    stage1 0.55 -> stage2 0.550 over 300: ACCEPT  (sigma 0.030, accepted so far 30)
+2026-12-18 08:41:32   snowmountain           stage1 0.53 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:41:32 ROUND 126 stage 1
+2026-12-18 08:43:26   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 08:43:26 ROUND 126 stage 2
+2026-12-18 08:46:58   2400 races in 3.5 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 08:46:58   candela_city           stage1 0.50 -> stage2 0.503 over 300: keep  (sigma 0.030, accepted so far 32)
+2026-12-18 08:46:58   gran_paradiso_island   stage1 0.57 -> stage2 0.447 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 08:46:58   ravenbridge_mansion    stage1 0.62 -> stage2 0.583 over 300: ACCEPT  (sigma 0.030, accepted so far 31)
+2026-12-18 08:46:58   snowmountain           stage1 0.68 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:46:58 ROUND 127 stage 1
+2026-12-18 08:48:52   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 08:48:52 ROUND 127 stage 2
+2026-12-18 08:52:23   2400 races in 3.5 min (6.60 cpu-s per race, 0 errors)
+2026-12-18 08:52:23   candela_city           stage1 0.53 -> stage2 0.440 over 300: keep  (sigma 0.030, accepted so far 32)
+2026-12-18 08:52:23   gran_paradiso_island   stage1 0.50 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 08:52:23   ravenbridge_mansion    stage1 0.62 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 31)
+2026-12-18 08:52:23   snowmountain           stage1 0.47 -> stage2 0.513 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:52:23 ROUND 128 stage 1
+2026-12-18 08:54:17   1280 races in 1.9 min (6.68 cpu-s per race, 0 errors)
+2026-12-18 08:54:17 ROUND 128 stage 2
+2026-12-18 08:57:49   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 08:57:49   candela_city           stage1 0.50 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 32)
+2026-12-18 08:57:49   gran_paradiso_island   stage1 0.47 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 08:57:49   ravenbridge_mansion    stage1 0.53 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 31)
+2026-12-18 08:57:49   snowmountain           stage1 0.60 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 08:57:49 ROUND 129 stage 1
+2026-12-18 08:59:43   1280 races in 1.9 min (6.64 cpu-s per race, 0 errors)
+2026-12-18 08:59:43 ROUND 129 stage 2
+2026-12-18 09:03:14   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 09:03:14   candela_city           stage1 0.50 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 32)
+2026-12-18 09:03:14   gran_paradiso_island   stage1 0.62 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 09:03:14   ravenbridge_mansion    stage1 0.55 -> stage2 0.483 over 300: keep  (sigma 0.030, accepted so far 31)
+2026-12-18 09:03:14   snowmountain           stage1 0.57 -> stage2 0.533 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 09:03:14 ROUND 130 stage 1
+2026-12-18 09:05:08   1280 races in 1.9 min (6.66 cpu-s per race, 0 errors)
+2026-12-18 09:05:08 ROUND 130 stage 2
+2026-12-18 09:08:39   2400 races in 3.5 min (6.61 cpu-s per race, 0 errors)
+2026-12-18 09:08:39   candela_city           stage1 0.65 -> stage2 0.507 over 300: keep  (sigma 0.030, accepted so far 32)
+2026-12-18 09:08:39   gran_paradiso_island   stage1 0.70 -> stage2 0.493 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 09:08:39   ravenbridge_mansion    stage1 0.57 -> stage2 0.467 over 300: keep  (sigma 0.030, accepted so far 31)
+2026-12-18 09:08:39   snowmountain           stage1 0.65 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 09:08:39 ROUND 131 stage 1
+2026-12-18 09:10:33   1280 races in 1.9 min (6.65 cpu-s per race, 0 errors)
+2026-12-18 09:10:33 ROUND 131 stage 2
+2026-12-18 09:14:04   2400 races in 3.5 min (6.59 cpu-s per race, 0 errors)
+2026-12-18 09:14:04   candela_city           stage1 0.55 -> stage2 0.517 over 300: keep  (sigma 0.030, accepted so far 32)
+2026-12-18 09:14:04   gran_paradiso_island   stage1 0.65 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 09:14:04   ravenbridge_mansion    stage1 0.60 -> stage2 0.500 over 300: keep  (sigma 0.030, accepted so far 31)
+2026-12-18 09:14:04   snowmountain           stage1 0.53 -> stage2 0.540 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 09:14:04 ROUND 132 stage 1
+2026-12-18 09:15:58   1280 races in 1.9 min (6.67 cpu-s per race, 0 errors)
+2026-12-18 09:15:58 ROUND 132 stage 2
+2026-12-18 09:19:29   2400 races in 3.5 min (6.62 cpu-s per race, 0 errors)
+2026-12-18 09:19:29   candela_city           stage1 0.62 -> stage2 0.560 over 300: ACCEPT  (sigma 0.030, accepted so far 33)
+2026-12-18 09:19:29   gran_paradiso_island   stage1 0.55 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 13)
+2026-12-18 09:19:29   ravenbridge_mansion    stage1 0.68 -> stage2 0.473 over 300: keep  (sigma 0.030, accepted so far 31)
+2026-12-18 09:19:29   snowmountain           stage1 0.57 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 09:19:29 ROUND 133 stage 1
+2026-12-18 09:21:23   1280 races in 1.9 min (6.63 cpu-s per race, 0 errors)
+2026-12-18 09:21:23 ROUND 133 stage 2
+2026-12-18 09:24:53   2400 races in 3.5 min (6.58 cpu-s per race, 0 errors)
+2026-12-18 09:24:53   candela_city           stage1 0.57 -> stage2 0.583 over 300: ACCEPT  (sigma 0.030, accepted so far 34)
+2026-12-18 09:24:53   gran_paradiso_island   stage1 0.60 -> stage2 0.557 over 300: ACCEPT  (sigma 0.030, accepted so far 14)
+2026-12-18 09:24:53   ravenbridge_mansion    stage1 0.50 -> stage2 0.510 over 300: keep  (sigma 0.030, accepted so far 31)
+2026-12-18 09:24:53   snowmountain           stage1 0.50 -> stage2 0.523 over 300: keep  (sigma 0.030, accepted so far 6)
+2026-12-18 09:24:53 stop searching: round 134, 0.10 h left, next round needs ~0.09 h + final ~0.08 h
+2026-12-18 09:24:53 FINAL CHECK vs original v4m on 800 fresh races: ['candela_city', 'gran_paradiso_island', 'ravenbridge_mansion', 'snowmountain']
+2026-12-18 09:29:39   3200 races in 4.8 min (6.68 cpu-s per race, 0 errors)
+2026-12-18 09:29:39   candela_city           final settings ahead of v4m in 0.666 of 800: SWITCH
+2026-12-18 09:29:39   gran_paradiso_island   final settings ahead of v4m in 0.746 of 800: SWITCH
+2026-12-18 09:29:39   ravenbridge_mansion    final settings ahead of v4m in 0.782 of 800: SWITCH
+2026-12-18 09:29:39   snowmountain           final settings ahead of v4m in 0.501 of 800: keep v4m
+2026-12-18 09:29:40 DONE: switched ['candela_city', 'gran_paradiso_island', 'ravenbridge_mansion'] -> out_C/v4t.pt, out_C/final.json

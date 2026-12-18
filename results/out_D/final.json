@@ -1,0 +1,102 @@
+{
+ "cocoa_temple": {
+  "switch": true,
+  "rate_vs_v4m": 0.57,
+  "n": 800,
+  "settings": {
+   "pilot_start": 0.2918,
+   "pilot_release": 0.2636,
+   "pilot_min_hold": 12,
+   "pilot_max_hold": 65,
+   "pilot_look": 15.8681,
+   "pilot_look_per_speed": 0.2161,
+   "pilot_min_speed": 11.8087,
+   "pilot_edge": 0.4873,
+   "pilot_far_scale": 3.0573,
+   "pilot_far_frac": 0.0279,
+   "pilot_off_start": 0.7584,
+   "pilot_residual": 0.271,
+   "nitro_curv": 0.1564,
+   "nitro_min_speed": 5.5727,
+   "zipper_curv": 0.208,
+   "line_mix": 0.2132,
+   "line_look": 11.1398,
+   "line_inside": 0.0387
+  }
+ },
+ "hacienda": {
+  "switch": false,
+  "rate_vs_v4m": 0.43625,
+  "n": 800,
+  "settings": {
+   "pilot_start": 0.3623,
+   "pilot_release": 0.5093,
+   "pilot_min_hold": 16,
+   "pilot_max_hold": 114,
+   "pilot_look": 7.809,
+   "pilot_look_per_speed": 0.5676,
+   "pilot_min_speed": 11.8117,
+   "pilot_edge": 0.4851,
+   "pilot_far_scale": 2.8226,
+   "pilot_far_frac": 0.4138,
+   "pilot_off_start": 0.9235,
+   "pilot_residual": 0.3283,
+   "nitro_curv": 0.15,
+   "nitro_min_speed": 10.0,
+   "zipper_curv": 0.2,
+   "line_mix": 0.0,
+   "line_look": 10.0,
+   "line_inside": 0.0
+  }
+ },
+ "snowtuxpeak": {
+  "switch": true,
+  "rate_vs_v4m": 0.6725,
+  "n": 800,
+  "settings": {
+   "pilot_start": 0.361,
+   "pilot_release": 0.4681,
+   "pilot_min_hold": 18,
+   "pilot_max_hold": 92,
+   "pilot_look": 4.8323,
+   "pilot_look_per_speed": 0.4372,
+   "pilot_min_speed": 9.2746,
+   "pilot_edge": 0.427,
+   "pilot_far_scale": 2.88,
+   "pilot_far_frac": 0.2563,
+   "pilot_off_start": 0.9769,
+   "pilot_residual": 0.441,
+   "nitro_curv": 0.1638,
+   "nitro_min_speed": 15.7078,
+   "zipper_curv": 0.0809,
+   "line_mix": 0.1085,
+   "line_look": 3.96,
+   "line_inside": 0.0936
+  }
+ },
+ "volcano_island": {
+  "switch": true,
+  "rate_vs_v4m": 0.56375,
+  "n": 800,
+  "settings": {
+   "pilot_start": 0.4875,
+   "pilot_release": 0.4324,
+   "pilot_min_hold": 15,
+   "pilot_max_hold": 79,
+   "pilot_look": 13.1655,
+   "pilot_look_per_speed": 0.3559,
+   "pilot_min_speed": 12.3793,
+   "pilot_edge": 0.6571,
+   "pilot_far_scale": 2.6379,
+   "pilot_far_frac": 0.0166,
+   "pilot_off_start": 0.8579,
+   "pilot_residual": 0.4066,
+   "nitro_curv": 0.1197,
+   "nitro_min_speed": 14.0348,
+   "zipper_curv": 0.1289,
+   "line_mix": 0.0814,
+   "line_look": 8.3733,
+   "line_inside": 0.0104
+  }
+ }
+}
